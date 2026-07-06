@@ -74,6 +74,9 @@ class MyWidgetButtonCustom extends StatelessWidget {
   /// A widget display on the left [title]
   final Widget? icon;
 
+  /// A widget display on the right [title]
+  final Widget? iconRight;
+
   /// A 2D gradient.
   final Gradient? gradient;
 
@@ -84,7 +87,7 @@ class MyWidgetButtonCustom extends StatelessWidget {
   final List<BoxShadow>? boxShadows;
 
   const MyWidgetButtonCustom({
-    Key? key,
+    super.key,
     required this.onPressed,
     required this.title,
     this.isSecondary = false,
@@ -114,7 +117,8 @@ class MyWidgetButtonCustom extends StatelessWidget {
     this.disableBorderColor = const Color(0xfff1f1f2),
     this.customTitle,
     this.boxShadows,
-  }) : super(key: key);
+    this.iconRight,
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -122,9 +126,10 @@ class MyWidgetButtonCustom extends StatelessWidget {
       width: width ?? double.infinity,
       height: height ?? 50,
       decoration: BoxDecoration(
-          gradient: gradient,
-          boxShadow: boxShadows,
-          borderRadius: BorderRadius.circular(borderRadius)),
+        gradient: gradient,
+        boxShadow: boxShadows,
+        borderRadius: BorderRadius.circular(borderRadius),
+      ),
       child: ElevatedButton(
         onPressed: enabled
             ? () {
@@ -138,15 +143,14 @@ class MyWidgetButtonCustom extends StatelessWidget {
           padding: padding,
           elevation: 0,
           shape: RoundedRectangleBorder(
-              borderRadius: BorderRadius.circular(borderRadius)),
+            borderRadius: BorderRadius.circular(borderRadius),
+          ),
           backgroundColor: enabled == false
               ? disableBackgroundColor
               : _checkBackgroundColor(), // foreground text
           side: enabled == false
               ? BorderSide(color: disableBorderColor!)
-              : BorderSide(
-                  color: _checkBorderColor(),
-                ), // foreground border
+              : BorderSide(color: _checkBorderColor()), // foreground border
         ),
         child: Row(
           mainAxisAlignment: MainAxisAlignment.center,
@@ -156,11 +160,8 @@ class MyWidgetButtonCustom extends StatelessWidget {
             if (customTitle != null)
               customTitle!
             else
-              Text(
-                title,
-                style: _checkTextColor(textStyle!),
-                maxLines: 1,
-              )
+              Text(title, style: _checkTextColor(textStyle!), maxLines: 1),
+            if (iconRight != null) iconRight!,
           ],
         ),
       ),
