@@ -18,7 +18,7 @@ dependencies:
     plugin_helper:
         git:
             url: https://github.com/devemeausss/plugin_helper
-            ref: 737f1f4144555db1faecb1138bd1e3f23495f59e
+            ref: 0955366564931f1d533378ecfb47eb828f346a4f
 ```
 
 ## Usages
