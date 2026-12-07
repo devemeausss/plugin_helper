@@ -154,7 +154,7 @@ class _Flag extends StatelessWidget {
   final Country? country;
   final bool? useEmoji;
 
-  const _Flag({super.key, this.country, this.useEmoji});
+  const _Flag({this.country, this.useEmoji});
 
   @override
   Widget build(BuildContext context) {

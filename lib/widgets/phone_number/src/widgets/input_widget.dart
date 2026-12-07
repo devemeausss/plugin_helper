@@ -405,8 +405,7 @@ class _InputWidgetView
   @override
   final _InputWidgetState state;
 
-  const _InputWidgetView({super.key, required this.state})
-    : super(state: state);
+  const _InputWidgetView({required this.state}) : super(state: state);
 
   @override
   Widget build(BuildContext context) {
