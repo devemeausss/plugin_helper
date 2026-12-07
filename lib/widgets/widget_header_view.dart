@@ -1,10 +1,10 @@
-import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Customize a Material Design app bar.
 class MyWidgetHeader extends StatelessWidget implements PreferredSizeWidget {
   const MyWidgetHeader(
-      {Key? key,
+      {super.key,
       required this.context,
       this.actions,
       this.iconLeft,
@@ -20,8 +20,7 @@ class MyWidgetHeader extends StatelessWidget implements PreferredSizeWidget {
       this.leadingWidth = 48,
       this.automaticallyImplyLeading = true,
       this.bottom,
-      this.foregroundColor})
-      : super(key: key);
+      this.foregroundColor});
 
   final BuildContext context;
 

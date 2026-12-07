@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:plugin_helper/widgets/phone_number/intl_phone_number_input.dart';
 
 class MyWidgetPhoneNumber extends StatefulWidget {
@@ -33,49 +33,49 @@ class MyWidgetPhoneNumber extends StatefulWidget {
   final Color? focusColor, unFocusColor;
   final Color? cursorColor;
   final InputDecoration? searchBoxDecoration;
-  const MyWidgetPhoneNumber(
-      {Key? key,
-      this.label,
-      this.controller,
-      this.initialValue,
-      this.isEnabled = true,
-      this.onInputChanged,
-      this.onInputValidated,
-      this.onFieldSubmitted,
-      this.onSaved,
-      this.autoFocus = false,
-      this.focusNode,
-      this.hasError = false,
-      this.countries,
-      this.isLTR = true,
-      this.iconError,
-      this.iconCorrect,
-      required this.textStyle,
-      required this.locale,
-      this.padding,
-      this.selectorConfig = const SelectorConfig(
-        selectorType: PhoneInputSelectorType.DIALOG,
-      ),
-      this.boxDecorationPhoneNumber,
-      this.boxDecorationAll,
-      this.spaceBetweenSelectorAndTextField = 12,
-      this.paddingIconRight = 25,
-      this.labelSearch,
-      this.spaceBetweenLabelAndPhoneNumber = 8,
-      this.hintText = '',
-      required this.labelStyle,
-      required this.hintStyle,
-      required this.selectorTextStyle,
-      this.contentPaddingInputPhoneNumber,
-      this.height = 44,
-      this.iconClose,
-      this.borderRadius = 34,
-      this.focusColor,
-      this.unFocusColor,
-      this.onFocus,
-      this.cursorColor,
-      this.searchBoxDecoration})
-      : super(key: key);
+  const MyWidgetPhoneNumber({
+    super.key,
+    this.label,
+    this.controller,
+    this.initialValue,
+    this.isEnabled = true,
+    this.onInputChanged,
+    this.onInputValidated,
+    this.onFieldSubmitted,
+    this.onSaved,
+    this.autoFocus = false,
+    this.focusNode,
+    this.hasError = false,
+    this.countries,
+    this.isLTR = true,
+    this.iconError,
+    this.iconCorrect,
+    required this.textStyle,
+    required this.locale,
+    this.padding,
+    this.selectorConfig = const SelectorConfig(
+      selectorType: PhoneInputSelectorType.DIALOG,
+    ),
+    this.boxDecorationPhoneNumber,
+    this.boxDecorationAll,
+    this.spaceBetweenSelectorAndTextField = 12,
+    this.paddingIconRight = 25,
+    this.labelSearch,
+    this.spaceBetweenLabelAndPhoneNumber = 8,
+    this.hintText = '',
+    required this.labelStyle,
+    required this.hintStyle,
+    required this.selectorTextStyle,
+    this.contentPaddingInputPhoneNumber,
+    this.height = 44,
+    this.iconClose,
+    this.borderRadius = 34,
+    this.focusColor,
+    this.unFocusColor,
+    this.onFocus,
+    this.cursorColor,
+    this.searchBoxDecoration,
+  });
   @override
   _WidgetPhoneNumberState createState() => _WidgetPhoneNumberState();
 }
@@ -123,24 +123,20 @@ class _WidgetPhoneNumberState extends State<MyWidgetPhoneNumber> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        if (widget.label != null)
-          Text(
-            widget.label!,
-            style: widget.labelStyle,
-          ),
-        SizedBox(
-          height: widget.spaceBetweenLabelAndPhoneNumber,
-        ),
+        if (widget.label != null) Text(widget.label!, style: widget.labelStyle),
+        SizedBox(height: widget.spaceBetweenLabelAndPhoneNumber),
         Stack(
           children: [
             Container(
-              decoration: widget.boxDecorationAll ??
+              decoration:
+                  widget.boxDecorationAll ??
                   BoxDecoration(
                     color: Colors.white,
                     border: Border.all(
-                        color: _hasFocus
-                            ? widget.focusColor ?? const Color(0xffFEC02D)
-                            : widget.unFocusColor ?? const Color(0xffdddddd)),
+                      color: _hasFocus
+                          ? widget.focusColor ?? const Color(0xffFEC02D)
+                          : widget.unFocusColor ?? const Color(0xffdddddd),
+                    ),
                     borderRadius: BorderRadius.circular(widget.borderRadius),
                   ),
               height: widget.height,
@@ -148,19 +144,24 @@ class _WidgetPhoneNumberState extends State<MyWidgetPhoneNumber> {
               child: InternationalPhoneNumberInput(
                 iconClose: widget.iconClose,
                 countries: widget.countries,
-                initialValue: widget.initialValue ??
+                initialValue:
+                    widget.initialValue ??
                     PhoneNumber(isoCode: 'AU', dialCode: '+61'),
-                searchBoxDecoration: widget.searchBoxDecoration ??
+                searchBoxDecoration:
+                    widget.searchBoxDecoration ??
                     InputDecoration(
-                        enabledBorder: UnderlineInputBorder(
-                            borderSide: BorderSide(color: Colors.grey[300]!)),
-                        border: UnderlineInputBorder(
-                            borderSide: BorderSide(color: Colors.grey[300]!)),
-                        focusedBorder: UnderlineInputBorder(
-                          borderSide: BorderSide(color: Colors.grey[300]!),
-                        ),
-                        labelText: widget.labelSearch,
-                        labelStyle: widget.hintStyle),
+                      enabledBorder: UnderlineInputBorder(
+                        borderSide: BorderSide(color: Colors.grey[300]!),
+                      ),
+                      border: UnderlineInputBorder(
+                        borderSide: BorderSide(color: Colors.grey[300]!),
+                      ),
+                      focusedBorder: UnderlineInputBorder(
+                        borderSide: BorderSide(color: Colors.grey[300]!),
+                      ),
+                      labelText: widget.labelSearch,
+                      labelStyle: widget.hintStyle,
+                    ),
                 onInputChanged: (PhoneNumber number) {
                   if (widget.onInputChanged != null) {
                     widget.onInputChanged!(number);
@@ -221,7 +222,7 @@ class _WidgetPhoneNumberState extends State<MyWidgetPhoneNumber> {
                   alignment: Alignment.centerRight,
                   child: _isValidate ? widget.iconCorrect : widget.iconError,
                 ),
-              )
+              ),
           ],
         ),
       ],

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Allows users to easily select a range of dates.
 class MyWidgetDateRangePickerCustom extends StatelessWidget {
@@ -39,21 +39,21 @@ class MyWidgetDateRangePickerCustom extends StatelessWidget {
   /// The latest allowable date on the date range.
   final int? lastDate;
 
-  const MyWidgetDateRangePickerCustom(
-      {Key? key,
-      required this.child,
-      required this.onSelectedDate,
-      this.initialFirstDate,
-      this.initialLastDate,
-      this.onTap,
-      required this.textStyleButton,
-      required this.headerBackground,
-      required this.headerTextColor,
-      required this.bodyTextColor,
-      required this.buttonHoverColor,
-      this.firstDate,
-      this.lastDate})
-      : super(key: key);
+  const MyWidgetDateRangePickerCustom({
+    super.key,
+    required this.child,
+    required this.onSelectedDate,
+    this.initialFirstDate,
+    this.initialLastDate,
+    this.onTap,
+    required this.textStyleButton,
+    required this.headerBackground,
+    required this.headerTextColor,
+    required this.bodyTextColor,
+    required this.buttonHoverColor,
+    this.firstDate,
+    this.lastDate,
+  });
   @override
   Widget build(BuildContext context) {
     return Theme(
@@ -77,16 +77,18 @@ class MyWidgetDateRangePickerCustom extends StatelessWidget {
               onTap!();
             }
             DateTimeRange? picked = await showDateRangePicker(
-                context: context,
-                initialDateRange: DateTimeRange(
-                    start: initialFirstDate != null
-                        ? DateTime.parse(initialFirstDate!)
-                        : DateTime.now(),
-                    end: initialLastDate != null
-                        ? DateTime.parse(initialLastDate!)
-                        : (DateTime.now()).add(const Duration(days: 7))),
-                firstDate: DateTime(firstDate ?? 2015),
-                lastDate: DateTime(lastDate ?? DateTime.now().year + 100));
+              context: context,
+              initialDateRange: DateTimeRange(
+                start: initialFirstDate != null
+                    ? DateTime.parse(initialFirstDate!)
+                    : DateTime.now(),
+                end: initialLastDate != null
+                    ? DateTime.parse(initialLastDate!)
+                    : (DateTime.now()).add(const Duration(days: 7)),
+              ),
+              firstDate: DateTime(firstDate ?? 2015),
+              lastDate: DateTime(lastDate ?? DateTime.now().year + 100),
+            );
             if (picked != null) {
               onSelectedDate(picked);
             }

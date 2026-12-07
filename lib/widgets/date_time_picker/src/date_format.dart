@@ -271,7 +271,7 @@ String formatDate(DateTime date, List<String> formats, LocaleType locale) {
     }
   }
 
-  final sb = new StringBuffer();
+  final sb = StringBuffer();
 
   for (String format in formats) {
     if (format == yyyy) {
@@ -283,12 +283,18 @@ String formatDate(DateTime date, List<String> formats, LocaleType locale) {
     } else if (format == m) {
       sb.write(date.month);
     } else if (format == MM) {
-      final monthLong =
-          i18nObjInLocaleLookup(locale, 'monthLong', date.month - 1);
+      final monthLong = i18nObjInLocaleLookup(
+        locale,
+        'monthLong',
+        date.month - 1,
+      );
       sb.write(monthLong);
     } else if (format == M) {
-      final monthShort =
-          i18nObjInLocaleLookup(locale, 'monthShort', date.month - 1);
+      final monthShort = i18nObjInLocaleLookup(
+        locale,
+        'monthShort',
+        date.month - 1,
+      );
       sb.write(monthShort);
     } else if (format == dd) {
       sb.write(digits(date.day, 2));
@@ -315,9 +321,11 @@ String formatDate(DateTime date, List<String> formats, LocaleType locale) {
     } else if (format == h) {
       sb.write(date.hour % 12);
     } else if (format == am) {
-      sb.write(date.hour < 12
-          ? i18nObjInLocale(locale)['am']
-          : i18nObjInLocale(locale)['pm']);
+      sb.write(
+        date.hour < 12
+            ? i18nObjInLocale(locale)['am']
+            : i18nObjInLocale(locale)['pm'],
+      );
     } else if (format == nn) {
       sb.write(digits(date.minute, 2));
     } else if (format == n) {
@@ -363,4 +371,4 @@ String digits(int value, int length) {
 }
 
 int dayInYear(DateTime date) =>
-    date.difference(new DateTime(date.year, 1, 1)).inDays;
+    date.difference(DateTime(date.year, 1, 1)).inDays;

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// An abstract class based of gSkinner `WidgetView`
 ///
@@ -10,7 +10,7 @@ abstract class WidgetView<T extends StatefulWidget, S extends State<T>>
 
   T get widget => state.widget;
 
-  const WidgetView({Key? key, required this.state}) : super(key: key);
+  const WidgetView({super.key, required this.state});
 
   @override
   Widget build(BuildContext context);

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// This widget have an expand/collapse for users to show/hide additional content.
 class MyWidgetExpanded extends StatefulWidget {
@@ -10,9 +10,12 @@ class MyWidgetExpanded extends StatefulWidget {
   /// The length of time this animation should last.
   final Duration? duration;
 
-  const MyWidgetExpanded(
-      {Key? key, required this.expand, this.duration, required this.child})
-      : super(key: key);
+  const MyWidgetExpanded({
+    super.key,
+    required this.expand,
+    this.duration,
+    required this.child,
+  });
 
   @override
   _MyWidgetExpandedState createState() => _MyWidgetExpandedState();
@@ -32,8 +35,9 @@ class _MyWidgetExpandedState extends State<MyWidgetExpanded>
   ///Setting up the animation
   void _prepareAnimations() {
     _expandController = AnimationController(
-        vsync: this,
-        duration: widget.duration ?? const Duration(milliseconds: 500));
+      vsync: this,
+      duration: widget.duration ?? const Duration(milliseconds: 500),
+    );
     Animation<double> curve = CurvedAnimation(
       parent: _expandController,
       curve: Curves.fastOutSlowIn,
@@ -66,6 +70,9 @@ class _MyWidgetExpandedState extends State<MyWidgetExpanded>
   @override
   Widget build(BuildContext context) {
     return SizeTransition(
-        axisAlignment: 1.0, sizeFactor: _animation, child: widget.child);
+      axisAlignment: 1.0,
+      sizeFactor: _animation,
+      child: widget.child,
+    );
   }
 }

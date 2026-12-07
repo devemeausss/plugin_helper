@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:plugin_helper/index.dart';
 
 /// Allows users to easily select a image.
@@ -26,7 +26,7 @@ class WidgetPickerImage extends StatelessWidget {
   final Widget? children;
 
   const WidgetPickerImage(
-      {Key? key,
+      {super.key,
       required this.title,
       required this.titleStyle,
       required this.itemStyles,
@@ -35,8 +35,7 @@ class WidgetPickerImage extends StatelessWidget {
       this.labelCamera,
       this.labelChoosePhoto,
       this.labelClose,
-      this.children})
-      : super(key: key);
+      this.children});
 
   @override
   Widget build(BuildContext context) {

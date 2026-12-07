@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// A controller for an editable text field and format the input by a given mask.
 ///
@@ -9,22 +9,24 @@ import 'package:flutter/material.dart';
 /// MaskedTextController _expired = MaskedTextController(mask: '00/00');
 /// ```
 class MaskedTextController extends TextEditingController {
-  MaskedTextController(
-      {String? text, required this.mask, Map<String, RegExp>? translator})
-      : super(text: text) {
+  MaskedTextController({
+    super.text,
+    required this.mask,
+    Map<String, RegExp>? translator,
+  }) {
     this.translator = translator ?? MaskedTextController.getDefaultTranslator();
 
     addListener(() {
       final String previous = _lastUpdatedText;
-      if (beforeChange(previous, this.text)) {
-        updateText(this.text);
-        afterChange(previous, this.text);
+      if (beforeChange(previous, text)) {
+        updateText(text);
+        afterChange(previous, text);
       } else {
         updateText(_lastUpdatedText);
       }
     });
 
-    updateText(this.text);
+    updateText(text);
   }
 
   String mask;
@@ -75,7 +77,7 @@ class MaskedTextController extends TextEditingController {
       'A': RegExp(r'[A-Za-z]'),
       '0': RegExp(r'[0-9]'),
       '@': RegExp(r'[A-Za-z0-9]'),
-      '*': RegExp(r'.*')
+      '*': RegExp(r'.*'),
     };
   }
 

@@ -1,7 +1,7 @@
 import 'dart:async';
 
-import 'package:flutter/cupertino.dart';
-import 'package:flutter/material.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'src/date_model.dart';
 import 'src/datetime_picker_theme.dart';
@@ -40,8 +40,9 @@ class DatePicker {
         onCancel: onCancel,
         locale: locale,
         theme: theme,
-        barrierLabel:
-            MaterialLocalizations.of(context).modalBarrierDismissLabel,
+        barrierLabel: MaterialLocalizations.of(
+          context,
+        ).modalBarrierDismissLabel,
         pickerModel: DatePickerModel(
           currentTime: currentTime,
           maxTime: maxTime,
@@ -75,8 +76,9 @@ class DatePicker {
         onCancel: onCancel,
         locale: locale,
         theme: theme,
-        barrierLabel:
-            MaterialLocalizations.of(context).modalBarrierDismissLabel,
+        barrierLabel: MaterialLocalizations.of(
+          context,
+        ).modalBarrierDismissLabel,
         pickerModel: TimePickerModel(
           currentTime: currentTime,
           locale: locale,
@@ -108,8 +110,9 @@ class DatePicker {
         onCancel: onCancel,
         locale: locale,
         theme: theme,
-        barrierLabel:
-            MaterialLocalizations.of(context).modalBarrierDismissLabel,
+        barrierLabel: MaterialLocalizations.of(
+          context,
+        ).modalBarrierDismissLabel,
         pickerModel: Time12hPickerModel(
           currentTime: currentTime,
           locale: locale,
@@ -142,8 +145,9 @@ class DatePicker {
         onCancel: onCancel,
         locale: locale,
         theme: theme,
-        barrierLabel:
-            MaterialLocalizations.of(context).modalBarrierDismissLabel,
+        barrierLabel: MaterialLocalizations.of(
+          context,
+        ).modalBarrierDismissLabel,
         pickerModel: DateTimePickerModel(
           currentTime: currentTime,
           minTime: minTime,
@@ -176,8 +180,9 @@ class DatePicker {
         onCancel: onCancel,
         locale: locale,
         theme: theme,
-        barrierLabel:
-            MaterialLocalizations.of(context).modalBarrierDismissLabel,
+        barrierLabel: MaterialLocalizations.of(
+          context,
+        ).modalBarrierDismissLabel,
         pickerModel: pickerModel,
       ),
     );
@@ -193,11 +198,10 @@ class _DatePickerRoute<T> extends PopupRoute<T> {
     DatePickerCustomTheme? theme,
     this.barrierLabel,
     this.locale,
-    RouteSettings? settings,
+    super.settings,
     BasePickerModel? pickerModel,
-  })  : pickerModel = pickerModel ?? DatePickerModel(),
-        theme = theme ?? const DatePickerCustomTheme(),
-        super(settings: settings);
+  }) : pickerModel = pickerModel ?? DatePickerModel(),
+       theme = theme ?? const DatePickerCustomTheme();
 
   final bool? showTitleActions;
   final DateChangedCallback? onChanged;
@@ -224,20 +228,24 @@ class _DatePickerRoute<T> extends PopupRoute<T> {
   @override
   AnimationController createAnimationController() {
     assert(_animationController == null);
-    _animationController =
-        BottomSheet.createAnimationController(navigator!.overlay!);
+    _animationController = BottomSheet.createAnimationController(
+      navigator!.overlay!,
+    );
     return _animationController!;
   }
 
   @override
-  Widget buildPage(BuildContext context, Animation<double> animation,
-      Animation<double> secondaryAnimation) {
+  Widget buildPage(
+    BuildContext context,
+    Animation<double> animation,
+    Animation<double> secondaryAnimation,
+  ) {
     Widget bottomSheet = MediaQuery.removePadding(
       context: context,
       removeTop: true,
       child: _DatePickerComponent(
         onChanged: onChanged,
-        locale: this.locale,
+        locale: locale,
         route: this,
         pickerModel: pickerModel,
       ),
@@ -248,12 +256,12 @@ class _DatePickerRoute<T> extends PopupRoute<T> {
 
 class _DatePickerComponent extends StatefulWidget {
   const _DatePickerComponent({
-    Key? key,
+    super.key,
     required this.route,
     required this.pickerModel,
     this.onChanged,
     this.locale,
-  }) : super(key: key);
+  });
 
   final DateChangedCallback? onChanged;
 
@@ -281,13 +289,16 @@ class _DatePickerState extends State<_DatePickerComponent> {
   }
 
   void refreshScrollOffset() {
-//    print('refreshScrollOffset ${widget.pickerModel.currentRightIndex()}');
+    //    print('refreshScrollOffset ${widget.pickerModel.currentRightIndex()}');
     leftScrollCtrl = FixedExtentScrollController(
-        initialItem: widget.pickerModel.currentLeftIndex());
+      initialItem: widget.pickerModel.currentLeftIndex(),
+    );
     middleScrollCtrl = FixedExtentScrollController(
-        initialItem: widget.pickerModel.currentMiddleIndex());
+      initialItem: widget.pickerModel.currentMiddleIndex(),
+    );
     rightScrollCtrl = FixedExtentScrollController(
-        initialItem: widget.pickerModel.currentRightIndex());
+      initialItem: widget.pickerModel.currentRightIndex(),
+    );
   }
 
   @override
@@ -329,10 +340,7 @@ class _DatePickerState extends State<_DatePickerComponent> {
     Widget itemView = _renderItemView(theme);
     if (widget.route.showTitleActions == true) {
       return Column(
-        children: <Widget>[
-          _renderTitleActionsView(theme),
-          itemView,
-        ],
+        children: <Widget>[_renderTitleActionsView(theme), itemView],
       );
     }
     return itemView;
@@ -410,20 +418,20 @@ class _DatePickerState extends State<_DatePickerComponent> {
                       theme,
                       widget.pickerModel.leftStringAtIndex,
                       leftScrollCtrl,
-                      widget.pickerModel.layoutProportions()[0], (index) {
-                      widget.pickerModel.setLeftIndex(index);
-                    }, (index) {
-                      setState(() {
-                        refreshScrollOffset();
-                        _notifyDateChanged();
-                      });
-                    })
+                      widget.pickerModel.layoutProportions()[0],
+                      (index) {
+                        widget.pickerModel.setLeftIndex(index);
+                      },
+                      (index) {
+                        setState(() {
+                          refreshScrollOffset();
+                          _notifyDateChanged();
+                        });
+                      },
+                    )
                   : null,
             ),
-            Text(
-              widget.pickerModel.leftDivider(),
-              style: theme.itemStyle,
-            ),
+            Text(widget.pickerModel.leftDivider(), style: theme.itemStyle),
             Container(
               child: widget.pickerModel.layoutProportions()[1] > 0
                   ? _renderColumnView(
@@ -431,36 +439,41 @@ class _DatePickerState extends State<_DatePickerComponent> {
                       theme,
                       widget.pickerModel.middleStringAtIndex,
                       middleScrollCtrl,
-                      widget.pickerModel.layoutProportions()[1], (index) {
-                      widget.pickerModel.setMiddleIndex(index);
-                    }, (index) {
-                      setState(() {
-                        refreshScrollOffset();
-                        _notifyDateChanged();
-                      });
-                    })
+                      widget.pickerModel.layoutProportions()[1],
+                      (index) {
+                        widget.pickerModel.setMiddleIndex(index);
+                      },
+                      (index) {
+                        setState(() {
+                          refreshScrollOffset();
+                          _notifyDateChanged();
+                        });
+                      },
+                    )
                   : null,
             ),
-            Text(
-              widget.pickerModel.rightDivider(),
-              style: theme.itemStyle,
-            ),
+            Text(widget.pickerModel.rightDivider(), style: theme.itemStyle),
             Container(
               child: widget.pickerModel.layoutProportions()[2] > 0
                   ? _renderColumnView(
-                      ValueKey(widget.pickerModel.currentMiddleIndex() * 100 +
-                          widget.pickerModel.currentLeftIndex()),
+                      ValueKey(
+                        widget.pickerModel.currentMiddleIndex() * 100 +
+                            widget.pickerModel.currentLeftIndex(),
+                      ),
                       theme,
                       widget.pickerModel.rightStringAtIndex,
                       rightScrollCtrl,
-                      widget.pickerModel.layoutProportions()[2], (index) {
-                      widget.pickerModel.setRightIndex(index);
-                    }, (index) {
-                      setState(() {
-                        refreshScrollOffset();
-                        _notifyDateChanged();
-                      });
-                    })
+                      widget.pickerModel.layoutProportions()[2],
+                      (index) {
+                        widget.pickerModel.setRightIndex(index);
+                      },
+                      (index) {
+                        setState(() {
+                          refreshScrollOffset();
+                          _notifyDateChanged();
+                        });
+                      },
+                    )
                   : null,
             ),
           ],
@@ -487,10 +500,7 @@ class _DatePickerState extends State<_DatePickerComponent> {
             child: CupertinoButton(
               pressedOpacity: 0.3,
               padding: const EdgeInsetsDirectional.only(start: 16, top: 0),
-              child: Text(
-                cancel,
-                style: theme.cancelStyle,
-              ),
+              child: Text(cancel, style: theme.cancelStyle),
               onPressed: () {
                 Navigator.pop(context);
                 if (widget.route.onCancel != null) {
@@ -504,10 +514,7 @@ class _DatePickerState extends State<_DatePickerComponent> {
             child: CupertinoButton(
               pressedOpacity: 0.3,
               padding: const EdgeInsetsDirectional.only(end: 16, top: 0),
-              child: Text(
-                done,
-                style: theme.doneStyle,
-              ),
+              child: Text(done, style: theme.doneStyle),
               onPressed: () {
                 Navigator.pop(context, widget.pickerModel.finalTime());
                 if (widget.route.onConfirm != null) {

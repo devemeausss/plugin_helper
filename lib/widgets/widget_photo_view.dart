@@ -1,7 +1,7 @@
 import 'dart:io';
 
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:photo_view/photo_view.dart';
 import 'package:photo_view/photo_view_gallery.dart';
 
@@ -11,7 +11,7 @@ import '../models/image_element_model.dart';
 /// Photo View is largely used to show interactive images.
 class MyWidgetPhotoViewCustom extends StatefulWidget {
   const MyWidgetPhotoViewCustom({
-    Key? key,
+    super.key,
     this.loadingBuilder,
     this.backgroundDecoration,
     this.scrollDirection = Axis.horizontal,
@@ -22,7 +22,7 @@ class MyWidgetPhotoViewCustom extends StatefulWidget {
     this.children,
     required this.pageController,
     this.iconBackHeader,
-  }) : super(key: key);
+  });
 
   final Widget? iconBackHeader;
 
@@ -71,67 +71,76 @@ class _MyWidgetPhotoViewCustomState extends State<MyWidgetPhotoViewCustom> {
     return Scaffold(
       backgroundColor: Colors.black,
       body: InkWell(
-          onTap: () {
-            setState(() {
-              _isShowClose = !_isShowClose;
-            });
-          },
-          child: Container(
-            decoration: widget.backgroundDecoration,
-            constraints: BoxConstraints.expand(
-              height: MediaQuery.of(context).size.height,
-            ),
-            child: Stack(
-              children: <Widget>[
-                PhotoViewGallery.builder(
-                  scrollPhysics: const BouncingScrollPhysics(),
-                  builder: _buildItem,
-                  itemCount: widget.images.length,
-                  loadingBuilder: widget.loadingBuilder,
-                  backgroundDecoration: widget.backgroundDecoration,
-                  pageController: widget.pageController,
-                  onPageChanged: widget.onPageChanged,
-                  scrollDirection: widget.scrollDirection,
-                ),
-                AnimatedOpacity(
-                    // If the widget is visible, animate to 0.0 (invisible).
-                    // If the widget is hidden, animate to 1.0 (fully visible).
-                    opacity: _isShowClose ? 1.0 : 0.0,
-                    duration: const Duration(milliseconds: 100),
-                    child: widget.customHeader ??
-                        Container(
-                          width: double.infinity,
-                          height: top,
-                          decoration: BoxDecoration(
-                              color: Colors.grey[100],
-                              border: Border(
-                                  bottom: BorderSide(
-                                      color: Colors.grey.withOpacity(0.2)))),
-                          alignment: Alignment.centerLeft,
-                          child: Padding(
-                            padding: EdgeInsets.only(top: top / 2),
-                            child: IconButton(
-                                onPressed: () {
-                                  Navigator.pop(context);
-                                },
-                                icon: widget.iconBackHeader ??
-                                    const Icon(
-                                      Icons.arrow_back_ios,
-                                      color: Colors.black,
-                                    )),
+        onTap: () {
+          setState(() {
+            _isShowClose = !_isShowClose;
+          });
+        },
+        child: Container(
+          decoration: widget.backgroundDecoration,
+          constraints: BoxConstraints.expand(
+            height: MediaQuery.of(context).size.height,
+          ),
+          child: Stack(
+            children: <Widget>[
+              PhotoViewGallery.builder(
+                scrollPhysics: const BouncingScrollPhysics(),
+                builder: _buildItem,
+                itemCount: widget.images.length,
+                loadingBuilder: widget.loadingBuilder,
+                backgroundDecoration: widget.backgroundDecoration,
+                pageController: widget.pageController,
+                onPageChanged: widget.onPageChanged,
+                scrollDirection: widget.scrollDirection,
+              ),
+              AnimatedOpacity(
+                // If the widget is visible, animate to 0.0 (invisible).
+                // If the widget is hidden, animate to 1.0 (fully visible).
+                opacity: _isShowClose ? 1.0 : 0.0,
+                duration: const Duration(milliseconds: 100),
+                child:
+                    widget.customHeader ??
+                    Container(
+                      width: double.infinity,
+                      height: top,
+                      decoration: BoxDecoration(
+                        color: Colors.grey[100],
+                        border: Border(
+                          bottom: BorderSide(
+                            color: Colors.grey.withValues(alpha: 0.2),
                           ),
-                        )),
-                if (widget.customFooter != null)
-                  AnimatedOpacity(
-                      // If the widget is visible, animate to 0.0 (invisible).
-                      // If the widget is hidden, animate to 1.0 (fully visible).
-                      opacity: _isShowClose ? 1.0 : 0.0,
-                      duration: const Duration(milliseconds: 100),
-                      child: widget.customFooter!),
-                if (widget.children != null) ...widget.children!
-              ],
-            ),
-          )),
+                        ),
+                      ),
+                      alignment: Alignment.centerLeft,
+                      child: Padding(
+                        padding: EdgeInsets.only(top: top / 2),
+                        child: IconButton(
+                          onPressed: () {
+                            Navigator.pop(context);
+                          },
+                          icon:
+                              widget.iconBackHeader ??
+                              const Icon(
+                                Icons.arrow_back_ios,
+                                color: Colors.black,
+                              ),
+                        ),
+                      ),
+                    ),
+              ),
+              if (widget.customFooter != null)
+                AnimatedOpacity(
+                  // If the widget is visible, animate to 0.0 (invisible).
+                  // If the widget is hidden, animate to 1.0 (fully visible).
+                  opacity: _isShowClose ? 1.0 : 0.0,
+                  duration: const Duration(milliseconds: 100),
+                  child: widget.customFooter!,
+                ),
+              if (widget.children != null) ...widget.children!,
+            ],
+          ),
+        ),
+      ),
     );
   }
 
@@ -147,30 +156,38 @@ class _MyWidgetPhotoViewCustomState extends State<MyWidgetPhotoViewCustom> {
 
   PhotoViewGalleryPageOptions _buildItem(BuildContext context, int index) {
     if (widget.images[index].bytes != null) {
-      return _customChild(Image.memory(widget.images[index].bytes!),
-          index: index);
+      return _customChild(
+        Image.memory(widget.images[index].bytes!),
+        index: index,
+      );
     }
 
-    bool isFromUrl = (widget.images[index].url ?? '').contains('http') ||
+    bool isFromUrl =
+        (widget.images[index].url ?? '').contains('http') ||
         (widget.images[index].url ?? '').contains('https');
 
     if (!kIsWeb) {
       bool isFileFromDesktop =
           (Platform.isMacOS || Platform.isWindows || Platform.isLinux) &&
-              !isFromUrl;
+          !isFromUrl;
       bool imageFile = widget.images[index].file != null;
       if (imageFile || isFileFromDesktop) {
         return _customChild(
-            Image.file(imageFile
+          Image.file(
+            imageFile
                 ? widget.images[index].file!
-                : File(widget.images[index].url!)),
-            index: index);
+                : File(widget.images[index].url!),
+          ),
+          index: index,
+        );
       }
     }
 
-    ImageProvider<Object>? imageProvider = (isFromUrl
-        ? NetworkImage(widget.images[index].url!)
-        : AssetImage(widget.images[index].url!)) as ImageProvider<Object>?;
+    ImageProvider<Object>? imageProvider =
+        (isFromUrl
+                ? NetworkImage(widget.images[index].url!)
+                : AssetImage(widget.images[index].url!))
+            as ImageProvider<Object>?;
     return PhotoViewGalleryPageOptions(
       imageProvider: imageProvider,
       initialScale: PhotoViewComputedScale.contained,

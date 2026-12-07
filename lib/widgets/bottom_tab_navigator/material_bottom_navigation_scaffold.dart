@@ -1,5 +1,5 @@
 import 'package:collection/collection.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'index.dart';
 
@@ -12,7 +12,7 @@ class MyWidgetMaterialBottomNavigationScaffold extends StatefulWidget {
     required this.selectedIndex,
     required this.selectedLabelStyle,
     required this.unselectedLabelStyle,
-    Key? key,
+    super.key,
     this.customBottomBar,
     required this.selectedItemColor,
     required this.unselectedItemColor,
@@ -25,7 +25,7 @@ class MyWidgetMaterialBottomNavigationScaffold extends StatefulWidget {
     this.showSelectedLabels = true,
     this.showUnselectedLabels = true,
     this.height,
-  }) : super(key: key);
+  });
 
   /// List of the tabs to be displayed with their respective navigator's keys.
   final List<MyWidgetBottomNavigationTab> navigationBarItems;
@@ -71,14 +71,13 @@ class _MaterialBottomNavigationScaffoldState
     super.initState();
   }
 
-  _onLoadData() {
+  void _onLoadData() {
     _initAnimationControllers();
     _initMaterialNavigationBarItems();
 
-    _shouldBuildTab.addAll(List<bool>.filled(
-      widget.navigationBarItems.length,
-      false,
-    ));
+    _shouldBuildTab.addAll(
+      List<bool>.filled(widget.navigationBarItems.length, false),
+    );
   }
 
   void _initMaterialNavigationBarItems() {
@@ -123,9 +122,12 @@ class _MaterialBottomNavigationScaffoldState
 
   @override
   void didUpdateWidget(
-      covariant MyWidgetMaterialBottomNavigationScaffold oldWidget) {
-    if (!const IterableEquality()
-        .equals(_navigationBarItems, widget.navigationBarItems)) {
+    covariant MyWidgetMaterialBottomNavigationScaffold oldWidget,
+  ) {
+    if (!const IterableEquality().equals(
+      _navigationBarItems,
+      widget.navigationBarItems,
+    )) {
       _navigationBarItems = widget.navigationBarItems;
       _materialNavigationBarItems.clear();
       _animationControllers.clear();
@@ -140,51 +142,50 @@ class _MaterialBottomNavigationScaffoldState
 
   @override
   Widget build(BuildContext context) => Scaffold(
-        extendBody: widget.extendBody,
-        // The Stack is what allows us to retain state across tab
-        // switches by keeping all of our views in the widget tree.
-        body: Stack(
-          fit: StackFit.expand,
-          children: _materialNavigationBarItems
-              .map(
-                (barItem) => _buildPageFlow(
-                  context,
-                  _materialNavigationBarItems.indexOf(barItem),
-                  barItem,
-                ),
-              )
-              .toList(),
-        ),
-        bottomNavigationBar: Container(
-            padding: widget.padding,
-            color: widget.backgroundColor,
-            height: widget.height,
-            child: Stack(
-              children: [
-                if (widget.customBottomBarBehind != null)
-                  widget.customBottomBarBehind!,
-                BottomNavigationBar(
-                  showSelectedLabels: widget.showSelectedLabels,
-                  showUnselectedLabels: widget.showUnselectedLabels,
-                  backgroundColor: widget.backgroundColor,
-                  currentIndex: widget.selectedIndex,
-                  elevation: widget.elevation,
-                  items: _materialNavigationBarItems
-                      .map(
-                        (item) => item.bottomNavigationBarItem,
-                      )
-                      .toList(),
-                  onTap: widget.onItemSelected,
-                  type: BottomNavigationBarType.fixed,
-                  selectedLabelStyle: widget.selectedLabelStyle,
-                  unselectedLabelStyle: widget.unselectedLabelStyle,
-                  selectedItemColor: widget.selectedItemColor,
-                  unselectedItemColor: widget.unselectedItemColor,
-                ),
-                if (widget.customBottomBar != null) widget.customBottomBar!,
-              ],
-            )),
-      );
+    extendBody: widget.extendBody,
+    // The Stack is what allows us to retain state across tab
+    // switches by keeping all of our views in the widget tree.
+    body: Stack(
+      fit: StackFit.expand,
+      children: _materialNavigationBarItems
+          .map(
+            (barItem) => _buildPageFlow(
+              context,
+              _materialNavigationBarItems.indexOf(barItem),
+              barItem,
+            ),
+          )
+          .toList(),
+    ),
+    bottomNavigationBar: Container(
+      padding: widget.padding,
+      color: widget.backgroundColor,
+      height: widget.height,
+      child: Stack(
+        children: [
+          if (widget.customBottomBarBehind != null)
+            widget.customBottomBarBehind!,
+          BottomNavigationBar(
+            showSelectedLabels: widget.showSelectedLabels,
+            showUnselectedLabels: widget.showUnselectedLabels,
+            backgroundColor: widget.backgroundColor,
+            currentIndex: widget.selectedIndex,
+            elevation: widget.elevation,
+            items: _materialNavigationBarItems
+                .map((item) => item.bottomNavigationBarItem)
+                .toList(),
+            onTap: widget.onItemSelected,
+            type: BottomNavigationBarType.fixed,
+            selectedLabelStyle: widget.selectedLabelStyle,
+            unselectedLabelStyle: widget.unselectedLabelStyle,
+            selectedItemColor: widget.selectedItemColor,
+            unselectedItemColor: widget.unselectedItemColor,
+          ),
+          if (widget.customBottomBar != null) widget.customBottomBar!,
+        ],
+      ),
+    ),
+  );
 
   // The best practice here would be to extract this to another Widget,
   // however, moving it to a separate class would only harm the
@@ -243,15 +244,11 @@ class _MaterialBottomNavigationScaffoldState
 /// in order to use it within the KeyedSubtree widget.
 class _MaterialBottomNavigationTab extends MyWidgetBottomNavigationTab {
   const _MaterialBottomNavigationTab({
-    required BottomNavigationBarItem bottomNavigationBarItem,
-    required GlobalKey<NavigatorState> navigatorKey,
-    required WidgetBuilder initialPageBuilder,
+    required super.bottomNavigationBarItem,
+    required super.navigatorKey,
+    required super.initialPageBuilder,
     required this.subtreeKey,
-  }) : super(
-          bottomNavigationBarItem: bottomNavigationBarItem,
-          navigatorKey: navigatorKey,
-          initialPageBuilder: initialPageBuilder,
-        );
+  });
 
   final GlobalKey subtreeKey;
 }

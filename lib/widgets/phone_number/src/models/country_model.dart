@@ -51,7 +51,8 @@ class Country {
   }
 
   @override
-  String toString() => '[Country] { '
+  String toString() =>
+      '[Country] { '
       'name: $name, '
       'alpha2: $alpha2Code, '
       'alpha3: $alpha3Code, '

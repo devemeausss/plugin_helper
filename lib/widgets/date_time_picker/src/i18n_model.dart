@@ -35,7 +35,7 @@ enum LocaleType {
   tw,
   fi,
   uk,
-  he
+  he,
 }
 
 final _i18nModel = <LocaleType, Map<String, Object>>{
@@ -55,7 +55,7 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'កញ្ញា',
       'តុលា',
       'វិច្ឆិកា',
-      'ធ្នូ'
+      'ធ្នូ',
     ],
     'monthLong': [
       'មករា',
@@ -69,7 +69,7 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'កញ្ញា',
       'តុលា',
       'វិច្ឆិកា',
-      'ធ្នូ'
+      'ធ្នូ',
     ],
     'day': ['ច័ន្ទ', 'អង្គារ', 'ពុធ', 'ព្រហស្បតិ៍', 'សុក្រ', 'សៅរ៍', 'អាទិត្យ'],
     'am': 'ព្រឹក',
@@ -91,7 +91,7 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'Sep',
       'Oct',
       'Nov',
-      'Dec'
+      'Dec',
     ],
     'monthLong': [
       'January',
@@ -105,11 +105,11 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'September',
       'October',
       'November',
-      'December'
+      'December',
     ],
     'day': ['Mon', 'Tue', 'Wed', 'Thur', 'Fri', 'Sat', 'Sun'],
     'am': 'AM',
-    'pm': 'PM'
+    'pm': 'PM',
   },
   LocaleType.mn: {
     'cancel': 'Гарах',
@@ -127,7 +127,7 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       '9-р сар',
       '10-р сар',
       '11-р сар',
-      '12-р сар'
+      '12-р сар',
     ],
     'monthLong': [
       '1-р сарын ',
@@ -141,11 +141,11 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       '9-р сарын ',
       '10-р сарын ',
       '11-р сарын ',
-      '12-р сарын '
+      '12-р сарын ',
     ],
     'day': ['Дав', 'Мяг', 'Лха', 'Пүр', 'Баа', 'Бям', 'Ням'],
     'am': 'AM',
-    'pm': 'PM'
+    'pm': 'PM',
   },
   LocaleType.fa: {
     'cancel': 'لغو',
@@ -186,10 +186,10 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'پنج شنبه',
       'جمعه',
       'شنبه',
-      'یکشنبه'
+      'یکشنبه',
     ],
     'am': 'صبح',
-    'pm': 'عصر'
+    'pm': 'عصر',
   },
   LocaleType.zh: {
     //Chinese
@@ -208,7 +208,7 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       '九月',
       '十月',
       '十一月',
-      '十二月'
+      '十二月',
     ],
     'monthLong': [
       '一月',
@@ -222,11 +222,11 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       '九月',
       '十月',
       '十一月',
-      '十二月'
+      '十二月',
     ],
     'day': ['星期一', '星期二', '星期三', '星期四', '星期五', '星期六', '星期日'],
     'am': '上午',
-    'pm': '下午'
+    'pm': '下午',
   },
   LocaleType.tw: {
     //Traditional Chinese
@@ -245,7 +245,7 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       '九月',
       '十月',
       '十一月',
-      '十二月'
+      '十二月',
     ],
     'monthLong': [
       '一月',
@@ -259,11 +259,11 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       '九月',
       '十月',
       '十一月',
-      '十二月'
+      '十二月',
     ],
     'day': ['星期一', '星期二', '星期三', '星期四', '星期五', '星期六', '星期日'],
     'am': '上午',
-    'pm': '下午'
+    'pm': '下午',
   },
   LocaleType.nl: {
     //Dutch
@@ -298,17 +298,9 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'November',
       'December',
     ],
-    'day': [
-      'Ma',
-      'Di',
-      'Wo',
-      'Do',
-      'Vr',
-      'Za',
-      'Zo',
-    ],
+    'day': ['Ma', 'Di', 'Wo', 'Do', 'Vr', 'Za', 'Zo'],
     'am': 'AM',
-    'pm': 'PM'
+    'pm': 'PM',
   },
   LocaleType.ru: {
     'cancel': 'Отмена',
@@ -326,7 +318,7 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'Сен',
       'Окт',
       'Ноя',
-      'Дек'
+      'Дек',
     ],
     'monthLong': [
       'Январь',
@@ -340,11 +332,11 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'Сентябрь',
       'Октябрь',
       'Ноябрь',
-      'Декабрь'
+      'Декабрь',
     ],
     'day': ['Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб', 'Вс'],
     'am': 'AM',
-    'pm': 'PM'
+    'pm': 'PM',
   },
   LocaleType.it: {
     'cancel': 'Annulla',
@@ -362,7 +354,7 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'Set',
       'Ott',
       'Nov',
-      'Dic'
+      'Dic',
     ],
     'monthLong': [
       'Gennaio',
@@ -376,11 +368,11 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'Settembre',
       'Ottobre',
       'Novembre',
-      'Dicembre'
+      'Dicembre',
     ],
     'day': ['Lun', 'Mar', 'Mer', 'Giov', 'Ven', 'Sab', 'Dom'],
     'am': 'AM',
-    'pm': 'PM'
+    'pm': 'PM',
   },
   LocaleType.fr: {
     'cancel': 'Annuler',
@@ -398,7 +390,7 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'Sep',
       'Oct',
       'Nov',
-      'Déc'
+      'Déc',
     ],
     'monthLong': [
       'Janvier',
@@ -412,11 +404,11 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'Septembre',
       'Octobre',
       'Novembre',
-      'Décembre'
+      'Décembre',
     ],
     'day': ['Lun', 'Mar', 'Mer', 'Jeu', 'Ven', 'Sam', 'Dim'],
     'am': 'AM',
-    'pm': 'PM'
+    'pm': 'PM',
   },
   LocaleType.gr: {
     'cancel': 'Άκυρο',
@@ -434,7 +426,7 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'Σεπτ',
       'Οκτ',
       'Νοέμβρ',
-      'Δεκ'
+      'Δεκ',
     ],
     'monthLong': [
       'Ιανουάριος',
@@ -448,11 +440,11 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'Σεπτέμβριος',
       'Οκτώβριος',
       'Νοέμβριος',
-      'Δεκέμβριος'
+      'Δεκέμβριος',
     ],
     'day': ['Δευτ', 'Τρ', 'Τετ', 'Πεμ', 'Παρ', 'Σαβ', 'Κυρ'],
     'am': 'π.μ',
-    'pm': 'μ.μ'
+    'pm': 'μ.μ',
   },
   LocaleType.es: {
     'cancel': 'Cancelar',
@@ -470,7 +462,7 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'Sep',
       'Oct',
       'Nov',
-      'Dic'
+      'Dic',
     ],
     'monthLong': [
       'Enero',
@@ -484,11 +476,11 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'Septiembre',
       'Octubre',
       'Noviembre',
-      'Diciembre'
+      'Diciembre',
     ],
     'day': ['Lun', 'Mar', 'Mié', 'Jue', 'Vie', 'Sáb', 'Dom'],
     'am': 'AM',
-    'pm': 'PM'
+    'pm': 'PM',
   },
   LocaleType.pl: {
     'cancel': 'Anuluj',
@@ -506,7 +498,7 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'Wrz',
       'Paź',
       'Lis',
-      'Gru'
+      'Gru',
     ],
     'monthLong': [
       'Styczeń',
@@ -520,11 +512,11 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'Wrzesień',
       'Październik',
       'Listopad',
-      'Grudzień'
+      'Grudzień',
     ],
     'day': ['Pn', 'Wt', 'Śr', 'Cz', 'Pt', 'Sb', 'Nd'],
     'am': 'AM',
-    'pm': 'PM'
+    'pm': 'PM',
   },
   LocaleType.pt: {
     'cancel': 'Cancelar',
@@ -542,7 +534,7 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'Set',
       'Out',
       'Nov',
-      'Dez'
+      'Dez',
     ],
     'monthLong': [
       'Janeiro',
@@ -556,11 +548,11 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'Setembro',
       'Outubro',
       'Novembro',
-      'Dezembro'
+      'Dezembro',
     ],
     'day': ['Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb', 'Dom'],
     'am': 'AM',
-    'pm': 'PM'
+    'pm': 'PM',
   },
   LocaleType.ko: {
     'cancel': '취소',
@@ -578,7 +570,7 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       '9월',
       '10월',
       '11월',
-      '12월'
+      '12월',
     ],
     'monthLong': [
       '1월',
@@ -592,11 +584,11 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       '9월',
       '10월',
       '11월',
-      '12월'
+      '12월',
     ],
     'day': ['월', '화', '수', '목', '금', '토', '일'],
     'am': '오전',
-    'pm': '오후'
+    'pm': '오후',
   },
   LocaleType.kk: {
     'cancel': 'Жою',
@@ -614,7 +606,7 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'Қыр',
       'Қаз',
       'Қар',
-      'Жел'
+      'Жел',
     ],
     'monthLong': [
       'Қаңтар',
@@ -628,11 +620,11 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'Қыркүйек',
       'Қазан',
       'Қараша',
-      'Желтоқсан'
+      'Желтоқсан',
     ],
     'day': ['Дү', 'Сй', 'Ср', 'Бе', 'Жм', 'Сн', 'Же'],
     'am': 'AM',
-    'pm': 'PM'
+    'pm': 'PM',
   },
   LocaleType.ar: {
     'cancel': 'إنهاء',
@@ -650,7 +642,7 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'سبتمبر',
       'أكتوبر',
       'نوفمبر',
-      'ديسمبر'
+      'ديسمبر',
     ],
     'monthLong': [
       'يناير',
@@ -664,7 +656,7 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'سبتمبر',
       'أكتوبر',
       'نوفمبر',
-      'ديسمبر'
+      'ديسمبر',
     ],
     'day': [
       'الإثنين',
@@ -673,10 +665,10 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'الخميس',
       'الجمعه',
       'السبت',
-      'الاحد'
+      'الاحد',
     ],
     'am': 'ص',
-    'pm': 'م'
+    'pm': 'م',
   },
   LocaleType.tr: {
     'cancel': 'İptal',
@@ -694,7 +686,7 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'Eyl',
       'Eki',
       'Kas',
-      'Ara'
+      'Ara',
     ],
     'monthLong': [
       'Ocak',
@@ -708,11 +700,11 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'Eylül',
       'Ekim',
       'Kasım',
-      'Aralık'
+      'Aralık',
     ],
     'day': ['Pzt', 'Sal', 'Çarş', 'Perş', 'Cum', 'Ctes', 'Paz'],
     'am': 'ÖÖ',
-    'pm': 'ÖS'
+    'pm': 'ÖS',
   },
   LocaleType.az: {
     'cancel': 'Ləğv et',
@@ -730,7 +722,7 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'Sen',
       'Okt',
       'Noy',
-      'Dek'
+      'Dek',
     ],
     'monthLong': [
       'Yanvar',
@@ -744,11 +736,11 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'Sentyabr',
       'Oktyabr',
       'Noyabr',
-      'Dekabr'
+      'Dekabr',
     ],
     'day': ['B.E', 'Ç.A', 'Ç', 'C.A', 'C.', 'Ş.', 'B.'],
     'am': 'ÖÖ',
-    'pm': 'ÖS'
+    'pm': 'ÖS',
   },
   LocaleType.jp: {
     //Japanese
@@ -767,7 +759,7 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       '9月',
       '10月',
       '11月',
-      '12月'
+      '12月',
     ],
     'monthLong': [
       '1月',
@@ -781,11 +773,11 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       '9月',
       '10月',
       '11月',
-      '12月'
+      '12月',
     ],
     'day': ['月曜日', '火曜日', '水曜日', '木曜日', '金曜日', '土曜日', '日曜日'],
     'am': '午前',
-    'pm': '午後'
+    'pm': '午後',
   },
   LocaleType.de: {
     //German
@@ -804,7 +796,7 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'Sep',
       'Okt',
       'Nov',
-      'Dez'
+      'Dez',
     ],
     'monthLong': [
       'Januar',
@@ -818,14 +810,14 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'September',
       'Oktober',
       'November',
-      'Dezember'
+      'Dezember',
     ],
     'day': ['Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa', 'So'],
     'am': 'AM',
-    'pm': 'PM'
+    'pm': 'PM',
   },
   LocaleType.da: {
-//Danish
+    //Danish
     'cancel': 'Annullér',
     'done': 'OK',
     'today': 'I dag',
@@ -841,7 +833,7 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'sept',
       'okt',
       'nov',
-      'dec'
+      'dec',
     ],
     'monthLong': [
       'januar',
@@ -855,14 +847,14 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'september',
       'oktober',
       'november',
-      'december'
+      'december',
     ],
     'day': ['man', 'tirs', 'ons', 'tors', 'fre', 'lør', 'søn'],
     'am': 'AM',
-    'pm': 'PM'
+    'pm': 'PM',
   },
   LocaleType.bn: {
-//Bengali
+    //Bengali
     'cancel': 'বাতিল',
     'done': 'সম্পন্ন',
     'today': 'আজ',
@@ -878,7 +870,7 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       "সেপ্ট",
       "অক্ট",
       "নভেম্",
-      "ডিসেম্"
+      "ডিসেম্",
     ],
     'monthLong': [
       "জানুয়ারী",
@@ -892,7 +884,7 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       "সেপ্টেম্বর",
       "অক্টোবর",
       "নভেম্বর",
-      "ডিসেম্বর"
+      "ডিসেম্বর",
     ],
     'day': [
       "রবিবার",
@@ -904,7 +896,7 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       "শনিবার",
     ],
     'am': 'AM',
-    'pm': 'PM'
+    'pm': 'PM',
   },
   LocaleType.vi: {
     'cancel': 'Hủy bỏ',
@@ -922,7 +914,7 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'Thg9',
       'Thg10',
       'Thg11',
-      'Thg12'
+      'Thg12',
     ],
     'monthLong': [
       'Tháng 1',
@@ -936,14 +928,14 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'Tháng 9',
       'Tháng 10',
       'Tháng 11',
-      'Tháng 12'
+      'Tháng 12',
     ],
     'day': ['T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'CN'],
     'am': 'SA',
-    'pm': 'CH'
+    'pm': 'CH',
   },
   LocaleType.hy: {
-//Armenian
+    //Armenian
     'cancel': 'Չեղարկել',
     'done': 'հաստատել',
     'today': 'Այսօր',
@@ -959,7 +951,7 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'Սեպ',
       'Հոկ',
       'Նոյ',
-      'Դեկ'
+      'Դեկ',
     ],
     'monthLong': [
       'Հունվար',
@@ -973,11 +965,11 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'Սեպտեմբեր',
       'Հոկտեմբեր',
       'Նոյեմբեր',
-      'Դեկտեմբեր'
+      'Դեկտեմբեր',
     ],
     'day': ['Երկ', 'Երք', 'Չրք', 'Հնգ', 'Ուր', 'Շբթ', 'Կիր'],
     'am': 'AM',
-    'pm': 'PM'
+    'pm': 'PM',
   },
   LocaleType.id: {
     'cancel': 'Batal',
@@ -995,7 +987,7 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'Sep',
       'Okt',
       'Nov',
-      'Des'
+      'Des',
     ],
     'monthLong': [
       'Januari',
@@ -1009,11 +1001,11 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'September',
       'Oktober',
       'November',
-      'Desember'
+      'Desember',
     ],
     'day': ['Sen', 'Sel', 'Rab', 'Kam', 'Jum', 'Sab', 'Min'],
     'am': 'AM',
-    'pm': 'PM'
+    'pm': 'PM',
   },
   LocaleType.bg: {
     'cancel': 'Отказ',
@@ -1031,7 +1023,7 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'Сен',
       'Окт',
       'Ное',
-      'Дек'
+      'Дек',
     ],
     'monthLong': [
       'Януари',
@@ -1045,11 +1037,11 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'Септември',
       'Октомври',
       'Ноември',
-      'Декември'
+      'Декември',
     ],
     'day': ['Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб', 'Нд'],
     'am': 'AM',
-    'pm': 'PM'
+    'pm': 'PM',
   },
   LocaleType.eu: {
     // basque
@@ -1068,7 +1060,7 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'ira.',
       'urr.',
       'aza.',
-      'abe.'
+      'abe.',
     ],
     'monthLong': [
       'urtarrila',
@@ -1082,11 +1074,11 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'iraila',
       'urria',
       'azaroa',
-      'abendua'
+      'abendua',
     ],
     'day': ['al.', 'ar.', 'az.', 'og.', 'or.', 'lr.', 'ig.'],
     'am': 'AM',
-    'pm': 'PM'
+    'pm': 'PM',
   },
   LocaleType.cat: {
     // catalan
@@ -1105,7 +1097,7 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'Set',
       'Oct',
       'Nov',
-      'Des'
+      'Des',
     ],
     'monthLong': [
       'Gener',
@@ -1119,11 +1111,11 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'Setembre',
       'Octubre',
       'Novembre',
-      'Desembre'
+      'Desembre',
     ],
     'day': ['Dl', 'Dt', 'Dc', 'Dj', 'Dv', 'Ds', 'Dg'],
     'am': 'AM',
-    'pm': 'PM'
+    'pm': 'PM',
   },
   LocaleType.th: {
     //thai
@@ -1142,7 +1134,7 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'ก.ย',
       'ต.ค',
       'พ.ย',
-      'ธ.ค'
+      'ธ.ค',
     ],
     'monthLong': [
       'มกราคม',
@@ -1156,11 +1148,11 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'กันยายน',
       'ตุลาคม',
       'พฤศจิกายน',
-      'ธันวาคม'
+      'ธันวาคม',
     ],
     'day': ['จ.', 'อ.', 'พ.', 'พฤ.', 'ศ.', 'ส.', 'อา.'],
     'am': 'AM',
-    'pm': 'PM'
+    'pm': 'PM',
   },
   LocaleType.si: {
     //Slovenian
@@ -1179,7 +1171,7 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'sep',
       'okt',
       'nov',
-      'dec'
+      'dec',
     ],
     'monthLong': [
       'januar',
@@ -1193,11 +1185,11 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'september',
       'oktober',
       'november',
-      'december'
+      'december',
     ],
     'day': ['pon', 'tor', 'sre', 'čet', 'pet', 'sob', 'ned'],
     'am': '',
-    'pm': ''
+    'pm': '',
   },
   LocaleType.no: {
     'cancel': 'Avbryt',
@@ -1215,7 +1207,7 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'Sep',
       'Okt',
       'Nov',
-      'Des'
+      'Des',
     ],
     'monthLong': [
       'Januar',
@@ -1229,11 +1221,11 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'September',
       'Oktober',
       'November',
-      'Desember'
+      'Desember',
     ],
     'day': ['Man', 'Tir', 'Ons', 'Tor', 'Fre', 'Lør', 'Søn'],
     'am': '',
-    'pm': ''
+    'pm': '',
   },
   LocaleType.sq: {
     'cancel': 'Anulo',
@@ -1251,7 +1243,7 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'Sht',
       'Tet',
       'Nen',
-      'Dhj'
+      'Dhj',
     ],
     'monthLong': [
       'Janar',
@@ -1265,11 +1257,11 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'Shtator',
       'Tetor',
       'Nentor',
-      'Dhjetor'
+      'Dhjetor',
     ],
     'day': ['Hen', 'Mar', 'Mer', 'Enj', 'Pre', 'Sht', 'Die'],
     'am': 'PD',
-    'pm': 'MD'
+    'pm': 'MD',
   },
   LocaleType.sv: {
     'cancel': 'Avbryt',
@@ -1287,7 +1279,7 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'Sep',
       'Okt',
       'Nov',
-      'Dec'
+      'Dec',
     ],
     'monthLong': [
       'Januari',
@@ -1301,11 +1293,11 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'September',
       'Oktober',
       'November',
-      'December'
+      'December',
     ],
     'day': ['Mån', 'Tis', 'Ons', 'Tor', 'Fre', 'Lör', 'Sön'],
     'am': 'AM',
-    'pm': 'PM'
+    'pm': 'PM',
   },
   LocaleType.fi: {
     'cancel': 'Peruuta',
@@ -1323,7 +1315,7 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'Syys',
       'Loka',
       'Marras',
-      'Joulu'
+      'Joulu',
     ],
     'monthLong': [
       'Tammikuu',
@@ -1337,11 +1329,11 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'Syyskuu',
       'Lokakuu',
       'Marraskuu',
-      'Joulukuu'
+      'Joulukuu',
     ],
     'day': ['Ma', 'Ti', 'Ke', 'To', 'Pe', 'La', 'Su'],
     'am': 'AM',
-    'pm': 'PM'
+    'pm': 'PM',
   },
   LocaleType.uk: {
     'cancel': 'Скасувати',
@@ -1359,7 +1351,7 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'Вер',
       'Жовт',
       'Лист',
-      'Груд'
+      'Груд',
     ],
     'monthLong': [
       'Січень',
@@ -1373,11 +1365,11 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'Вересень',
       'Жовтень',
       'Листопад',
-      'Грудень'
+      'Грудень',
     ],
     'day': ['Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб', 'Нд'],
     'am': 'AM',
-    'pm': 'PM'
+    'pm': 'PM',
   },
   LocaleType.he: {
     'cancel': 'ביטול',
@@ -1395,7 +1387,7 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'ספט׳',
       'אוק׳',
       'נוב׳',
-      'דצמ׳'
+      'דצמ׳',
     ],
     'monthLong': [
       'ינואר',
@@ -1409,12 +1401,12 @@ final _i18nModel = <LocaleType, Map<String, Object>>{
       'ספטמבר',
       'אוקטובר',
       'נובמבר',
-      'דצמבר'
+      'דצמבר',
     ],
     'day': ['ראשון', 'שני', 'שלישי', 'רביעי', 'חמישי', 'שישי', 'שבת'],
     'am': 'לפנה״צ',
     'pm': 'אחה״צ',
-  }
+  },
 };
 
 /// Get international object for [localeType]

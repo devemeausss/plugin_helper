@@ -10,36 +10,40 @@ environment:
 dependencies:
     flutter:
         sdk: flutter
-    shared_preferences: ^2.5.3
-    flutter_secure_storage: ^9.2.4
-    intl: ^0.20.2
-    dio: ^5.9.0
-    path_provider: ^2.1.5
-    permission_handler: ^12.0.1
-    image_picker: ^1.2.1
-    file_picker: ^10.3.8
-    url_launcher: ^6.3.2
+    shared_preferences: ^2.5.6
+    flutter_secure_storage: ^11.2.0
+    intl: ^0.20.3
+    dio: ^5.11.1
+    path_provider: ^2.1.6
+    permission_handler: ^13.0.2
+    image_picker: ^1.2.4
+    url_launcher: ^6.3.3
     http: ^1.6.0
-    new_version_plus: ^0.1.2
-    cached_network_image: ^3.4.1
-    custom_refresh_indicator: ^4.0.1
+    cached_network_image: ^4.1.1
+    custom_refresh_indicator: ^4.1.0
     pin_code_fields:
         git:
             url: https://github.com/devemeausss/pin_code_fields
-            ref: 899023d4b808aec7492538d92f3c62f9d3cae2ea
+            ref: 8c58331241dd52b9ac5f0ed22e9a88dd8a27b370
     mime_type: ^1.0.1
     libphonenumber_plugin: ^0.3.3
-    equatable: ^2.0.8
+    equatable: ^3.0.0
     collection: ^1.19.1
-    image: ^4.7.2
-    flutter_svg: ^2.2.3
+    image: ^4.13.1
+    flutter_svg: ^2.5.1
     photo_view: ^0.15.0
     path: ^1.9.1
     overlay_support: ^2.1.0
-    share_plus: ^12.0.1
-    video_player: ^2.10.1
+    video_player: ^2.14.1
     audio_video_progress_bar: ^2.0.3
-    extended_image: ^10.0.1
+    extended_image: ^10.1.0
+    share_plus: ^13.3.1
+    file_picker: ^13.4.1
+    new_version_plus: ^0.1.2
+    material_ui: ^1.12.0
+    
+dependency_overrides:
+  package_info_plus: ^10.1.0
 
 dev_dependencies:
     flutter_test:

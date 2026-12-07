@@ -1,5 +1,5 @@
-import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:pin_code_fields/pin_code_fields.dart';
 
 /// A widget which will help you to generate pin code fields.
@@ -85,35 +85,35 @@ class MyWidgetPinPut extends StatelessWidget {
   ///A list of [TextInputFormatter] that goes to the TextField
   final List<TextInputFormatter> inputFormatters;
 
-  const MyWidgetPinPut(
-      {Key? key,
-      this.onCompleted,
-      required this.controller,
-      required this.paddingHorizontal,
-      this.radius = 5.0,
-      this.obscureText = false,
-      this.obscuringCharacter = '*',
-      this.obscuringWidget,
-      this.boxShadows,
-      required this.onChanged,
-      this.activeFillColor,
-      this.inactiveColor,
-      this.activeColor,
-      this.inactiveFillColor,
-      this.selectedFillColor,
-      this.selectedColor,
-      this.borderWidth,
-      this.shape,
-      this.widthPinput,
-      this.heightPinput,
-      required this.textStyle,
-      this.autoFocus = false,
-      this.length,
-      this.textActiveColor,
-      this.textInactiveColor,
-      this.textSelectedColor,
-      this.inputFormatters = const <TextInputFormatter>[]})
-      : super(key: key);
+  const MyWidgetPinPut({
+    super.key,
+    this.onCompleted,
+    required this.controller,
+    required this.paddingHorizontal,
+    this.radius = 5.0,
+    this.obscureText = false,
+    this.obscuringCharacter = '*',
+    this.obscuringWidget,
+    this.boxShadows,
+    required this.onChanged,
+    this.activeFillColor,
+    this.inactiveColor,
+    this.activeColor,
+    this.inactiveFillColor,
+    this.selectedFillColor,
+    this.selectedColor,
+    this.borderWidth,
+    this.shape,
+    this.widthPinput,
+    this.heightPinput,
+    required this.textStyle,
+    this.autoFocus = false,
+    this.length,
+    this.textActiveColor,
+    this.textInactiveColor,
+    this.textSelectedColor,
+    this.inputFormatters = const <TextInputFormatter>[],
+  });
   @override
   Widget build(BuildContext context) {
     double width = MediaQuery.of(context).size.width;
@@ -154,13 +154,14 @@ class MyWidgetPinPut extends StatelessWidget {
       controller: controller,
       keyboardType: TextInputType.number,
       autoDisposeControllers: false,
-      boxShadows: boxShadows ??
+      boxShadows:
+          boxShadows ??
           const [
             BoxShadow(
               offset: Offset(0, 1),
               color: Colors.black12,
               blurRadius: 10,
-            )
+            ),
           ],
       onCompleted: (v) {
         if (onCompleted != null) onCompleted!(v);

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:plugin_helper/widgets/phone_number/src/models/country_model.dart';
 import 'package:plugin_helper/widgets/phone_number/src/utils/util.dart';
 
@@ -18,7 +18,7 @@ class Item extends StatelessWidget {
   final double? width, height;
 
   const Item({
-    Key? key,
+    super.key,
     this.country,
     this.showFlag,
     this.useEmoji,
@@ -32,39 +32,36 @@ class Item extends StatelessWidget {
     this.radius,
     this.width,
     this.height,
-  }) : super(key: key);
+  });
 
   @override
   Widget build(BuildContext context) {
     String dialCode = (country?.dialCode ?? '');
     return Container(
-        decoration: boxDecoration,
-        child: Row(
-          textDirection: TextDirection.ltr,
-          mainAxisAlignment: MainAxisAlignment.start,
-          mainAxisSize: MainAxisSize.min,
-          children: <Widget>[
-            if (iconLeft != null) iconLeft!,
-            if (showFlag!)
-              Padding(
-                padding: flagPadding ?? EdgeInsets.zero,
-                child: Flag(
-                  country: country,
-                  showFlag: showFlag,
-                  useEmoji: useEmoji,
-                  height: height,
-                  width: width,
-                  radius: radius,
-                ),
+      decoration: boxDecoration,
+      child: Row(
+        textDirection: TextDirection.ltr,
+        mainAxisAlignment: MainAxisAlignment.start,
+        mainAxisSize: MainAxisSize.min,
+        children: <Widget>[
+          if (iconLeft != null) iconLeft!,
+          if (showFlag!)
+            Padding(
+              padding: flagPadding ?? EdgeInsets.zero,
+              child: Flag(
+                country: country,
+                showFlag: showFlag,
+                useEmoji: useEmoji,
+                height: height,
+                width: width,
+                radius: radius,
               ),
-            Text(
-              dialCode,
-              textDirection: TextDirection.ltr,
-              style: textStyle,
             ),
-            if (iconRight != null) iconRight!,
-          ],
-        ));
+          Text(dialCode, textDirection: TextDirection.ltr, style: textStyle),
+          if (iconRight != null) iconRight!,
+        ],
+      ),
+    );
   }
 }
 
@@ -75,37 +72,37 @@ class Flag extends StatelessWidget {
   final double? radius;
   final double? width, height;
 
-  const Flag(
-      {Key? key,
-      this.country,
-      this.showFlag,
-      this.useEmoji,
-      this.radius,
-      this.width,
-      this.height})
-      : super(key: key);
+  const Flag({
+    super.key,
+    this.country,
+    this.showFlag,
+    this.useEmoji,
+    this.radius,
+    this.width,
+    this.height,
+  });
 
   @override
   Widget build(BuildContext context) {
     return country != null && showFlag!
         ? useEmoji!
-            ? Text(
-                Utils.generateFlagEmojiUnicode(country?.alpha2Code ?? ''),
-                style: Theme.of(context).textTheme.headlineSmall,
-              )
-            : ClipRRect(
-                borderRadius: BorderRadius.circular(radius ?? 0),
-                child: Image.asset(
-                  country!.flagUri,
-                  width: width ?? 32.0,
-                  height: height,
-                  fit: BoxFit.cover,
-                  package: 'plugin_helper',
-                  errorBuilder: (context, error, stackTrace) {
-                    return const SizedBox.shrink();
-                  },
-                ),
-              )
+              ? Text(
+                  Utils.generateFlagEmojiUnicode(country?.alpha2Code ?? ''),
+                  style: Theme.of(context).textTheme.headlineSmall,
+                )
+              : ClipRRect(
+                  borderRadius: BorderRadius.circular(radius ?? 0),
+                  child: Image.asset(
+                    country!.flagUri,
+                    width: width ?? 32.0,
+                    height: height,
+                    fit: BoxFit.cover,
+                    package: 'plugin_helper',
+                    errorBuilder: (context, error, stackTrace) {
+                      return const SizedBox.shrink();
+                    },
+                  ),
+                )
         : const SizedBox.shrink();
   }
 }

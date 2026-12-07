@@ -1,15 +1,15 @@
 import 'package:file_picker/file_picker.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:image_picker/image_picker.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:permission_handler/permission_handler.dart';
 
 /// This plugin helper retrieves file in the device
 class MyPluginPickerFile {
   static Future<PickedFile?>? pickerFileCustom() async {
-    FilePickerResult? result = await FilePicker.platform.pickFiles();
-    if (result != null) {
-      PickedFile file = PickedFile(result.files.first.path!);
+    List<PlatformFile> results = await FilePicker.pickFiles();
+    if (results.isNotEmpty) {
+      PickedFile file = PickedFile(results.first.path!);
       return file;
     }
     return null;

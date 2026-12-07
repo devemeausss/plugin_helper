@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'date_time_picker/flutter_datetime_picker.dart';
 
@@ -6,21 +6,21 @@ enum DateType { datePicker, dateTimePicker, timePicker, timePicker24h }
 
 /// Allows users to easily select a day.
 class MyWidgetDatePicker extends StatelessWidget {
-  const MyWidgetDatePicker(
-      {Key? key,
-      required this.onPress,
-      this.initialDate,
-      this.lastDate,
-      this.firstDate,
-      this.onTap,
-      required this.itemStyle,
-      required this.cancelStyle,
-      required this.doneStyle,
-      required this.child,
-      this.theme,
-      this.locale,
-      this.dateType = DateType.datePicker})
-      : super(key: key);
+  const MyWidgetDatePicker({
+    super.key,
+    required this.onPress,
+    this.initialDate,
+    this.lastDate,
+    this.firstDate,
+    this.onTap,
+    required this.itemStyle,
+    required this.cancelStyle,
+    required this.doneStyle,
+    required this.child,
+    this.theme,
+    this.locale,
+    this.dateType = DateType.datePicker,
+  });
   final Function(DateTime) onPress;
 
   /// Display current date on the bottom sheet.
@@ -113,16 +113,17 @@ class MyWidgetDatePicker extends StatelessWidget {
     );
   }
 
-  _onConfirm(DateTime date) {
+  void _onConfirm(DateTime date) {
     onPress(date);
   }
 
   DatePickerCustomTheme get _theme =>
       theme ??
       DatePickerCustomTheme(
-          headerColor: Colors.white,
-          backgroundColor: Colors.white,
-          itemStyle: itemStyle,
-          cancelStyle: cancelStyle,
-          doneStyle: doneStyle);
+        headerColor: Colors.white,
+        backgroundColor: Colors.white,
+        itemStyle: itemStyle,
+        cancelStyle: cancelStyle,
+        doneStyle: doneStyle,
+      );
 }

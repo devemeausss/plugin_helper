@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:plugin_helper/index.dart';
 
 /// Only Android.
@@ -7,8 +7,7 @@ class MyWidgetDoubleCheckToCloseApp extends StatefulWidget {
   final Widget child;
   final String message;
   const MyWidgetDoubleCheckToCloseApp(
-      {Key? key, required this.child, required this.message})
-      : super(key: key);
+      {super.key, required this.child, required this.message});
   @override
   _DoubleCheckToCloseAppState createState() => _DoubleCheckToCloseAppState();
 }

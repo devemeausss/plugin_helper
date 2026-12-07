@@ -68,8 +68,8 @@ class Countries {
         "zh_TW": "阿富汗",
         "tr": "Afganistan",
         "ro": "Afganistan",
-        "ar": "أفغانستان"
-      }
+        "ar": "أفغانستان",
+      },
     },
     {
       "num_code": "248",
@@ -97,8 +97,8 @@ class Countries {
         "zh_TW": "奧蘭群島",
         "tr": "Åland",
         "ro": "Insulele Åland",
-        "ar": "جزر أولاند"
-      }
+        "ar": "جزر أولاند",
+      },
     },
     {
       "num_code": "8",
@@ -126,8 +126,8 @@ class Countries {
         "zh_TW": "阿爾巴尼亞",
         "tr": "Arnavutluk",
         "ro": "Albania",
-        "ar": "ألبانيا"
-      }
+        "ar": "ألبانيا",
+      },
     },
     {
       "num_code": "12",
@@ -155,8 +155,8 @@ class Countries {
         "zh_TW": "阿爾及利亞",
         "tr": "Cezayir",
         "ro": "Algeria",
-        "ar": "الجزائر"
-      }
+        "ar": "الجزائر",
+      },
     },
     {
       "num_code": "16",
@@ -184,8 +184,8 @@ class Countries {
         "zh_TW": "美屬薩摩亞",
         "tr": "Amerikan Samoası",
         "ro": "Samoa Americană",
-        "ar": "ساموا الأمريكية"
-      }
+        "ar": "ساموا الأمريكية",
+      },
     },
     {
       "num_code": "20",
@@ -213,8 +213,8 @@ class Countries {
         "zh_TW": "安道爾",
         "tr": "Andora",
         "ro": "Andorra",
-        "ar": "أندورا"
-      }
+        "ar": "أندورا",
+      },
     },
     {
       "num_code": "24",
@@ -242,8 +242,8 @@ class Countries {
         "zh_TW": "安哥拉",
         "tr": "Angola",
         "ro": "Angola",
-        "ar": "أنغولا"
-      }
+        "ar": "أنغولا",
+      },
     },
     {
       "num_code": "660",
@@ -271,8 +271,8 @@ class Countries {
         "zh_TW": "安圭拉",
         "tr": "Anguilla",
         "ro": "Anguilla",
-        "ar": "أنغويلا"
-      }
+        "ar": "أنغويلا",
+      },
     },
     {
       "num_code": "10",
@@ -300,8 +300,8 @@ class Countries {
         "zh_TW": "南極",
         "tr": "Antarktika",
         "ro": "Antarctica",
-        "ar": "القارة القطبية الجنوبية"
-      }
+        "ar": "القارة القطبية الجنوبية",
+      },
     },
     {
       "num_code": "28",
@@ -329,8 +329,8 @@ class Countries {
         "zh_TW": "安提瓜和巴布達",
         "tr": "Antigua ve Barbuda",
         "ro": "Antigua şi Barbuda",
-        "ar": "أنتيغوا وباربودا"
-      }
+        "ar": "أنتيغوا وباربودا",
+      },
     },
     {
       "num_code": "32",
@@ -358,8 +358,8 @@ class Countries {
         "zh_TW": "阿根廷",
         "tr": "Arjantin",
         "ro": "Argentina",
-        "ar": "الأرجنتين"
-      }
+        "ar": "الأرجنتين",
+      },
     },
     {
       "num_code": "51",
@@ -387,8 +387,8 @@ class Countries {
         "zh_TW": "亞美尼亞",
         "tr": "Ermenistan",
         "ro": "Armenia",
-        "ar": "أرمينيا"
-      }
+        "ar": "أرمينيا",
+      },
     },
     {
       "num_code": "533",
@@ -416,8 +416,8 @@ class Countries {
         "zh_TW": "阿魯巴",
         "tr": "Aruba",
         "ro": "Aruba",
-        "ar": "أروبا"
-      }
+        "ar": "أروبا",
+      },
     },
     {
       "num_code": "36",
@@ -445,8 +445,8 @@ class Countries {
         "zh_TW": "澳州",
         "tr": "Avustralya",
         "ro": "Australia",
-        "ar": "أستراليا"
-      }
+        "ar": "أستراليا",
+      },
     },
     {
       "num_code": "40",
@@ -474,8 +474,8 @@ class Countries {
         "zh_TW": "奥地利",
         "tr": "Avusturya",
         "ro": "Austria",
-        "ar": "النمسا"
-      }
+        "ar": "النمسا",
+      },
     },
     {
       "num_code": "31",
@@ -503,8 +503,8 @@ class Countries {
         "zh_TW": "亞塞拜然",
         "tr": "Azerbaycan",
         "ro": "Azerbaidjan",
-        "ar": "أذربيجان"
-      }
+        "ar": "أذربيجان",
+      },
     },
     {
       "num_code": "44",
@@ -532,8 +532,8 @@ class Countries {
         "zh_TW": "巴哈馬",
         "tr": "Bahama",
         "ro": "Bahamas",
-        "ar": "باهاماس"
-      }
+        "ar": "باهاماس",
+      },
     },
     {
       "num_code": "48",
@@ -561,8 +561,8 @@ class Countries {
         "zh_TW": "巴林",
         "tr": "Bahreyn",
         "ro": "Bahrein",
-        "ar": "البحرين"
-      }
+        "ar": "البحرين",
+      },
     },
     {
       "num_code": "50",
@@ -590,8 +590,8 @@ class Countries {
         "zh_TW": "孟加拉",
         "tr": "Bangladeş",
         "ro": "Bangladesh",
-        "ar": "بنغلاديش"
-      }
+        "ar": "بنغلاديش",
+      },
     },
     {
       "num_code": "52",
@@ -619,8 +619,8 @@ class Countries {
         "zh_TW": "巴巴多斯",
         "tr": "Barbados",
         "ro": "Barbados",
-        "ar": "باربادوس"
-      }
+        "ar": "باربادوس",
+      },
     },
     {
       "num_code": "112",
@@ -648,8 +648,8 @@ class Countries {
         "zh_TW": "白俄羅斯",
         "tr": "Belarus",
         "ro": "Belarus",
-        "ar": "بيلاروس"
-      }
+        "ar": "بيلاروس",
+      },
     },
     {
       "num_code": "56",
@@ -677,8 +677,8 @@ class Countries {
         "zh_TW": "比利時",
         "tr": "Belçika",
         "ro": "Belgia",
-        "ar": "بلجيكا"
-      }
+        "ar": "بلجيكا",
+      },
     },
     {
       "num_code": "84",
@@ -706,8 +706,8 @@ class Countries {
         "zh_TW": "伯利茲",
         "tr": "Belize",
         "ro": "Belize",
-        "ar": "بليز"
-      }
+        "ar": "بليز",
+      },
     },
     {
       "num_code": "204",
@@ -735,8 +735,8 @@ class Countries {
         "zh_TW": "貝南",
         "tr": "Benin",
         "ro": "Benin",
-        "ar": "بنين"
-      }
+        "ar": "بنين",
+      },
     },
     {
       "num_code": "60",
@@ -764,8 +764,8 @@ class Countries {
         "zh_TW": "百慕達",
         "tr": "Bermuda",
         "ro": "Insulele Bermude",
-        "ar": "برمودا"
-      }
+        "ar": "برمودا",
+      },
     },
     {
       "num_code": "64",
@@ -793,8 +793,8 @@ class Countries {
         "zh_TW": "不丹",
         "tr": "Bhutan",
         "ro": "Bhutan",
-        "ar": "بوتان"
-      }
+        "ar": "بوتان",
+      },
     },
     {
       "num_code": "68",
@@ -822,8 +822,8 @@ class Countries {
         "zh_TW": "玻利維亞",
         "tr": "Bolivya",
         "ro": "Bolivia",
-        "ar": "بوليفيا"
-      }
+        "ar": "بوليفيا",
+      },
     },
     {
       "num_code": "70",
@@ -851,8 +851,8 @@ class Countries {
         "zh_TW": "波士尼亞和黑塞哥維那",
         "tr": "Bosna Hersek",
         "ro": "Bosnia și Herțegovina",
-        "ar": "البوسنة والهرسك"
-      }
+        "ar": "البوسنة والهرسك",
+      },
     },
     {
       "num_code": "72",
@@ -880,8 +880,8 @@ class Countries {
         "zh_TW": "博茨瓦納",
         "tr": "Botsvana",
         "ro": "Botswana",
-        "ar": "بوتسوانا"
-      }
+        "ar": "بوتسوانا",
+      },
     },
     {
       "num_code": "74",
@@ -909,8 +909,8 @@ class Countries {
         "zh_TW": "布維特島",
         "tr": "Bouvet Adası",
         "ro": "Insula Bouvet",
-        "ar": "جزيرة بوفيه"
-      }
+        "ar": "جزيرة بوفيه",
+      },
     },
     {
       "num_code": "76",
@@ -938,8 +938,8 @@ class Countries {
         "zh_TW": "巴西",
         "tr": "Brezilya",
         "ro": "Brazilia",
-        "ar": "البرازيل"
-      }
+        "ar": "البرازيل",
+      },
     },
     {
       "num_code": "86",
@@ -967,8 +967,8 @@ class Countries {
         "zh_TW": "英屬印度洋領地",
         "tr": "Britanya Hint Okyanusu Toprakları",
         "ro": "Teritoriul Britanic din Oceanul Indian",
-        "ar": "إقليم المحيط الهندي البريطاني"
-      }
+        "ar": "إقليم المحيط الهندي البريطاني",
+      },
     },
     {
       "num_code": "96",
@@ -996,8 +996,8 @@ class Countries {
         "zh_TW": "汶萊",
         "tr": "Bruney",
         "ro": "Brunei",
-        "ar": "بروناي"
-      }
+        "ar": "بروناي",
+      },
     },
     {
       "num_code": "100",
@@ -1025,8 +1025,8 @@ class Countries {
         "zh_TW": "保加利亞",
         "tr": "Bulgaristan",
         "ro": "Bulgaria",
-        "ar": "بلغاريا"
-      }
+        "ar": "بلغاريا",
+      },
     },
     {
       "num_code": "854",
@@ -1054,8 +1054,8 @@ class Countries {
         "zh_TW": "布吉納法索",
         "tr": "Burkina Faso",
         "ro": "Burkina Faso",
-        "ar": "بوركينا فاسو"
-      }
+        "ar": "بوركينا فاسو",
+      },
     },
     {
       "num_code": "108",
@@ -1083,8 +1083,8 @@ class Countries {
         "zh_TW": "蒲隆地",
         "tr": "Burundi",
         "ro": "Burundi",
-        "ar": "بوروندي"
-      }
+        "ar": "بوروندي",
+      },
     },
     {
       "num_code": "132",
@@ -1112,8 +1112,8 @@ class Countries {
         "zh_TW": "佛得角",
         "tr": "Kabo Verde",
         "ro": "Capul Verde",
-        "ar": "الرأس الأخضر"
-      }
+        "ar": "الرأس الأخضر",
+      },
     },
     {
       "num_code": "116",
@@ -1141,8 +1141,8 @@ class Countries {
         "zh_TW": "柬埔寨",
         "tr": "Kamboçya",
         "ro": "Cambogia",
-        "ar": "كمبوديا"
-      }
+        "ar": "كمبوديا",
+      },
     },
     {
       "num_code": "120",
@@ -1170,8 +1170,8 @@ class Countries {
         "zh_TW": "喀麥隆",
         "tr": "Kamerun",
         "ro": "Camerun",
-        "ar": "الكاميرون"
-      }
+        "ar": "الكاميرون",
+      },
     },
     {
       "num_code": "124",
@@ -1199,8 +1199,8 @@ class Countries {
         "zh_TW": "加拿大",
         "tr": "Kanada",
         "ro": "Canada",
-        "ar": "كندا"
-      }
+        "ar": "كندا",
+      },
     },
     {
       "num_code": "136",
@@ -1228,8 +1228,8 @@ class Countries {
         "zh_TW": "開曼群島",
         "tr": "Cayman Adaları",
         "ro": "Insulele Cayman",
-        "ar": "جزر كايمان"
-      }
+        "ar": "جزر كايمان",
+      },
     },
     {
       "num_code": "140",
@@ -1257,8 +1257,8 @@ class Countries {
         "zh_TW": "中非共和國",
         "tr": "Orta Afrika Cumhuriyeti",
         "ro": "Republica Centrafricană",
-        "ar": "جمهورية أفريقيا الوسطى"
-      }
+        "ar": "جمهورية أفريقيا الوسطى",
+      },
     },
     {
       "num_code": "148",
@@ -1286,8 +1286,8 @@ class Countries {
         "zh_TW": "查德",
         "tr": "Çad",
         "ro": "Ciad",
-        "ar": "تشاد"
-      }
+        "ar": "تشاد",
+      },
     },
     {
       "num_code": "152",
@@ -1315,8 +1315,8 @@ class Countries {
         "zh_TW": "智利",
         "tr": "Şili",
         "ro": "Chile",
-        "ar": "تشيلي"
-      }
+        "ar": "تشيلي",
+      },
     },
     {
       "num_code": "156",
@@ -1344,8 +1344,8 @@ class Countries {
         "zh_TW": "中國",
         "tr": "Çin",
         "ro": "China",
-        "ar": "الصين"
-      }
+        "ar": "الصين",
+      },
     },
     {
       "num_code": "162",
@@ -1373,8 +1373,8 @@ class Countries {
         "zh_TW": "聖誕島",
         "tr": "Christmas Adası",
         "ro": "Insula Crăciunului",
-        "ar": "جزيرة عيد الميلاد"
-      }
+        "ar": "جزيرة عيد الميلاد",
+      },
     },
     {
       "num_code": "166",
@@ -1402,8 +1402,8 @@ class Countries {
         "zh_TW": "科科斯（基林）群島",
         "tr": "Cocos (Keyling) Adaları",
         "ro": "Insulele Cocos",
-        "ar": "جزر كوكوس"
-      }
+        "ar": "جزر كوكوس",
+      },
     },
     {
       "num_code": "170",
@@ -1431,8 +1431,8 @@ class Countries {
         "zh_TW": "哥倫比亞",
         "tr": "Kolombiya",
         "ro": "Columbia",
-        "ar": "كولومبيا"
-      }
+        "ar": "كولومبيا",
+      },
     },
     {
       "num_code": "174",
@@ -1460,8 +1460,8 @@ class Countries {
         "zh_TW": "科摩羅",
         "tr": "Komor Adaları",
         "ro": "Comore",
-        "ar": "جزر القمر"
-      }
+        "ar": "جزر القمر",
+      },
     },
     {
       "num_code": "178",
@@ -1489,8 +1489,8 @@ class Countries {
         "zh_TW": "剛果共和國（布拉柴維爾）",
         "tr": "Kongo Cumhuriyeti",
         "ro": "Republica Congo",
-        "ar": "جمهورية الكونغو"
-      }
+        "ar": "جمهورية الكونغو",
+      },
     },
     {
       "num_code": "180",
@@ -1518,8 +1518,8 @@ class Countries {
         "zh_TW": "剛果民主共和國（金沙薩）",
         "tr": "Kongo Demokratik Cumhuriyeti",
         "ro": "Republica Democrată Congo",
-        "ar": "جمهورية الكونغو الديمقراطية"
-      }
+        "ar": "جمهورية الكونغو الديمقراطية",
+      },
     },
     {
       "num_code": "184",
@@ -1547,8 +1547,8 @@ class Countries {
         "zh_TW": "庫克群島",
         "tr": "Cook Adaları",
         "ro": "Insulele Cook",
-        "ar": "جزر كوك"
-      }
+        "ar": "جزر كوك",
+      },
     },
     {
       "num_code": "188",
@@ -1576,8 +1576,8 @@ class Countries {
         "zh_TW": "哥斯大黎加",
         "tr": "Kosta Rika",
         "ro": "Costa Rica",
-        "ar": "كوستاريكا"
-      }
+        "ar": "كوستاريكا",
+      },
     },
     {
       "num_code": "384",
@@ -1605,8 +1605,8 @@ class Countries {
         "zh_TW": "象牙海岸",
         "tr": "Fildişi Kıyısı",
         "ro": "Coasta de fildeș",
-        "ar": "ساحل العاج"
-      }
+        "ar": "ساحل العاج",
+      },
     },
     {
       "num_code": "191",
@@ -1634,8 +1634,8 @@ class Countries {
         "zh_TW": "克羅埃西亞",
         "tr": "Hırvatistan",
         "ro": "Croația",
-        "ar": "كرواتيا"
-      }
+        "ar": "كرواتيا",
+      },
     },
     {
       "num_code": "192",
@@ -1663,8 +1663,8 @@ class Countries {
         "zh_TW": "古巴",
         "tr": "Küba",
         "ro": "Cuba",
-        "ar": "كوبا"
-      }
+        "ar": "كوبا",
+      },
     },
     {
       "num_code": "196",
@@ -1692,8 +1692,8 @@ class Countries {
         "zh_TW": "塞普勒斯",
         "tr": "Kıbrıs",
         "ro": "Cipru",
-        "ar": "قبرص"
-      }
+        "ar": "قبرص",
+      },
     },
     {
       "num_code": "203",
@@ -1721,8 +1721,8 @@ class Countries {
         "zh_TW": "捷克",
         "tr": "Çek Cumhuriyeti",
         "ro": "Cehia",
-        "ar": "جمهورية التشيك"
-      }
+        "ar": "جمهورية التشيك",
+      },
     },
     {
       "num_code": "208",
@@ -1750,8 +1750,8 @@ class Countries {
         "zh_TW": "丹麥",
         "tr": "Danimarka",
         "ro": "Danemarca",
-        "ar": "الدنمارك"
-      }
+        "ar": "الدنمارك",
+      },
     },
     {
       "num_code": "262",
@@ -1779,8 +1779,8 @@ class Countries {
         "zh_TW": "吉布地",
         "tr": "Cibuti",
         "ro": "Djibouti",
-        "ar": "جيبوتي"
-      }
+        "ar": "جيبوتي",
+      },
     },
     {
       "num_code": "212",
@@ -1808,8 +1808,8 @@ class Countries {
         "zh_TW": "多明尼加",
         "tr": "Dominika",
         "ro": "Dominica",
-        "ar": "دومينيكا"
-      }
+        "ar": "دومينيكا",
+      },
     },
     {
       "num_code": "214",
@@ -1837,8 +1837,8 @@ class Countries {
         "zh_TW": "多明尼加共和國",
         "tr": "Dominik Cumhuriyeti",
         "ro": "Republica Dominicană",
-        "ar": "جمهورية الدومينيكان"
-      }
+        "ar": "جمهورية الدومينيكان",
+      },
     },
     {
       "num_code": "218",
@@ -1866,8 +1866,8 @@ class Countries {
         "zh_TW": "厄瓜多",
         "tr": "Ekvador",
         "ro": "Ecuador",
-        "ar": "الإكوادور"
-      }
+        "ar": "الإكوادور",
+      },
     },
     {
       "num_code": "818",
@@ -1895,8 +1895,8 @@ class Countries {
         "zh_TW": "埃及",
         "tr": "Mısır",
         "ro": "Egipt",
-        "ar": "مصر"
-      }
+        "ar": "مصر",
+      },
     },
     {
       "num_code": "222",
@@ -1924,8 +1924,8 @@ class Countries {
         "zh_TW": "薩爾瓦多",
         "tr": "El Salvador",
         "ro": "Salvador",
-        "ar": "السلفادور"
-      }
+        "ar": "السلفادور",
+      },
     },
     {
       "num_code": "226",
@@ -1953,8 +1953,8 @@ class Countries {
         "zh_TW": "赤道幾內亞",
         "tr": "Ekvator Ginesi",
         "ro": "Guineea Ecuatorială",
-        "ar": "غينيا الاستوائية"
-      }
+        "ar": "غينيا الاستوائية",
+      },
     },
     {
       "num_code": "232",
@@ -1982,8 +1982,8 @@ class Countries {
         "zh_TW": "厄立特裡亞",
         "tr": "Eritre",
         "ro": "Eritreea",
-        "ar": "إريتريا"
-      }
+        "ar": "إريتريا",
+      },
     },
     {
       "num_code": "233",
@@ -2011,8 +2011,8 @@ class Countries {
         "zh_TW": "愛沙尼亞",
         "tr": "Estonya",
         "ro": "Estonia",
-        "ar": "إستونيا"
-      }
+        "ar": "إستونيا",
+      },
     },
     {
       "num_code": "231",
@@ -2040,8 +2040,8 @@ class Countries {
         "zh_TW": "伊索比亞",
         "tr": "Etiyopya",
         "ro": "Etiopia",
-        "ar": "إثيوبيا"
-      }
+        "ar": "إثيوبيا",
+      },
     },
     {
       "num_code": "238",
@@ -2069,8 +2069,8 @@ class Countries {
         "zh_TW": "福克蘭群島",
         "tr": "Falkland Adaları",
         "ro": "Insulele Falklands",
-        "ar": "جزر فوكلاند"
-      }
+        "ar": "جزر فوكلاند",
+      },
     },
     {
       "num_code": "234",
@@ -2098,8 +2098,8 @@ class Countries {
         "zh_TW": "法羅群島",
         "tr": "Faroe Adaları",
         "ro": "Insulele Feroe",
-        "ar": "جزر فارو"
-      }
+        "ar": "جزر فارو",
+      },
     },
     {
       "num_code": "242",
@@ -2127,8 +2127,8 @@ class Countries {
         "zh_TW": "斐濟",
         "tr": "Fiji",
         "ro": "Fiji",
-        "ar": "فيجي"
-      }
+        "ar": "فيجي",
+      },
     },
     {
       "num_code": "246",
@@ -2156,8 +2156,8 @@ class Countries {
         "zh_TW": "芬蘭",
         "tr": "Finlandiya",
         "ro": "Finlanda",
-        "ar": "فنلندا"
-      }
+        "ar": "فنلندا",
+      },
     },
     {
       "num_code": "250",
@@ -2185,8 +2185,8 @@ class Countries {
         "zh_TW": "法國",
         "tr": "Fransa",
         "ro": "Franța",
-        "ar": "فرنسا"
-      }
+        "ar": "فرنسا",
+      },
     },
     {
       "num_code": "254",
@@ -2214,8 +2214,8 @@ class Countries {
         "zh_TW": "法屬蓋亞那",
         "tr": "Fransız Guyanası",
         "ro": "Guiana Franceză",
-        "ar": "غويانا الفرنسية"
-      }
+        "ar": "غويانا الفرنسية",
+      },
     },
     {
       "num_code": "258",
@@ -2243,8 +2243,8 @@ class Countries {
         "zh_TW": "法屬玻里尼西亞",
         "tr": "Fransız Polinezyası",
         "ro": "Polinezia Franceză",
-        "ar": "بولينزيا الفرنسية"
-      }
+        "ar": "بولينزيا الفرنسية",
+      },
     },
     {
       "num_code": "260",
@@ -2272,8 +2272,8 @@ class Countries {
         "zh_TW": "法屬南部屬地",
         "tr": "Fransız Güney ve Antarktika Toprakları",
         "ro": "Teritoriile australe și antarctice franceze",
-        "ar": "أراض فرنسية جنوبية وأنتارتيكية"
-      }
+        "ar": "أراض فرنسية جنوبية وأنتارتيكية",
+      },
     },
     {
       "num_code": "266",
@@ -2301,8 +2301,8 @@ class Countries {
         "zh_TW": "加彭",
         "tr": "Gabon",
         "ro": "Gabon",
-        "ar": "الغابون"
-      }
+        "ar": "الغابون",
+      },
     },
     {
       "num_code": "270",
@@ -2330,8 +2330,8 @@ class Countries {
         "zh_TW": "岡比亞",
         "tr": "Gambiya",
         "ro": "Gambia",
-        "ar": "غامبيا"
-      }
+        "ar": "غامبيا",
+      },
     },
     {
       "num_code": "268",
@@ -2359,8 +2359,8 @@ class Countries {
         "zh_TW": "喬治亞",
         "tr": "Gürcistan",
         "ro": "Georgia",
-        "ar": "جورجيا"
-      }
+        "ar": "جورجيا",
+      },
     },
     {
       "num_code": "276",
@@ -2388,8 +2388,8 @@ class Countries {
         "zh_TW": "德國",
         "tr": "Almanya",
         "ro": "Germania",
-        "ar": "ألمانيا"
-      }
+        "ar": "ألمانيا",
+      },
     },
     {
       "num_code": "288",
@@ -2417,8 +2417,8 @@ class Countries {
         "zh_TW": "迦納",
         "tr": "Gana",
         "ro": "Ghana",
-        "ar": "غانا"
-      }
+        "ar": "غانا",
+      },
     },
     {
       "num_code": "292",
@@ -2446,8 +2446,8 @@ class Countries {
         "zh_TW": "直布羅陀",
         "tr": "Cebelitarık",
         "ro": "Gibraltar",
-        "ar": "جبل طارق"
-      }
+        "ar": "جبل طارق",
+      },
     },
     {
       "num_code": "300",
@@ -2475,8 +2475,8 @@ class Countries {
         "zh_TW": "希臘",
         "tr": "Yunanistan",
         "ro": "Grecia",
-        "ar": "اليونان"
-      }
+        "ar": "اليونان",
+      },
     },
     {
       "num_code": "304",
@@ -2504,8 +2504,8 @@ class Countries {
         "zh_TW": "格陵蘭",
         "tr": "Grönland",
         "ro": "Groenlanda",
-        "ar": "جرينلاند"
-      }
+        "ar": "جرينلاند",
+      },
     },
     {
       "num_code": "308",
@@ -2533,8 +2533,8 @@ class Countries {
         "zh_TW": "格林納達",
         "tr": "Grenada",
         "ro": "Grenada",
-        "ar": "غرينادا"
-      }
+        "ar": "غرينادا",
+      },
     },
     {
       "num_code": "312",
@@ -2562,8 +2562,8 @@ class Countries {
         "zh_TW": "瓜地洛普",
         "tr": "Guadeloupe",
         "ro": "Guadelupa",
-        "ar": "غوادلوب"
-      }
+        "ar": "غوادلوب",
+      },
     },
     {
       "num_code": "316",
@@ -2591,8 +2591,8 @@ class Countries {
         "zh_TW": "關島",
         "tr": "Guam",
         "ro": "Guam",
-        "ar": "غوام"
-      }
+        "ar": "غوام",
+      },
     },
     {
       "num_code": "320",
@@ -2620,8 +2620,8 @@ class Countries {
         "zh_TW": "瓜地馬拉",
         "tr": "Guatemala",
         "ro": "Guatemala",
-        "ar": "غواتيمالا"
-      }
+        "ar": "غواتيمالا",
+      },
     },
     {
       "num_code": "831",
@@ -2649,8 +2649,8 @@ class Countries {
         "zh_TW": "根息島",
         "tr": "Guernsey",
         "ro": "Guernsey",
-        "ar": "غيرنزي"
-      }
+        "ar": "غيرنزي",
+      },
     },
     {
       "num_code": "324",
@@ -2678,8 +2678,8 @@ class Countries {
         "zh_TW": "幾內亞",
         "tr": "Gine",
         "ro": "Guinea",
-        "ar": "غينيا"
-      }
+        "ar": "غينيا",
+      },
     },
     {
       "num_code": "624",
@@ -2707,8 +2707,8 @@ class Countries {
         "zh_TW": "幾內亞比索",
         "tr": "Gine-Bissau",
         "ro": "Guineea-Bissau",
-        "ar": "غينيا بيساو"
-      }
+        "ar": "غينيا بيساو",
+      },
     },
     {
       "num_code": "328",
@@ -2736,8 +2736,8 @@ class Countries {
         "zh_TW": "蓋亞那",
         "tr": "Guyana",
         "ro": "Guyana",
-        "ar": "غيانا"
-      }
+        "ar": "غيانا",
+      },
     },
     {
       "num_code": "332",
@@ -2765,8 +2765,8 @@ class Countries {
         "zh_TW": "海地",
         "tr": "Haiti",
         "ro": "Haiti",
-        "ar": "هايتي"
-      }
+        "ar": "هايتي",
+      },
     },
     {
       "num_code": "334",
@@ -2794,8 +2794,8 @@ class Countries {
         "zh_TW": "赫德暨麥當勞群島",
         "tr": "Heard Adası ve McDonald Adaları",
         "ro": "Insula Heard și Insulele McDonald",
-        "ar": "جزيرة هيرد وجزر ماكدونالد"
-      }
+        "ar": "جزيرة هيرد وجزر ماكدونالد",
+      },
     },
     {
       "num_code": "336",
@@ -2823,8 +2823,8 @@ class Countries {
         "zh_TW": "梵蒂岡",
         "tr": "Vatikan",
         "ro": "Vatican",
-        "ar": "الفاتيكان"
-      }
+        "ar": "الفاتيكان",
+      },
     },
     {
       "num_code": "340",
@@ -2852,8 +2852,8 @@ class Countries {
         "zh_TW": "宏都拉斯",
         "tr": "Honduras",
         "ro": "Honduras",
-        "ar": "هندوراس"
-      }
+        "ar": "هندوراس",
+      },
     },
     {
       "num_code": "344",
@@ -2881,8 +2881,8 @@ class Countries {
         "zh_TW": "香港",
         "tr": "Hong Kong",
         "ro": "Hong Kong",
-        "ar": "هونغ كونغ"
-      }
+        "ar": "هونغ كونغ",
+      },
     },
     {
       "num_code": "348",
@@ -2910,8 +2910,8 @@ class Countries {
         "zh_TW": "匈牙利",
         "tr": "Macaristan",
         "ro": "Ungaria",
-        "ar": "المجر"
-      }
+        "ar": "المجر",
+      },
     },
     {
       "num_code": "352",
@@ -2939,8 +2939,8 @@ class Countries {
         "zh_TW": "冰島",
         "tr": "İzlanda",
         "ro": "Islanda",
-        "ar": "آيسلندا"
-      }
+        "ar": "آيسلندا",
+      },
     },
     {
       "num_code": "356",
@@ -2968,8 +2968,8 @@ class Countries {
         "zh_TW": "印度",
         "tr": "Hindistan",
         "ro": "India",
-        "ar": "الهند"
-      }
+        "ar": "الهند",
+      },
     },
     {
       "num_code": "360",
@@ -2997,8 +2997,8 @@ class Countries {
         "zh_TW": "印尼",
         "tr": "Endonezya",
         "ro": "Indonezia",
-        "ar": "إندونيسيا"
-      }
+        "ar": "إندونيسيا",
+      },
     },
     {
       "num_code": "364",
@@ -3026,8 +3026,8 @@ class Countries {
         "zh_TW": "伊朗",
         "tr": "İran",
         "ro": "Iran",
-        "ar": "إيران"
-      }
+        "ar": "إيران",
+      },
     },
     {
       "num_code": "368",
@@ -3055,8 +3055,8 @@ class Countries {
         "zh_TW": "伊拉克",
         "tr": "Irak",
         "ro": "Irak",
-        "ar": "العراق"
-      }
+        "ar": "العراق",
+      },
     },
     {
       "num_code": "372",
@@ -3084,8 +3084,8 @@ class Countries {
         "zh_TW": "愛爾蘭",
         "tr": "İrlanda",
         "ro": "Irlanda",
-        "ar": "أيرلندا"
-      }
+        "ar": "أيرلندا",
+      },
     },
     {
       "num_code": "833",
@@ -3113,8 +3113,8 @@ class Countries {
         "zh_TW": "曼島",
         "tr": "Man Adası",
         "ro": "Insula Man",
-        "ar": "جزيرة مان"
-      }
+        "ar": "جزيرة مان",
+      },
     },
     // {
     //   "num_code": "376",
@@ -3171,8 +3171,8 @@ class Countries {
         "zh_TW": "義大利",
         "tr": "İtalya",
         "ro": "Italia",
-        "ar": "إيطاليا"
-      }
+        "ar": "إيطاليا",
+      },
     },
     {
       "num_code": "388",
@@ -3200,8 +3200,8 @@ class Countries {
         "zh_TW": "牙買加",
         "tr": "Jamaika",
         "ro": "Jamaica",
-        "ar": "جامايكا"
-      }
+        "ar": "جامايكا",
+      },
     },
     {
       "num_code": "392",
@@ -3229,8 +3229,8 @@ class Countries {
         "zh_TW": "日本",
         "tr": "Japonya",
         "ro": "Japonia",
-        "ar": "اليابان"
-      }
+        "ar": "اليابان",
+      },
     },
     {
       "num_code": "832",
@@ -3258,8 +3258,8 @@ class Countries {
         "zh_TW": "澤西",
         "tr": "Jersey",
         "ro": "Jersey",
-        "ar": "جيرزي"
-      }
+        "ar": "جيرزي",
+      },
     },
     {
       "num_code": "400",
@@ -3287,8 +3287,8 @@ class Countries {
         "zh_TW": "約旦",
         "tr": "Mavera-i Ürdün",
         "ro": "Iordania",
-        "ar": "الأردن"
-      }
+        "ar": "الأردن",
+      },
     },
     {
       "num_code": "398",
@@ -3316,8 +3316,8 @@ class Countries {
         "zh_TW": "哈薩克",
         "tr": "Kazakistan",
         "ro": "Kazahstan",
-        "ar": "كازاخستان"
-      }
+        "ar": "كازاخستان",
+      },
     },
     {
       "num_code": "404",
@@ -3345,8 +3345,8 @@ class Countries {
         "zh_TW": "肯亞",
         "tr": "Kenya",
         "ro": "Kenya",
-        "ar": "كينيا"
-      }
+        "ar": "كينيا",
+      },
     },
     {
       "num_code": "296",
@@ -3374,8 +3374,8 @@ class Countries {
         "zh_TW": "吉里巴斯",
         "tr": "Kiribati",
         "ro": "Kiribati",
-        "ar": "كيريباتي"
-      }
+        "ar": "كيريباتي",
+      },
     },
     {
       "num_code": "408",
@@ -3403,8 +3403,8 @@ class Countries {
         "zh_TW": "北韓",
         "tr": "Kuzey Kore",
         "ro": "Coreea de Nord",
-        "ar": "كوريا الشمالية"
-      }
+        "ar": "كوريا الشمالية",
+      },
     },
     {
       "num_code": "410",
@@ -3432,8 +3432,8 @@ class Countries {
         "zh_TW": "南韓",
         "tr": "Güney Kore",
         "ro": "Coreea de Sud",
-        "ar": "كوريا الجنوبية"
-      }
+        "ar": "كوريا الجنوبية",
+      },
     },
     {
       "num_code": "414",
@@ -3461,8 +3461,8 @@ class Countries {
         "zh_TW": "科威特",
         "tr": "Kuveyt",
         "ro": "Kuweit",
-        "ar": "الكويت"
-      }
+        "ar": "الكويت",
+      },
     },
     {
       "num_code": "417",
@@ -3490,8 +3490,8 @@ class Countries {
         "zh_TW": "吉爾吉斯",
         "tr": "Kırgızistan",
         "ro": "Kîrgîzstan",
-        "ar": "قيرغيزستان"
-      }
+        "ar": "قيرغيزستان",
+      },
     },
     {
       "num_code": "418",
@@ -3519,8 +3519,8 @@ class Countries {
         "zh_TW": "寮國",
         "tr": "Laos",
         "ro": "Laos",
-        "ar": "لاوس"
-      }
+        "ar": "لاوس",
+      },
     },
     {
       "num_code": "428",
@@ -3548,8 +3548,8 @@ class Countries {
         "zh_TW": "拉托維亞",
         "tr": "Letonya",
         "ro": "Letonia",
-        "ar": "لاتفيا"
-      }
+        "ar": "لاتفيا",
+      },
     },
     {
       "num_code": "422",
@@ -3577,8 +3577,8 @@ class Countries {
         "zh_TW": "黎巴嫩",
         "tr": "Lübnan",
         "ro": "Liban",
-        "ar": "لبنان"
-      }
+        "ar": "لبنان",
+      },
     },
     {
       "num_code": "426",
@@ -3606,8 +3606,8 @@ class Countries {
         "zh_TW": "賴索托",
         "tr": "Lesotho",
         "ro": "Lesotho",
-        "ar": "ليسوتو"
-      }
+        "ar": "ليسوتو",
+      },
     },
     {
       "num_code": "430",
@@ -3635,8 +3635,8 @@ class Countries {
         "zh_TW": "賴比瑞亞",
         "tr": "Liberya",
         "ro": "Liberia",
-        "ar": "ليبيريا"
-      }
+        "ar": "ليبيريا",
+      },
     },
     {
       "num_code": "434",
@@ -3664,8 +3664,8 @@ class Countries {
         "zh_TW": "利比亞",
         "tr": "Libya",
         "ro": "Libia",
-        "ar": "ليبيا"
-      }
+        "ar": "ليبيا",
+      },
     },
     {
       "num_code": "438",
@@ -3693,8 +3693,8 @@ class Countries {
         "zh_TW": "列支敦斯登",
         "tr": "Lihtenştayn",
         "ro": "Liechtenstein",
-        "ar": "ليختنشتاين"
-      }
+        "ar": "ليختنشتاين",
+      },
     },
     {
       "num_code": "440",
@@ -3722,8 +3722,8 @@ class Countries {
         "zh_TW": "立陶宛",
         "tr": "Litvanya",
         "ro": "Lituania",
-        "ar": "ليتوانيا"
-      }
+        "ar": "ليتوانيا",
+      },
     },
     {
       "num_code": "442",
@@ -3751,8 +3751,8 @@ class Countries {
         "zh_TW": "盧森堡",
         "tr": "Lüksemburg",
         "ro": "Luxemburg",
-        "ar": "لوكسمبورغ"
-      }
+        "ar": "لوكسمبورغ",
+      },
     },
     {
       "num_code": "446",
@@ -3780,8 +3780,8 @@ class Countries {
         "zh_TW": "澳門",
         "tr": "Makao",
         "ro": "Macao",
-        "ar": "ماكاو"
-      }
+        "ar": "ماكاو",
+      },
     },
     {
       "num_code": "807",
@@ -3809,8 +3809,8 @@ class Countries {
         "zh_TW": "北馬其頓",
         "tr": "Kuzey Makedonya",
         "ro": "Macedonia de Nord",
-        "ar": "مقدونيا"
-      }
+        "ar": "مقدونيا",
+      },
     },
     {
       "num_code": "450",
@@ -3838,8 +3838,8 @@ class Countries {
         "zh_TW": "馬達加斯加",
         "tr": "Madagaskar",
         "ro": "Madagascar",
-        "ar": "مدغشقر"
-      }
+        "ar": "مدغشقر",
+      },
     },
     {
       "num_code": "454",
@@ -3867,8 +3867,8 @@ class Countries {
         "zh_TW": "馬拉威",
         "tr": "Malavi",
         "ro": "Malawi",
-        "ar": "مالاوي"
-      }
+        "ar": "مالاوي",
+      },
     },
     {
       "num_code": "458",
@@ -3896,8 +3896,8 @@ class Countries {
         "zh_TW": "馬來西亞",
         "tr": "Malezya",
         "ro": "Malaezia",
-        "ar": "ماليزيا"
-      }
+        "ar": "ماليزيا",
+      },
     },
     {
       "num_code": "462",
@@ -3925,8 +3925,8 @@ class Countries {
         "zh_TW": "馬爾地夫",
         "tr": "Maldivler",
         "ro": "Maldive",
-        "ar": "جزر المالديف"
-      }
+        "ar": "جزر المالديف",
+      },
     },
     {
       "num_code": "466",
@@ -3954,8 +3954,8 @@ class Countries {
         "zh_TW": "馬里",
         "tr": "Mali",
         "ro": "Mali",
-        "ar": "مالي"
-      }
+        "ar": "مالي",
+      },
     },
     {
       "num_code": "470",
@@ -3983,8 +3983,8 @@ class Countries {
         "zh_TW": "馬爾他",
         "tr": "Malta",
         "ro": "Malta",
-        "ar": "مالطا"
-      }
+        "ar": "مالطا",
+      },
     },
     {
       "num_code": "584",
@@ -4012,8 +4012,8 @@ class Countries {
         "zh_TW": "馬紹爾群島",
         "tr": "Marshall Adaları",
         "ro": "Insulele Marshall",
-        "ar": "جزر مارشال"
-      }
+        "ar": "جزر مارشال",
+      },
     },
     {
       "num_code": "474",
@@ -4041,8 +4041,8 @@ class Countries {
         "zh_TW": "馬丁尼克",
         "tr": "Martinique",
         "ro": "Martinica",
-        "ar": "مارتينيك"
-      }
+        "ar": "مارتينيك",
+      },
     },
     {
       "num_code": "478",
@@ -4070,8 +4070,8 @@ class Countries {
         "zh_TW": "茅利塔尼亞",
         "tr": "Moritanya",
         "ro": "Mauritania",
-        "ar": "موريتانيا"
-      }
+        "ar": "موريتانيا",
+      },
     },
     {
       "num_code": "480",
@@ -4099,8 +4099,8 @@ class Countries {
         "zh_TW": "模里西斯",
         "tr": "Mauritius",
         "ro": "Mauritius",
-        "ar": "موريشيوس"
-      }
+        "ar": "موريشيوس",
+      },
     },
     {
       "num_code": "175",
@@ -4128,8 +4128,8 @@ class Countries {
         "zh_TW": "馬約特",
         "tr": "Mayotte",
         "ro": "Mayotte",
-        "ar": "مايوت"
-      }
+        "ar": "مايوت",
+      },
     },
     {
       "num_code": "484",
@@ -4157,8 +4157,8 @@ class Countries {
         "zh_TW": "墨西哥",
         "tr": "Meksika",
         "ro": "Mexic",
-        "ar": "المكسيك"
-      }
+        "ar": "المكسيك",
+      },
     },
     {
       "num_code": "583",
@@ -4186,8 +4186,8 @@ class Countries {
         "zh_TW": "密克羅尼西亞",
         "tr": "Mikronezya",
         "ro": "Micronezia",
-        "ar": "ولايات ميكرونيسيا المتحدة"
-      }
+        "ar": "ولايات ميكرونيسيا المتحدة",
+      },
     },
     {
       "num_code": "498",
@@ -4215,8 +4215,8 @@ class Countries {
         "zh_TW": "摩爾多瓦",
         "tr": "Moldova",
         "ro": "Moldova",
-        "ar": "مولدوفا"
-      }
+        "ar": "مولدوفا",
+      },
     },
     {
       "num_code": "492",
@@ -4244,8 +4244,8 @@ class Countries {
         "zh_TW": "摩納哥",
         "tr": "Monako",
         "ro": "Monaco",
-        "ar": "موناكو"
-      }
+        "ar": "موناكو",
+      },
     },
     {
       "num_code": "496",
@@ -4273,8 +4273,8 @@ class Countries {
         "zh_TW": "蒙古",
         "tr": "Moğolistan",
         "ro": "Mongolia",
-        "ar": "منغوليا"
-      }
+        "ar": "منغوليا",
+      },
     },
     {
       "num_code": "499",
@@ -4302,8 +4302,8 @@ class Countries {
         "zh_TW": "蒙特內哥羅",
         "tr": "Karadağ",
         "ro": "Muntenegru",
-        "ar": "الجبل الأسود"
-      }
+        "ar": "الجبل الأسود",
+      },
     },
     {
       "num_code": "500",
@@ -4331,8 +4331,8 @@ class Countries {
         "zh_TW": "蒙哲臘",
         "tr": "Montserrat",
         "ro": "Montserrat",
-        "ar": "مونتسرات"
-      }
+        "ar": "مونتسرات",
+      },
     },
     {
       "num_code": "504",
@@ -4360,8 +4360,8 @@ class Countries {
         "zh_TW": "摩洛哥",
         "tr": "Fas",
         "ro": "Maroc",
-        "ar": "المغرب"
-      }
+        "ar": "المغرب",
+      },
     },
     {
       "num_code": "508",
@@ -4389,8 +4389,8 @@ class Countries {
         "zh_TW": "莫三比克",
         "tr": "Mozambik",
         "ro": "Mozambic",
-        "ar": "موزمبيق"
-      }
+        "ar": "موزمبيق",
+      },
     },
     {
       "num_code": "104",
@@ -4418,8 +4418,8 @@ class Countries {
         "zh_TW": "緬甸",
         "tr": "Myanmar",
         "ro": "Myanmar",
-        "ar": "ميانمار"
-      }
+        "ar": "ميانمار",
+      },
     },
     {
       "num_code": "516",
@@ -4447,8 +4447,8 @@ class Countries {
         "zh_TW": "納米比亞",
         "tr": "Namibya",
         "ro": "Namibia",
-        "ar": "ناميبيا"
-      }
+        "ar": "ناميبيا",
+      },
     },
     {
       "num_code": "520",
@@ -4476,8 +4476,8 @@ class Countries {
         "zh_TW": "諾魯",
         "tr": "Nauru",
         "ro": "Nauru",
-        "ar": "ناورو"
-      }
+        "ar": "ناورو",
+      },
     },
     {
       "num_code": "524",
@@ -4505,8 +4505,8 @@ class Countries {
         "zh_TW": "尼泊爾",
         "tr": "Nepal",
         "ro": "Nepal",
-        "ar": "نيبال"
-      }
+        "ar": "نيبال",
+      },
     },
     {
       "num_code": "528",
@@ -4534,8 +4534,8 @@ class Countries {
         "zh_TW": "荷蘭",
         "tr": "Hollanda",
         "ro": "Olanda",
-        "ar": "هولندا"
-      }
+        "ar": "هولندا",
+      },
     },
     {
       "num_code": "540",
@@ -4563,8 +4563,8 @@ class Countries {
         "zh_TW": "新喀里多尼亞",
         "tr": "Yeni Kaledonya",
         "ro": "Noua Caledonie",
-        "ar": "كاليدونيا الجديدة"
-      }
+        "ar": "كاليدونيا الجديدة",
+      },
     },
     {
       "num_code": "554",
@@ -4592,8 +4592,8 @@ class Countries {
         "zh_TW": "紐西蘭",
         "tr": "Yeni Zelanda",
         "ro": "Noua Zeelandă",
-        "ar": "نيوزيلندا"
-      }
+        "ar": "نيوزيلندا",
+      },
     },
     {
       "num_code": "558",
@@ -4621,8 +4621,8 @@ class Countries {
         "zh_TW": "尼加拉瓜",
         "tr": "Nikaragua",
         "ro": "Nicaragua",
-        "ar": "نيكاراغوا"
-      }
+        "ar": "نيكاراغوا",
+      },
     },
     {
       "num_code": "562",
@@ -4650,8 +4650,8 @@ class Countries {
         "zh_TW": "尼日爾",
         "tr": "Nijer",
         "ro": "Niger",
-        "ar": "النيجر"
-      }
+        "ar": "النيجر",
+      },
     },
     {
       "num_code": "566",
@@ -4679,8 +4679,8 @@ class Countries {
         "zh_TW": "奈及利亞",
         "tr": "Nijerya",
         "ro": "Nigeria",
-        "ar": "نيجيريا"
-      }
+        "ar": "نيجيريا",
+      },
     },
     {
       "num_code": "570",
@@ -4708,8 +4708,8 @@ class Countries {
         "zh_TW": "紐埃",
         "tr": "Niue",
         "ro": "Niue",
-        "ar": "نييوي"
-      }
+        "ar": "نييوي",
+      },
     },
     {
       "num_code": "574",
@@ -4737,8 +4737,8 @@ class Countries {
         "zh_TW": "諾福克島",
         "tr": "Norfolk Adası",
         "ro": "Insulele Norfolk",
-        "ar": "جزيرة نورفولك"
-      }
+        "ar": "جزيرة نورفولك",
+      },
     },
     {
       "num_code": "580",
@@ -4766,8 +4766,8 @@ class Countries {
         "zh_TW": "北馬利安納群島",
         "tr": "Kuzey Mariana Adaları",
         "ro": "Insulelor Mariane de Nord",
-        "ar": "جزر ماريانا الشمالية"
-      }
+        "ar": "جزر ماريانا الشمالية",
+      },
     },
     {
       "num_code": "578",
@@ -4795,8 +4795,8 @@ class Countries {
         "zh_TW": "挪威",
         "tr": "Norveç",
         "ro": "Norvegia",
-        "ar": "النرويج"
-      }
+        "ar": "النرويج",
+      },
     },
     {
       "num_code": "512",
@@ -4824,8 +4824,8 @@ class Countries {
         "zh_TW": "阿曼",
         "tr": "Umman",
         "ro": "Oman",
-        "ar": "عمان"
-      }
+        "ar": "عمان",
+      },
     },
     {
       "num_code": "586",
@@ -4853,8 +4853,8 @@ class Countries {
         "zh_TW": "巴基斯坦",
         "tr": "Pakistan",
         "ro": "Pakistan",
-        "ar": "باكستان"
-      }
+        "ar": "باكستان",
+      },
     },
     {
       "num_code": "585",
@@ -4882,8 +4882,8 @@ class Countries {
         "zh_TW": "帛琉",
         "tr": "Palau",
         "ro": "Palau",
-        "ar": "بالاو"
-      }
+        "ar": "بالاو",
+      },
     },
     {
       "num_code": "275",
@@ -4911,8 +4911,8 @@ class Countries {
         "zh_TW": "巴勒斯坦",
         "tr": "Filistin",
         "ro": "Palestina",
-        "ar": "فلسطين"
-      }
+        "ar": "فلسطين",
+      },
     },
     {
       "num_code": "591",
@@ -4940,8 +4940,8 @@ class Countries {
         "zh_TW": "巴拿馬",
         "tr": "Panama",
         "ro": "Panama",
-        "ar": "بنما"
-      }
+        "ar": "بنما",
+      },
     },
     {
       "num_code": "598",
@@ -4969,8 +4969,8 @@ class Countries {
         "zh_TW": "巴布亞新幾內亞",
         "tr": "Papua Yeni Gine",
         "ro": "Papua Noua Guinee",
-        "ar": "بابوا غينيا الجديدة"
-      }
+        "ar": "بابوا غينيا الجديدة",
+      },
     },
     {
       "num_code": "600",
@@ -4998,8 +4998,8 @@ class Countries {
         "zh_TW": "巴拉圭",
         "tr": "Paraguay",
         "ro": "Paraguay",
-        "ar": "باراغواي"
-      }
+        "ar": "باراغواي",
+      },
     },
     {
       "num_code": "604",
@@ -5027,8 +5027,8 @@ class Countries {
         "zh_TW": "秘鲁",
         "tr": "Peru",
         "ro": "Peru",
-        "ar": "بيرو"
-      }
+        "ar": "بيرو",
+      },
     },
     {
       "num_code": "608",
@@ -5056,8 +5056,8 @@ class Countries {
         "zh_TW": "菲律賓",
         "tr": "Filipinler",
         "ro": "Filipine",
-        "ar": "الفلبين"
-      }
+        "ar": "الفلبين",
+      },
     },
     {
       "num_code": "612",
@@ -5085,8 +5085,8 @@ class Countries {
         "zh_TW": "皮特肯群島",
         "tr": "Pitcairn Adaları",
         "ro": "Insulele Pitcairn",
-        "ar": "جزر بيتكيرن"
-      }
+        "ar": "جزر بيتكيرن",
+      },
     },
     {
       "num_code": "616",
@@ -5114,8 +5114,8 @@ class Countries {
         "zh_TW": "波蘭",
         "tr": "Polonya",
         "ro": "Polonia",
-        "ar": "بولندا"
-      }
+        "ar": "بولندا",
+      },
     },
     {
       "num_code": "620",
@@ -5143,8 +5143,8 @@ class Countries {
         "zh_TW": "葡萄牙",
         "tr": "Portekiz",
         "ro": "Portugalia",
-        "ar": "البرتغال"
-      }
+        "ar": "البرتغال",
+      },
     },
     {
       "num_code": "630",
@@ -5172,8 +5172,8 @@ class Countries {
         "zh_TW": "波多黎各",
         "tr": "Porto Riko",
         "ro": "Puerto Rico",
-        "ar": "بورتوريكو"
-      }
+        "ar": "بورتوريكو",
+      },
     },
     {
       "num_code": "634",
@@ -5201,8 +5201,8 @@ class Countries {
         "zh_TW": "卡達",
         "tr": "Katar",
         "ro": "Qatar",
-        "ar": "قطر"
-      }
+        "ar": "قطر",
+      },
     },
     {
       "num_code": "638",
@@ -5230,8 +5230,8 @@ class Countries {
         "zh_TW": "留尼旺",
         "tr": "La Réunion",
         "ro": "La Réunion",
-        "ar": "لا ريونيون"
-      }
+        "ar": "لا ريونيون",
+      },
     },
     {
       "num_code": "642",
@@ -5259,8 +5259,8 @@ class Countries {
         "zh_TW": "羅馬尼亞",
         "tr": "Romanya",
         "ro": "România",
-        "ar": "رومانيا"
-      }
+        "ar": "رومانيا",
+      },
     },
     {
       "num_code": "643",
@@ -5288,8 +5288,8 @@ class Countries {
         "zh_TW": "俄羅斯",
         "tr": "Rusya",
         "ro": "Rusia",
-        "ar": "روسيا"
-      }
+        "ar": "روسيا",
+      },
     },
     {
       "num_code": "646",
@@ -5317,8 +5317,8 @@ class Countries {
         "zh_TW": "盧安達",
         "tr": "Ruanda",
         "ro": "Rwanda",
-        "ar": "رواندا"
-      }
+        "ar": "رواندا",
+      },
     },
     {
       "num_code": "652",
@@ -5346,8 +5346,8 @@ class Countries {
         "zh_TW": "聖巴瑟米",
         "tr": "Saint Barthélemy",
         "ro": "Saint Barthélemy",
-        "ar": "سان بارتيلمي"
-      }
+        "ar": "سان بارتيلمي",
+      },
     },
     {
       "num_code": "654",
@@ -5375,8 +5375,8 @@ class Countries {
         "zh_TW": "聖凱倫拿島",
         "tr": "Saint Helena",
         "ro": "Sfânta Elena",
-        "ar": "سانت هيلانة وأسينشين وتريستان دا كونا"
-      }
+        "ar": "سانت هيلانة وأسينشين وتريستان دا كونا",
+      },
     },
     {
       "num_code": "659",
@@ -5404,8 +5404,8 @@ class Countries {
         "zh_TW": "聖克里斯多福及尼維斯",
         "tr": "Saint Kitts ve Nevis",
         "ro": "Sfântul Kitts și Nevis",
-        "ar": "سانت كيتس ونيفيس"
-      }
+        "ar": "سانت كيتس ونيفيس",
+      },
     },
     {
       "num_code": "662",
@@ -5433,8 +5433,8 @@ class Countries {
         "zh_TW": "聖露西亞",
         "tr": "Saint Lucia",
         "ro": "Sfânta Elena",
-        "ar": "سانت لوسيا"
-      }
+        "ar": "سانت لوسيا",
+      },
     },
     {
       "num_code": "663",
@@ -5462,8 +5462,8 @@ class Countries {
         "zh_TW": "聖馬丁",
         "tr": "Saint Martin",
         "ro": "Sfântul Martin",
-        "ar": "تجمع سان مارتين"
-      }
+        "ar": "تجمع سان مارتين",
+      },
     },
     {
       "num_code": "666",
@@ -5491,8 +5491,8 @@ class Countries {
         "zh_TW": "聖皮埃與密克隆群島",
         "tr": "Saint Pierre ve Miquelon",
         "ro": "Saint Pierre și Miquelon",
-        "ar": "سان بيير وميكلون"
-      }
+        "ar": "سان بيير وميكلون",
+      },
     },
     {
       "num_code": "670",
@@ -5520,8 +5520,8 @@ class Countries {
         "zh_TW": "聖文森及格瑞那丁",
         "tr": "Saint Vincent ve Grenadinler",
         "ro": "Sfântul Vincențiu și Grenadinele",
-        "ar": "سانت فينسنت والغرينادين"
-      }
+        "ar": "سانت فينسنت والغرينادين",
+      },
     },
     {
       "num_code": "882",
@@ -5549,8 +5549,8 @@ class Countries {
         "zh_TW": "薩摩亞",
         "tr": "Samoa",
         "ro": "Samoa",
-        "ar": "ساموا"
-      }
+        "ar": "ساموا",
+      },
     },
     {
       "num_code": "674",
@@ -5578,8 +5578,8 @@ class Countries {
         "zh_TW": "聖馬利諾",
         "tr": "San Marino",
         "ro": "San Marino",
-        "ar": "سان مارينو"
-      }
+        "ar": "سان مارينو",
+      },
     },
     {
       "num_code": "678",
@@ -5607,8 +5607,8 @@ class Countries {
         "zh_TW": "聖多美普林西比",
         "tr": "São Tomé ve Príncipe",
         "ro": "Sao Tome şi Principe",
-        "ar": "ساو تومي وبرينسيب"
-      }
+        "ar": "ساو تومي وبرينسيب",
+      },
     },
     {
       "num_code": "682",
@@ -5636,8 +5636,8 @@ class Countries {
         "zh_TW": "沙烏地阿拉",
         "tr": "Suudi Arabistan",
         "ro": "Arabia Saudită",
-        "ar": "السعودية"
-      }
+        "ar": "السعودية",
+      },
     },
     {
       "num_code": "686",
@@ -5665,8 +5665,8 @@ class Countries {
         "zh_TW": "塞內加爾",
         "tr": "Senegal",
         "ro": "Senegal",
-        "ar": "السنغال"
-      }
+        "ar": "السنغال",
+      },
     },
     {
       "num_code": "688",
@@ -5694,8 +5694,8 @@ class Countries {
         "zh_TW": "塞爾維亞",
         "tr": "Sırbistan",
         "ro": "Serbia",
-        "ar": "صربيا"
-      }
+        "ar": "صربيا",
+      },
     },
     {
       "num_code": "690",
@@ -5723,8 +5723,8 @@ class Countries {
         "zh_TW": "塞席爾",
         "tr": "Seyşeller",
         "ro": "Seychelles",
-        "ar": "سيشل"
-      }
+        "ar": "سيشل",
+      },
     },
     {
       "num_code": "694",
@@ -5752,8 +5752,8 @@ class Countries {
         "zh_TW": "獅子山",
         "tr": "Sierra Leone",
         "ro": "Sierra Leone",
-        "ar": "سيراليون"
-      }
+        "ar": "سيراليون",
+      },
     },
     {
       "num_code": "702",
@@ -5781,8 +5781,8 @@ class Countries {
         "zh_TW": "新加坡",
         "tr": "Singapur",
         "ro": "Singapore",
-        "ar": "سنغافورة"
-      }
+        "ar": "سنغافورة",
+      },
     },
     {
       "num_code": "703",
@@ -5810,8 +5810,8 @@ class Countries {
         "zh_TW": "斯洛伐克",
         "tr": "Slovakya",
         "ro": "Slovacia",
-        "ar": "سلوفاكيا"
-      }
+        "ar": "سلوفاكيا",
+      },
     },
     {
       "num_code": "705",
@@ -5839,8 +5839,8 @@ class Countries {
         "zh_TW": "斯洛維尼亞",
         "tr": "Slovenya",
         "ro": "Slovenia",
-        "ar": "سلوفينيا"
-      }
+        "ar": "سلوفينيا",
+      },
     },
     {
       "num_code": "90",
@@ -5868,8 +5868,8 @@ class Countries {
         "zh_TW": "所羅門群島",
         "tr": "Solomon Adaları",
         "ro": "Insulele Solomon",
-        "ar": "جزر سليمان"
-      }
+        "ar": "جزر سليمان",
+      },
     },
     {
       "num_code": "706",
@@ -5897,8 +5897,8 @@ class Countries {
         "zh_TW": "索馬利亞",
         "tr": "Somali",
         "ro": "Somalia",
-        "ar": "الصومال"
-      }
+        "ar": "الصومال",
+      },
     },
     {
       "num_code": "710",
@@ -5926,8 +5926,8 @@ class Countries {
         "zh_TW": "南非",
         "tr": "Güney Afrika",
         "ro": "Africa de Sud",
-        "ar": "جنوب أفريقيا"
-      }
+        "ar": "جنوب أفريقيا",
+      },
     },
     {
       "num_code": "239",
@@ -5955,8 +5955,8 @@ class Countries {
         "zh_TW": "南喬治亞與南三明治群島 ",
         "tr": "Güney Georgia ve Güney Sandwich Adaları",
         "ro": "Georgia de Sud și Insulele Sandwich de Sud",
-        "ar": "جورجيا الجنوبية وجزر ساندويتش الجنوبية"
-      }
+        "ar": "جورجيا الجنوبية وجزر ساندويتش الجنوبية",
+      },
     },
     {
       "num_code": "728",
@@ -5984,8 +5984,8 @@ class Countries {
         "zh_TW": "南蘇丹",
         "tr": "Güney Sudan",
         "ro": "Sudanul de Sud",
-        "ar": "جنوب السودان"
-      }
+        "ar": "جنوب السودان",
+      },
     },
     {
       "num_code": "724",
@@ -6013,8 +6013,8 @@ class Countries {
         "zh_TW": "西班牙",
         "tr": "İspanya",
         "ro": "Spania",
-        "ar": "إسبانيا"
-      }
+        "ar": "إسبانيا",
+      },
     },
     {
       "num_code": "144",
@@ -6042,8 +6042,8 @@ class Countries {
         "zh_TW": "斯里蘭卡",
         "tr": "Sri Lanka",
         "ro": "Sri Lanka",
-        "ar": "سريلانكا"
-      }
+        "ar": "سريلانكا",
+      },
     },
     {
       "num_code": "729",
@@ -6071,8 +6071,8 @@ class Countries {
         "zh_TW": "蘇丹",
         "tr": "Sudan",
         "ro": "Sudan",
-        "ar": "السودان"
-      }
+        "ar": "السودان",
+      },
     },
     {
       "num_code": "740",
@@ -6100,8 +6100,8 @@ class Countries {
         "zh_TW": "蘇利南",
         "tr": "Surinam",
         "ro": "Surinam",
-        "ar": "سورينام"
-      }
+        "ar": "سورينام",
+      },
     },
     {
       "num_code": "744",
@@ -6129,8 +6129,8 @@ class Countries {
         "zh_TW": "斯瓦巴及尖棉",
         "tr": "Svalbard ve Jan Mayen",
         "ro": "Svalbard și Jan Mayen",
-        "ar": "سفالبارد ويان ماين"
-      }
+        "ar": "سفالبارد ويان ماين",
+      },
     },
     {
       "num_code": "748",
@@ -6158,8 +6158,8 @@ class Countries {
         "zh_TW": "史瓦帝尼",
         "tr": "Esvatini",
         "ro": "Eswatini",
-        "ar": "إسواتيني"
-      }
+        "ar": "إسواتيني",
+      },
     },
     {
       "num_code": "752",
@@ -6187,8 +6187,8 @@ class Countries {
         "zh_TW": "瑞典",
         "tr": "İsveç",
         "ro": "Suedia",
-        "ar": "السويد"
-      }
+        "ar": "السويد",
+      },
     },
     {
       "num_code": "756",
@@ -6216,8 +6216,8 @@ class Countries {
         "zh_TW": "瑞士",
         "tr": "İsviçre",
         "ro": "Elveţia",
-        "ar": "سويسرا"
-      }
+        "ar": "سويسرا",
+      },
     },
     {
       "num_code": "760",
@@ -6245,8 +6245,8 @@ class Countries {
         "zh_TW": "敘利亞",
         "tr": "Suriye",
         "ro": "Siria",
-        "ar": "سوريا"
-      }
+        "ar": "سوريا",
+      },
     },
     {
       "num_code": "158",
@@ -6274,8 +6274,8 @@ class Countries {
         "zh_TW": "台灣",
         "tr": "Tayvan",
         "ro": "Taiwan",
-        "ar": "تايوان"
-      }
+        "ar": "تايوان",
+      },
     },
     {
       "num_code": "762",
@@ -6303,8 +6303,8 @@ class Countries {
         "zh_TW": "塔吉克",
         "tr": "Tacikistan",
         "ro": "Tadiquistão",
-        "ar": "طاجيكستان"
-      }
+        "ar": "طاجيكستان",
+      },
     },
     {
       "num_code": "834",
@@ -6332,8 +6332,8 @@ class Countries {
         "zh_TW": "坦尚尼亞",
         "tr": "Tanzanya",
         "ro": "Tanzania",
-        "ar": "تنزانيا"
-      }
+        "ar": "تنزانيا",
+      },
     },
     {
       "num_code": "764",
@@ -6361,8 +6361,8 @@ class Countries {
         "zh_TW": "泰國",
         "tr": "Tayland",
         "ro": "Tailanda",
-        "ar": "تايلاند"
-      }
+        "ar": "تايلاند",
+      },
     },
     {
       "num_code": "626",
@@ -6390,8 +6390,8 @@ class Countries {
         "zh_TW": "東帝汶",
         "tr": "Doğu Timor",
         "ro": "Timorul de Est",
-        "ar": "تيمور الشرقية"
-      }
+        "ar": "تيمور الشرقية",
+      },
     },
     {
       "num_code": "768",
@@ -6419,8 +6419,8 @@ class Countries {
         "zh_TW": "多哥",
         "tr": "Togo",
         "ro": "Togo",
-        "ar": "توغو"
-      }
+        "ar": "توغو",
+      },
     },
     {
       "num_code": "772",
@@ -6448,8 +6448,8 @@ class Countries {
         "zh_TW": "托克勞",
         "tr": "Tokelau",
         "ro": "Tokelau",
-        "ar": "توكيلاو"
-      }
+        "ar": "توكيلاو",
+      },
     },
     {
       "num_code": "776",
@@ -6477,8 +6477,8 @@ class Countries {
         "zh_TW": "東加",
         "tr": "Tonga",
         "ro": "Tonga",
-        "ar": "تونغا"
-      }
+        "ar": "تونغا",
+      },
     },
     {
       "num_code": "780",
@@ -6506,8 +6506,8 @@ class Countries {
         "zh_TW": "千里達及托巴哥",
         "tr": "Trinidad ve Tobago",
         "ro": "Trinidad şi Tobago",
-        "ar": "ترينيداد وتوباغو"
-      }
+        "ar": "ترينيداد وتوباغو",
+      },
     },
     {
       "num_code": "788",
@@ -6535,8 +6535,8 @@ class Countries {
         "zh_TW": "突尼西亞",
         "tr": "Tunus",
         "ro": "Tunisia",
-        "ar": "تونس"
-      }
+        "ar": "تونس",
+      },
     },
     {
       "num_code": "792",
@@ -6564,8 +6564,8 @@ class Countries {
         "zh_TW": "土耳其",
         "tr": "Türkiye",
         "ro": "Turcia",
-        "ar": "تركيا"
-      }
+        "ar": "تركيا",
+      },
     },
     {
       "num_code": "795",
@@ -6593,8 +6593,8 @@ class Countries {
         "zh_TW": "土庫曼",
         "tr": "Türkmenistan",
         "ro": "Turkmenistan",
-        "ar": "تركمانستان"
-      }
+        "ar": "تركمانستان",
+      },
     },
     {
       "num_code": "796",
@@ -6622,8 +6622,8 @@ class Countries {
         "zh_TW": "土克斯及開科斯群島",
         "tr": "Turks ve Caicos Adaları",
         "ro": "Insulele Turks și Caicos",
-        "ar": "جزر توركس وكايكوس"
-      }
+        "ar": "جزر توركس وكايكوس",
+      },
     },
     {
       "num_code": "798",
@@ -6651,8 +6651,8 @@ class Countries {
         "zh_TW": "圖瓦盧",
         "tr": "Tuvalu",
         "ro": "Tuvalu",
-        "ar": "توفالو"
-      }
+        "ar": "توفالو",
+      },
     },
     {
       "num_code": "800",
@@ -6680,8 +6680,8 @@ class Countries {
         "zh_TW": "烏干達",
         "tr": "Uganda",
         "ro": "Uganda",
-        "ar": "أوغندا"
-      }
+        "ar": "أوغندا",
+      },
     },
     {
       "num_code": "804",
@@ -6709,8 +6709,8 @@ class Countries {
         "zh_TW": "烏克蘭",
         "tr": "Ukrayna",
         "ro": "Ucraína",
-        "ar": "أوكرانيا"
-      }
+        "ar": "أوكرانيا",
+      },
     },
     {
       "num_code": "784",
@@ -6738,8 +6738,8 @@ class Countries {
         "zh_TW": "阿拉伯聯合大公國",
         "tr": "Birleşik Arap Emirlikleri",
         "ro": "Emiratele Arabe Unite",
-        "ar": "الإمارات العربية المتحدة"
-      }
+        "ar": "الإمارات العربية المتحدة",
+      },
     },
     {
       "num_code": "826",
@@ -6767,8 +6767,8 @@ class Countries {
         "zh_TW": "英國",
         "tr": "Büyük Britanya ve Kuzey İrlanda Birleşik Krallığ",
         "ro": "Regatul Unit al Marii Britanii și Irlandei de Nord",
-        "ar": "المملكة المتحدة"
-      }
+        "ar": "المملكة المتحدة",
+      },
     },
     {
       "num_code": "840",
@@ -6796,8 +6796,8 @@ class Countries {
         "zh_TW": "美國",
         "tr": "Amerika Birleşik Devletleri",
         "ro": "Statele Unite ale Americii",
-        "ar": "الولايات المتحدة"
-      }
+        "ar": "الولايات المتحدة",
+      },
     },
     {
       "num_code": "858",
@@ -6825,8 +6825,8 @@ class Countries {
         "zh_TW": "烏拉圭",
         "tr": "Uruguay",
         "ro": "Uruguay",
-        "ar": "الأوروغواي"
-      }
+        "ar": "الأوروغواي",
+      },
     },
     {
       "num_code": "860",
@@ -6854,8 +6854,8 @@ class Countries {
         "zh_TW": "烏玆別克",
         "tr": "Özbekistan",
         "ro": "Uzbekistan",
-        "ar": "أوزبكستان"
-      }
+        "ar": "أوزبكستان",
+      },
     },
     {
       "num_code": "548",
@@ -6883,8 +6883,8 @@ class Countries {
         "zh_TW": "瓦努阿圖",
         "tr": "Vanuatu",
         "ro": "Vanuatu",
-        "ar": "فانواتو"
-      }
+        "ar": "فانواتو",
+      },
     },
     {
       "num_code": "862",
@@ -6912,8 +6912,8 @@ class Countries {
         "zh_TW": "委內瑞拉",
         "tr": "Venezuela",
         "ro": "Venezuela",
-        "ar": "فنزويلا"
-      }
+        "ar": "فنزويلا",
+      },
     },
     {
       "num_code": "704",
@@ -6941,8 +6941,8 @@ class Countries {
         "zh_TW": "越南",
         "tr": "Vietnam",
         "ro": "Vietnam",
-        "ar": "فيتنام"
-      }
+        "ar": "فيتنام",
+      },
     },
     {
       "num_code": "92",
@@ -6970,8 +6970,8 @@ class Countries {
         "zh_TW": "英屬維京群島",
         "tr": "Britanya Virjin Adaları",
         "ro": "Insulele Virgine Britanice",
-        "ar": "جزر العذراء البريطانية"
-      }
+        "ar": "جزر العذراء البريطانية",
+      },
     },
     {
       "num_code": "850",
@@ -6999,8 +6999,8 @@ class Countries {
         "zh_TW": "美屬維京群島",
         "tr": "Amerika Birleşik Devletleri Virjin Adaları",
         "ro": "Insulele Virgine Americane",
-        "ar": "جزر العذراء الأمريكية"
-      }
+        "ar": "جزر العذراء الأمريكية",
+      },
     },
     {
       "num_code": "876",
@@ -7028,8 +7028,8 @@ class Countries {
         "zh_TW": "瓦利斯和富圖那",
         "tr": "Wallis ve Futuna",
         "ro": "Wallis și Futuna",
-        "ar": "والس وفوتونا"
-      }
+        "ar": "والس وفوتونا",
+      },
     },
     {
       "num_code": "887",
@@ -7057,8 +7057,8 @@ class Countries {
         "zh_TW": "葉門",
         "tr": "Yemen",
         "ro": "Yemen",
-        "ar": "اليمن"
-      }
+        "ar": "اليمن",
+      },
     },
     {
       "num_code": "894",
@@ -7086,8 +7086,8 @@ class Countries {
         "zh_TW": "贊比亞",
         "tr": "Zambiya",
         "ro": "Zambia",
-        "ar": "زامبيا"
-      }
+        "ar": "زامبيا",
+      },
     },
     {
       "num_code": "716",
@@ -7115,8 +7115,8 @@ class Countries {
         "zh_TW": "辛巴威",
         "tr": "Zimbabve",
         "ro": "Zimbabwe",
-        "ar": "زيمبابوي"
-      }
-    }
+        "ar": "زيمبابوي",
+      },
+    },
   ];
 }

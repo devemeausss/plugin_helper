@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'index.dart';
 
@@ -94,45 +94,52 @@ Future<T?> push<T>(Widget page, {BuildContext? context}) {
     return Navigator.push(context, MaterialPageRoute(builder: (_) => page));
   }
 
-  return MyPluginNavigation.instance.navigationKey!.currentState!
-      .push(MaterialPageRoute(builder: (_) => page));
+  return MyPluginNavigation.instance.navigationKey!.currentState!.push(
+    MaterialPageRoute(builder: (_) => page),
+  );
 }
 
 /// Replace the current route of the navigator.
-Future<T?> replace<T>(Widget page,
-    {BuildContext? context, bool isFadeRoute = false}) {
+Future<T?> replace<T>(
+  Widget page, {
+  BuildContext? context,
+  bool isFadeRoute = false,
+}) {
   if (context != null) {
     return Navigator.pushReplacement(
-        context, MaterialPageRoute(builder: (_) => page));
+      context,
+      MaterialPageRoute(builder: (_) => page),
+    );
   }
 
   return MyPluginNavigation.instance.navigationKey!.currentState!
-      .pushReplacement(isFadeRoute
-          ? FadePageRoute(child: page)
-          : MaterialPageRoute(builder: (_) => page));
+      .pushReplacement(
+        isFadeRoute
+            ? FadePageRoute(child: page)
+            : MaterialPageRoute(builder: (_) => page),
+      );
 }
 
 /// Pop to the first screen in the navigator.
-Future<T?> popUtil<T>(
-  Widget page, {
-  BuildContext? context,
-}) {
+Future<T?> popUtil<T>(Widget page, {BuildContext? context}) {
   if (context != null) {
     Navigator.popUntil(context, (route) => route.isFirst);
     return replace(page, context: context);
   }
 
-  MyPluginNavigation.instance.navigationKey!.currentState!
-      .popUntil((route) => route.isFirst);
+  MyPluginNavigation.instance.navigationKey!.currentState!.popUntil(
+    (route) => route.isFirst,
+  );
   return replace(page);
 }
 
 /// Replace the current route of the navigator in the tab.
-Future<T?> navigateToReplacementInTab<T>(
-    {required BuildContext context,
-    bool isHoldTab = true,
-    required Widget screen,
-    PageRoute<T>? pageRoute}) async {
+Future<T?> navigateToReplacementInTab<T>({
+  required BuildContext context,
+  bool isHoldTab = true,
+  required Widget screen,
+  PageRoute<T>? pageRoute,
+}) async {
   return await Navigator.of(context, rootNavigator: !isHoldTab).pushReplacement(
     pageRoute ??
         MyPluginNavigation.instance.buildAdaptivePageRoute(
@@ -142,11 +149,12 @@ Future<T?> navigateToReplacementInTab<T>(
 }
 
 /// Push the given route onto the navigator in the tab.
-Future<T?> navigateToInTab<T>(
-    {required BuildContext context,
-    bool isHoldTab = true,
-    required Widget screen,
-    PageRoute<T>? pageRoute}) async {
+Future<T?> navigateToInTab<T>({
+  required BuildContext context,
+  bool isHoldTab = true,
+  required Widget screen,
+  PageRoute<T>? pageRoute,
+}) async {
   return await Navigator.of(context, rootNavigator: !isHoldTab).push(
     pageRoute ??
         MyPluginNavigation.instance.buildAdaptivePageRoute(
@@ -167,7 +175,8 @@ void goBack<T>({BuildContext? context, T? callback}) {
 /// Check whether device is tablet or not.
 bool get kIsTablet {
   final data = MediaQueryData.fromView(
-      WidgetsBinding.instance.platformDispatcher.views.single);
+    WidgetsBinding.instance.platformDispatcher.views.single,
+  );
   if (Orientation.portrait == data.orientation) {
     return data.size.shortestSide >= 600;
   }

@@ -21,14 +21,17 @@ class AsYouTypeFormatter extends TextInputFormatter {
   /// [onInputFormatted] is a callback that passes the formatted phone number
   final OnInputFormatted<TextEditingValue> onInputFormatted;
 
-  AsYouTypeFormatter(
-      {required this.isoCode,
-      required this.dialCode,
-      required this.onInputFormatted});
+  AsYouTypeFormatter({
+    required this.isoCode,
+    required this.dialCode,
+    required this.onInputFormatted,
+  });
 
   @override
   TextEditingValue formatEditUpdate(
-      TextEditingValue oldValue, TextEditingValue newValue) {
+    TextEditingValue oldValue,
+    TextEditingValue newValue,
+  ) {
     int oldValueLength = oldValue.text.length;
     int newValueLength = newValue.text.length;
 
@@ -39,56 +42,54 @@ class AsYouTypeFormatter extends TextInputFormatter {
 
       final _ = newValueText
           .substring(
-              oldValue.selection.start == -1 ? 0 : oldValue.selection.start,
-              newValue.selection.end == -1 ? 0 : newValue.selection.end)
+            oldValue.selection.start == -1 ? 0 : oldValue.selection.start,
+            newValue.selection.end == -1 ? 0 : newValue.selection.end,
+          )
           .replaceAll(separatorChars, '');
 
-      formatAsYouType(input: textToParse).then(
-        (String? value) {
-          String parsedText = parsePhoneNumber(value);
+      formatAsYouType(input: textToParse).then((String? value) {
+        String parsedText = parsePhoneNumber(value);
 
-          int offset =
-              newValue.selection.end == -1 ? 0 : newValue.selection.end;
+        int offset = newValue.selection.end == -1 ? 0 : newValue.selection.end;
 
-          if (separatorChars.hasMatch(parsedText)) {
-            String valueInInputIndex = parsedText[offset - 1];
+        if (separatorChars.hasMatch(parsedText)) {
+          String valueInInputIndex = parsedText[offset - 1];
 
-            if (offset < parsedText.length) {
-              int offsetDifference = parsedText.length - offset;
+          if (offset < parsedText.length) {
+            int offsetDifference = parsedText.length - offset;
 
-              if (offsetDifference < 2) {
+            if (offsetDifference < 2) {
+              if (separatorChars.hasMatch(valueInInputIndex)) {
+                offset += 1;
+              } else {
+                bool isLastChar;
+                try {
+                  var _ = newValueText[newValue.selection.end];
+                  isLastChar = false;
+                } on RangeError {
+                  isLastChar = true;
+                }
+                if (isLastChar) {
+                  offset += offsetDifference;
+                }
+              }
+            } else {
+              if (parsedText.length > offset - 1) {
                 if (separatorChars.hasMatch(valueInInputIndex)) {
                   offset += 1;
-                } else {
-                  bool isLastChar;
-                  try {
-                    var _ = newValueText[newValue.selection.end];
-                    isLastChar = false;
-                  } on RangeError {
-                    isLastChar = true;
-                  }
-                  if (isLastChar) {
-                    offset += offsetDifference;
-                  }
-                }
-              } else {
-                if (parsedText.length > offset - 1) {
-                  if (separatorChars.hasMatch(valueInInputIndex)) {
-                    offset += 1;
-                  }
                 }
               }
             }
-
-            onInputFormatted(
-              TextEditingValue(
-                text: parsedText,
-                selection: TextSelection.collapsed(offset: offset),
-              ),
-            );
           }
-        },
-      );
+
+          onInputFormatted(
+            TextEditingValue(
+              text: parsedText,
+              selection: TextSelection.collapsed(offset: offset),
+            ),
+          );
+        }
+      });
     }
     return newValue;
   }
@@ -98,7 +99,9 @@ class AsYouTypeFormatter extends TextInputFormatter {
   Future<String?> formatAsYouType({required String input}) async {
     try {
       String? formattedPhoneNumber = await PhoneNumberUtil.formatAsYouType(
-          phoneNumber: input, isoCode: isoCode);
+        phoneNumber: input,
+        isoCode: isoCode,
+      );
       return formattedPhoneNumber;
     } on Exception {
       return '';
@@ -111,9 +114,8 @@ class AsYouTypeFormatter extends TextInputFormatter {
     if (dialCode.length > 4) {
       if (isPartOfNorthAmericanNumberingPlan(dialCode)) {
         String northAmericaDialCode = '+1';
-        String countryDialCodeWithSpace = northAmericaDialCode +
-            ' ' +
-            dialCode.replaceFirst(northAmericaDialCode, '');
+        String countryDialCodeWithSpace =
+            '$northAmericaDialCode ${dialCode.replaceFirst(northAmericaDialCode, '')}';
 
         return phoneNumber!
             .replaceFirst(countryDialCodeWithSpace, '')

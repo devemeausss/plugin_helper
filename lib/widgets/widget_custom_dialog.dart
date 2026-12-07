@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 enum AlignmentButtonColum { down, up }
 
@@ -82,7 +82,7 @@ class MyWidgetCustomDialog extends StatefulWidget {
   final TextAlign? descriptionAlign;
 
   const MyWidgetCustomDialog({
-    Key? key,
+    super.key,
     this.title,
     this.descriptions,
     this.onClose,
@@ -108,7 +108,7 @@ class MyWidgetCustomDialog extends StatefulWidget {
     this.alignmentPrimaryRow = AlignmentButtonRow.left,
     this.alignmentPrimaryColumn = AlignmentButtonColum.up,
     this.descriptionAlign,
-  }) : super(key: key);
+  });
 
   @override
   _CustomDialogState createState() => _CustomDialogState();
@@ -128,124 +128,126 @@ class _CustomDialogState extends State<MyWidgetCustomDialog> {
     );
   }
 
-  _contentBox(context) {
+  Container _contentBox(context) {
     return Container(
-        width: widget.widthContent,
-        decoration: BoxDecoration(
-          shape: BoxShape.rectangle,
-          color: widget.backgroundColor ?? Colors.white,
-          borderRadius: BorderRadius.circular(widget.shapeRadius!),
-        ),
-        child: Stack(
-          children: [
-            Column(
-              mainAxisSize: MainAxisSize.min,
-              children: <Widget>[
+      width: widget.widthContent,
+      decoration: BoxDecoration(
+        shape: BoxShape.rectangle,
+        color: widget.backgroundColor ?? Colors.white,
+        borderRadius: BorderRadius.circular(widget.shapeRadius!),
+      ),
+      child: Stack(
+        children: [
+          Column(
+            mainAxisSize: MainAxisSize.min,
+            children: <Widget>[
+              Padding(
+                padding:
+                    widget.paddingHeader ??
+                    const EdgeInsets.symmetric(horizontal: 24, vertical: 24),
+                child: Column(
+                  children: [
+                    if (widget.headerCustom != null) widget.headerCustom!,
+                    if (widget.title != null)
+                      Center(
+                        child: Text(
+                          widget.title!,
+                          style: widget.textStyleTitle,
+                          textAlign: TextAlign.center,
+                        ),
+                      ),
+                    if (widget.title != null || widget.isShowCloseIcon)
+                      SizedBox(height: widget.spaceBetweenTitleAndMessage!),
+                    if (widget.descriptions != null)
+                      Text(
+                        widget.descriptions!,
+                        style: widget.texStyleDescription,
+                        textAlign: widget.descriptionAlign ?? TextAlign.center,
+                      ),
+                    SizedBox(height: widget.spaceBetweenMessageAndButton!),
+                  ],
+                ),
+              ),
+              if (widget.isColumn)
                 Padding(
-                  padding: widget.paddingHeader ??
-                      const EdgeInsets.symmetric(horizontal: 24, vertical: 24),
+                  padding:
+                      widget.paddingFooter ??
+                      const EdgeInsets.only(left: 24, right: 24, bottom: 24),
                   child: Column(
                     children: [
-                      if (widget.headerCustom != null) widget.headerCustom!,
-                      if (widget.title != null)
-                        Center(
-                          child: Text(
-                            widget.title!,
-                            style: widget.textStyleTitle,
-                            textAlign: TextAlign.center,
-                          ),
-                        ),
-                      if (widget.title != null || widget.isShowCloseIcon)
-                        SizedBox(height: widget.spaceBetweenTitleAndMessage!),
-                      if (widget.descriptions != null)
-                        Text(
-                          widget.descriptions!,
-                          style: widget.texStyleDescription,
-                          textAlign:
-                              widget.descriptionAlign ?? TextAlign.center,
-                        ),
-                      SizedBox(height: widget.spaceBetweenMessageAndButton!),
-                    ],
-                  ),
-                ),
-                if (widget.isColumn)
-                  Padding(
-                    padding: widget.paddingFooter ??
-                        const EdgeInsets.only(left: 24, right: 24, bottom: 24),
-                    child: Column(
-                      children: [
-                        if (widget.alignmentPrimaryColumn ==
-                            AlignmentButtonColum.up)
-                          Column(
-                            children: [
-                              widget.buttonPrimary,
-                              if (widget.isShowSecondButton)
-                                SizedBox(height: widget.spaceBetweenButton),
-                              if (widget.isShowSecondButton)
-                                widget.buttonSecondary!
-                            ],
-                          )
-                        else
-                          Column(children: [
+                      if (widget.alignmentPrimaryColumn ==
+                          AlignmentButtonColum.up)
+                        Column(
+                          children: [
+                            widget.buttonPrimary,
+                            if (widget.isShowSecondButton)
+                              SizedBox(height: widget.spaceBetweenButton),
+                            if (widget.isShowSecondButton)
+                              widget.buttonSecondary!,
+                          ],
+                        )
+                      else
+                        Column(
+                          children: [
                             if (widget.isShowSecondButton)
                               widget.buttonSecondary!,
                             if (widget.isShowSecondButton)
                               SizedBox(height: widget.spaceBetweenButton),
                             widget.buttonPrimary,
-                          ])
-                      ],
-                    ),
-                  )
-                else
-                  Padding(
-                      padding: widget.paddingFooter ??
-                          const EdgeInsets.only(
-                              left: 24, right: 24, bottom: 24),
-                      child: widget.alignmentPrimaryRow ==
-                              AlignmentButtonRow.right
-                          ? Row(
-                              mainAxisAlignment: MainAxisAlignment.center,
-                              children: [
-                                if (widget.isShowSecondButton)
-                                  widget.buttonSecondary!,
-                                if (widget.isShowSecondButton)
-                                  SizedBox(width: widget.spaceBetweenButton),
-                                widget.buttonPrimary
-                              ],
-                            )
-                          : Row(
-                              mainAxisAlignment: MainAxisAlignment.center,
-                              children: [
-                                widget.buttonPrimary,
-                                if (widget.isShowSecondButton)
-                                  SizedBox(width: widget.spaceBetweenButton),
-                                if (widget.isShowSecondButton)
-                                  widget.buttonSecondary!,
-                              ],
-                            ))
-              ],
+                          ],
+                        ),
+                    ],
+                  ),
+                )
+              else
+                Padding(
+                  padding:
+                      widget.paddingFooter ??
+                      const EdgeInsets.only(left: 24, right: 24, bottom: 24),
+                  child: widget.alignmentPrimaryRow == AlignmentButtonRow.right
+                      ? Row(
+                          mainAxisAlignment: MainAxisAlignment.center,
+                          children: [
+                            if (widget.isShowSecondButton)
+                              widget.buttonSecondary!,
+                            if (widget.isShowSecondButton)
+                              SizedBox(width: widget.spaceBetweenButton),
+                            widget.buttonPrimary,
+                          ],
+                        )
+                      : Row(
+                          mainAxisAlignment: MainAxisAlignment.center,
+                          children: [
+                            widget.buttonPrimary,
+                            if (widget.isShowSecondButton)
+                              SizedBox(width: widget.spaceBetweenButton),
+                            if (widget.isShowSecondButton)
+                              widget.buttonSecondary!,
+                          ],
+                        ),
+                ),
+            ],
+          ),
+          if (widget.isShowCloseIcon)
+            Positioned(
+              right: 0,
+              child: Padding(
+                padding:
+                    widget.paddingCloseIcon ??
+                    const EdgeInsets.symmetric(horizontal: 24, vertical: 24),
+                child: GestureDetector(
+                  onTap: () {
+                    Navigator.pop(context);
+                    if (widget.onClose != null) {
+                      widget.onClose!();
+                    }
+                  },
+                  child: widget.iconClose ?? const Icon(Icons.close, size: 15),
+                ),
+              ),
             ),
-            if (widget.isShowCloseIcon)
-              Positioned(
-                  right: 0,
-                  child: Padding(
-                    padding: widget.paddingCloseIcon ??
-                        const EdgeInsets.symmetric(
-                            horizontal: 24, vertical: 24),
-                    child: GestureDetector(
-                        onTap: () {
-                          Navigator.pop(context);
-                          if (widget.onClose != null) {
-                            widget.onClose!();
-                          }
-                        },
-                        child: widget.iconClose ??
-                            const Icon(
-                              Icons.close,
-                              size: 15,
-                            )),
-                  ))
-          ],
-        ));
+        ],
+      ),
+    );
   }
 }

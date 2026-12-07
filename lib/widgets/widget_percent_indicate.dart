@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 @Deprecated('This property is no longer used, please use barRadius instead.')
 enum LinearStrokeCap { butt, round, roundAll }
@@ -89,7 +89,7 @@ class MyWidgetLinearPercentIndicator extends StatefulWidget {
   final Widget? widgetIndicator;
 
   MyWidgetLinearPercentIndicator({
-    Key? key,
+    super.key,
     this.fillColor = Colors.transparent,
     this.percent = 0.0,
     this.lineHeight = 5.0,
@@ -116,22 +116,25 @@ class MyWidgetLinearPercentIndicator extends StatefulWidget {
     this.restartAnimation = false,
     this.onAnimationEnd,
     this.widgetIndicator,
-  }) : super(key: key) {
+  }) {
     if (linearGradient != null && progressColor != null) {
       throw ArgumentError(
-          'Cannot provide both linearGradient and progressColor');
+        'Cannot provide both linearGradient and progressColor',
+      );
     }
     _progressColor = progressColor ?? Colors.red;
 
     if (linearGradientBackgroundColor != null && backgroundColor != null) {
       throw ArgumentError(
-          'Cannot provide both linearGradientBackgroundColor and backgroundColor');
+        'Cannot provide both linearGradientBackgroundColor and backgroundColor',
+      );
     }
     _backgroundColor = backgroundColor ?? const Color(0xFFB8C7CB);
 
     if (percent < 0.0 || percent > 1.0) {
       throw Exception(
-          "Percent value must be a double between 0.0 and 1.0, but it's $percent");
+        "Percent value must be a double between 0.0 and 1.0, but it's $percent",
+      );
     }
   }
 
@@ -176,18 +179,20 @@ class _MyWidgetLinearPercentIndicatorState
     });
     if (widget.animation) {
       _animationController = AnimationController(
-          vsync: this,
-          duration: Duration(milliseconds: widget.animationDuration));
-      _animation = Tween(begin: 0.0, end: widget.percent).animate(
-        CurvedAnimation(parent: _animationController!, curve: widget.curve),
-      )..addListener(() {
-          setState(() {
-            _percent = _animation!.value;
+        vsync: this,
+        duration: Duration(milliseconds: widget.animationDuration),
+      );
+      _animation =
+          Tween(begin: 0.0, end: widget.percent).animate(
+            CurvedAnimation(parent: _animationController!, curve: widget.curve),
+          )..addListener(() {
+            setState(() {
+              _percent = _animation!.value;
+            });
+            if (widget.restartAnimation && _percent == 1.0) {
+              _animationController!.repeat(min: 0, max: 1.0);
+            }
           });
-          if (widget.restartAnimation && _percent == 1.0) {
-            _animationController!.repeat(min: 0, max: 1.0);
-          }
-        });
       _animationController!.addStatusListener((status) {
         if (widget.onAnimationEnd != null &&
             status == AnimationStatus.completed) {
@@ -214,14 +219,19 @@ class _MyWidgetLinearPercentIndicatorState
     super.didUpdateWidget(oldWidget);
     if (oldWidget.percent != widget.percent) {
       if (_animationController != null) {
-        _animationController!.duration =
-            Duration(milliseconds: widget.animationDuration);
-        _animation = Tween(
-                begin: widget.animateFromLastPercent ? oldWidget.percent : 0.0,
-                end: widget.percent)
-            .animate(
-          CurvedAnimation(parent: _animationController!, curve: widget.curve),
+        _animationController!.duration = Duration(
+          milliseconds: widget.animationDuration,
         );
+        _animation =
+            Tween(
+              begin: widget.animateFromLastPercent ? oldWidget.percent : 0.0,
+              end: widget.percent,
+            ).animate(
+              CurvedAnimation(
+                parent: _animationController!,
+                curve: widget.curve,
+              ),
+            );
         _animationController!.forward(from: 0.0);
       } else {
         _updateProgress();
@@ -230,7 +240,7 @@ class _MyWidgetLinearPercentIndicatorState
     _checkIfNeedCancelAnimation(oldWidget);
   }
 
-  _updateProgress() {
+  void _updateProgress() {
     setState(() {
       _percent = widget.percent;
     });
@@ -261,7 +271,8 @@ class _MyWidgetLinearPercentIndicatorState
               progressColor: widget.progressColor,
               linearGradient: widget.linearGradient,
               backgroundColor: widget.backgroundColor,
-              barRadius: widget.barRadius ??
+              barRadius:
+                  widget.barRadius ??
                   Radius.zero, // If radius is not defined, set it to zero
               linearGradientBackgroundColor:
                   widget.linearGradientBackgroundColor,
@@ -294,9 +305,7 @@ class _MyWidgetLinearPercentIndicatorState
     if (hasSetWidth) {
       items.add(containerWidget);
     } else {
-      items.add(Expanded(
-        child: containerWidget,
-      ));
+      items.add(Expanded(child: containerWidget));
     }
     if (widget.trailing != null) {
       items.add(widget.trailing!);
@@ -346,7 +355,7 @@ class _LinearPainter extends CustomPainter {
     _paintBackground.color = backgroundColor;
 
     _paintLine.color = progress.toString() == "0.0"
-        ? progressColor.withOpacity(0.0)
+        ? progressColor.withValues(alpha: 0.0)
         : progressColor;
   }
 
@@ -354,8 +363,12 @@ class _LinearPainter extends CustomPainter {
   void paint(Canvas canvas, Size size) {
     // Draw background first
     Path backgroundPath = Path();
-    backgroundPath.addRRect(RRect.fromRectAndRadius(
-        Rect.fromLTWH(0, 0, size.width, size.height), barRadius));
+    backgroundPath.addRRect(
+      RRect.fromRectAndRadius(
+        Rect.fromLTWH(0, 0, size.width, size.height),
+        barRadius,
+      ),
+    );
     canvas.drawPath(backgroundPath, _paintBackground);
     canvas.clipPath(backgroundPath);
 
@@ -364,10 +377,12 @@ class _LinearPainter extends CustomPainter {
     }
 
     if (linearGradientBackgroundColor != null) {
-      Offset shaderEndPoint =
-          clipLinearGradient ? Offset.zero : Offset(size.width, size.height);
-      _paintBackground.shader = linearGradientBackgroundColor
-          ?.createShader(Rect.fromPoints(Offset.zero, shaderEndPoint));
+      Offset shaderEndPoint = clipLinearGradient
+          ? Offset.zero
+          : Offset(size.width, size.height);
+      _paintBackground.shader = linearGradientBackgroundColor?.createShader(
+        Rect.fromPoints(Offset.zero, shaderEndPoint),
+      );
     }
 
     // Then draw progress line
@@ -377,28 +392,37 @@ class _LinearPainter extends CustomPainter {
       if (linearGradient != null) {
         _paintLine.shader = _createGradientShaderRightToLeft(size, xProgress);
       }
-      linePath.addRRect(RRect.fromRectAndRadius(
+      linePath.addRRect(
+        RRect.fromRectAndRadius(
           Rect.fromLTWH(
-              size.width - size.width * progress, 0, xProgress, size.height),
-          barRadius));
+            size.width - size.width * progress,
+            0,
+            xProgress,
+            size.height,
+          ),
+          barRadius,
+        ),
+      );
     } else {
       if (linearGradient != null) {
         _paintLine.shader = _createGradientShaderLeftToRight(size, xProgress);
       }
-      linePath.addRRect(RRect.fromRectAndRadius(
-          Rect.fromLTWH(0, 0, xProgress, size.height), barRadius));
+      linePath.addRRect(
+        RRect.fromRectAndRadius(
+          Rect.fromLTWH(0, 0, xProgress, size.height),
+          barRadius,
+        ),
+      );
     }
     canvas.drawPath(linePath, _paintLine);
   }
 
   Shader _createGradientShaderRightToLeft(Size size, double xProgress) {
-    Offset shaderEndPoint =
-        clipLinearGradient ? Offset.zero : Offset(xProgress, size.height);
+    Offset shaderEndPoint = clipLinearGradient
+        ? Offset.zero
+        : Offset(xProgress, size.height);
     return linearGradient!.createShader(
-      Rect.fromPoints(
-        Offset(size.width, size.height),
-        shaderEndPoint,
-      ),
+      Rect.fromPoints(Offset(size.width, size.height), shaderEndPoint),
     );
   }
 
@@ -407,10 +431,7 @@ class _LinearPainter extends CustomPainter {
         ? Offset(size.width, size.height)
         : Offset(xProgress, size.height);
     return linearGradient!.createShader(
-      Rect.fromPoints(
-        Offset.zero,
-        shaderEndPoint,
-      ),
+      Rect.fromPoints(Offset.zero, shaderEndPoint),
     );
   }
 

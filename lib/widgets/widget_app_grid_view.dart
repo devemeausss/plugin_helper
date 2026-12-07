@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:plugin_helper/index.dart';
 
 /// MyWidgetAppGridView is a customize widget that displays a list of items as a 2D array.

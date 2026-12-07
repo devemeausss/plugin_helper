@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:plugin_helper/widgets/phone_number/intl_phone_number_input.dart';
 import 'package:plugin_helper/widgets/phone_number/intl_phone_number_input_test.dart';
 import 'package:plugin_helper/widgets/phone_number/src/models/country_model.dart';
@@ -20,7 +20,7 @@ class SelectorButton extends StatelessWidget {
   final ValueChanged<Country?> onCountryChanged;
 
   const SelectorButton({
-    Key? key,
+    super.key,
     required this.countries,
     required this.country,
     required this.selectorConfig,
@@ -32,16 +32,16 @@ class SelectorButton extends StatelessWidget {
     required this.isEnabled,
     required this.isScrollControlled,
     this.iconClose,
-  }) : super(key: key);
+  });
 
   @override
   Widget build(BuildContext context) {
     return selectorConfig.selectorType == PhoneInputSelectorType.DROPDOWN
         ? countries.isNotEmpty && countries.length > 1
-            ? DropdownButtonHideUnderline(
-                child: DropdownButton<Country>(
-                  key: const Key(TestHelper.DropdownButtonKeyValue),
-                  hint: Item(
+              ? DropdownButtonHideUnderline(
+                  child: DropdownButton<Country>(
+                    key: const Key(TestHelper.DropdownButtonKeyValue),
+                    hint: Item(
                       height: selectorConfig.height,
                       width: selectorConfig.width,
                       radius: selectorConfig.radius,
@@ -52,24 +52,26 @@ class SelectorButton extends StatelessWidget {
                       iconLeft: selectorConfig.iconLeft,
                       flagPadding: selectorConfig.flagPadding,
                       textStyle: selectorTextStyle,
-                      heightItem: selectorConfig.heightItem),
-                  value: country,
-                  items: mapCountryToDropdownItem(countries),
-                  onChanged: isEnabled ? onCountryChanged : null,
-                ),
-              )
-            : Item(
-                height: selectorConfig.height,
-                width: selectorConfig.width,
-                radius: selectorConfig.radius,
-                country: country,
-                showFlag: selectorConfig.showFlags,
-                useEmoji: selectorConfig.useEmoji,
-                iconRight: selectorConfig.iconRight,
-                iconLeft: selectorConfig.iconLeft,
-                flagPadding: selectorConfig.flagPadding,
-                textStyle: selectorTextStyle,
-                heightItem: selectorConfig.heightItem)
+                      heightItem: selectorConfig.heightItem,
+                    ),
+                    value: country,
+                    items: mapCountryToDropdownItem(countries),
+                    onChanged: isEnabled ? onCountryChanged : null,
+                  ),
+                )
+              : Item(
+                  height: selectorConfig.height,
+                  width: selectorConfig.width,
+                  radius: selectorConfig.radius,
+                  country: country,
+                  showFlag: selectorConfig.showFlags,
+                  useEmoji: selectorConfig.useEmoji,
+                  iconRight: selectorConfig.iconRight,
+                  iconLeft: selectorConfig.iconLeft,
+                  flagPadding: selectorConfig.flagPadding,
+                  textStyle: selectorTextStyle,
+                  heightItem: selectorConfig.heightItem,
+                )
         : MaterialButton(
             key: const Key(TestHelper.DropdownButtonKeyValue),
             padding: EdgeInsets.zero,
@@ -81,10 +83,14 @@ class SelectorButton extends StatelessWidget {
                     if (selectorConfig.selectorType ==
                         PhoneInputSelectorType.BOTTOM_SHEET) {
                       selected = await showCountrySelectorBottomSheet(
-                          context, countries);
+                        context,
+                        countries,
+                      );
                     } else {
-                      selected =
-                          await showCountrySelectorDialog(context, countries);
+                      selected = await showCountrySelectorDialog(
+                        context,
+                        countries,
+                      );
                     }
 
                     if (selected != null) {
@@ -93,24 +99,26 @@ class SelectorButton extends StatelessWidget {
                   }
                 : null,
             child: Item(
-                height: selectorConfig.height,
-                width: selectorConfig.width,
-                radius: selectorConfig.radius,
-                country: country,
-                showFlag: selectorConfig.showFlags,
-                useEmoji: selectorConfig.useEmoji,
-                textStyle: selectorTextStyle,
-                boxDecoration: selectorConfig.boxDecoration,
-                iconRight: selectorConfig.iconRight,
-                iconLeft: selectorConfig.iconLeft,
-                flagPadding: selectorConfig.flagPadding,
-                heightItem: selectorConfig.heightItem),
+              height: selectorConfig.height,
+              width: selectorConfig.width,
+              radius: selectorConfig.radius,
+              country: country,
+              showFlag: selectorConfig.showFlags,
+              useEmoji: selectorConfig.useEmoji,
+              textStyle: selectorTextStyle,
+              boxDecoration: selectorConfig.boxDecoration,
+              iconRight: selectorConfig.iconRight,
+              iconLeft: selectorConfig.iconLeft,
+              flagPadding: selectorConfig.flagPadding,
+              heightItem: selectorConfig.heightItem,
+            ),
           );
   }
 
   /// Converts the list [countries] to `DropdownMenuItem`
   List<DropdownMenuItem<Country>> mapCountryToDropdownItem(
-      List<Country> countries) {
+    List<Country> countries,
+  ) {
     return countries.map((country) {
       return DropdownMenuItem<Country>(
         value: country,
@@ -136,7 +144,9 @@ class SelectorButton extends StatelessWidget {
 
   /// shows a Dialog with list [countries] if the [PhoneInputSelectorType.DIALOG] is selected
   Future<Country?> showCountrySelectorDialog(
-      BuildContext context, List<Country> countries) {
+    BuildContext context,
+    List<Country> countries,
+  ) {
     return showDialog(
       context: context,
       barrierDismissible: true,
@@ -159,7 +169,9 @@ class SelectorButton extends StatelessWidget {
 
   /// shows a Dialog with list [countries] if the [PhoneInputSelectorType.BOTTOM_SHEET] is selected
   Future<Country?> showCountrySelectorBottomSheet(
-      BuildContext context, List<Country> countries) {
+    BuildContext context,
+    List<Country> countries,
+  ) {
     return showModalBottomSheet(
       context: context,
       elevation: 0,
@@ -167,39 +179,42 @@ class SelectorButton extends StatelessWidget {
       isScrollControlled: isScrollControlled,
       backgroundColor: Colors.transparent,
       shape: const RoundedRectangleBorder(
-          borderRadius: BorderRadius.only(
-              topLeft: Radius.circular(12), topRight: Radius.circular(12))),
+        borderRadius: BorderRadius.only(
+          topLeft: Radius.circular(12),
+          topRight: Radius.circular(12),
+        ),
+      ),
       builder: (BuildContext context) {
-        return Stack(children: [
-          GestureDetector(
-            onTap: () => Navigator.pop(context),
-          ),
-          DraggableScrollableSheet(
-            builder: (BuildContext context, ScrollController controller) {
-              return Container(
-                decoration: ShapeDecoration(
-                  color: Theme.of(context).canvasColor,
-                  shape: const RoundedRectangleBorder(
-                    borderRadius: BorderRadius.only(
-                      topLeft: Radius.circular(12),
-                      topRight: Radius.circular(12),
+        return Stack(
+          children: [
+            GestureDetector(onTap: () => Navigator.pop(context)),
+            DraggableScrollableSheet(
+              builder: (BuildContext context, ScrollController controller) {
+                return Container(
+                  decoration: ShapeDecoration(
+                    color: Theme.of(context).canvasColor,
+                    shape: const RoundedRectangleBorder(
+                      borderRadius: BorderRadius.only(
+                        topLeft: Radius.circular(12),
+                        topRight: Radius.circular(12),
+                      ),
                     ),
                   ),
-                ),
-                child: CountrySearchListWidget(
-                  countries,
-                  locale,
-                  searchBoxDecoration: searchBoxDecoration,
-                  scrollController: controller,
-                  showFlags: selectorConfig.showFlags,
-                  useEmoji: selectorConfig.useEmoji,
-                  autoFocus: autoFocusSearchField,
-                  iconClose: iconClose,
-                ),
-              );
-            },
-          ),
-        ]);
+                  child: CountrySearchListWidget(
+                    countries,
+                    locale,
+                    searchBoxDecoration: searchBoxDecoration,
+                    scrollController: controller,
+                    showFlags: selectorConfig.showFlags,
+                    useEmoji: selectorConfig.useEmoji,
+                    autoFocus: autoFocusSearchField,
+                    iconClose: iconClose,
+                  ),
+                );
+              },
+            ),
+          ],
+        );
       },
     );
   }

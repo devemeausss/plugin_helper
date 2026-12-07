@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:plugin_helper/widgets/phone_number/intl_phone_number_input_test.dart';
 import 'package:plugin_helper/widgets/phone_number/src/models/country_model.dart';
 import 'package:plugin_helper/widgets/phone_number/src/utils/util.dart';
@@ -14,14 +14,17 @@ class CountrySearchListWidget extends StatefulWidget {
   final bool? useEmoji;
   final Widget? iconClose;
 
-  const CountrySearchListWidget(this.countries, this.locale,
-      {super.key,
-      this.searchBoxDecoration,
-      this.scrollController,
-      this.showFlags,
-      this.useEmoji,
-      this.autoFocus = false,
-      this.iconClose});
+  const CountrySearchListWidget(
+    this.countries,
+    this.locale, {
+    super.key,
+    this.searchBoxDecoration,
+    this.scrollController,
+    this.showFlags,
+    this.useEmoji,
+    this.autoFocus = false,
+    this.iconClose,
+  });
 
   @override
   _CountrySearchListWidgetState createState() =>
@@ -58,13 +61,13 @@ class _CountrySearchListWidgetState extends State<CountrySearchListWidget> {
       return widget.countries
           .where(
             (Country country) =>
-                country.alpha3Code!
-                    .toLowerCase()
-                    .startsWith(value.toLowerCase()) ||
+                country.alpha3Code!.toLowerCase().startsWith(
+                  value.toLowerCase(),
+                ) ||
                 country.name!.toLowerCase().contains(value.toLowerCase()) ||
-                getCountryName(country)!
-                    .toLowerCase()
-                    .contains(value.toLowerCase()) ||
+                getCountryName(
+                  country,
+                )!.toLowerCase().contains(value.toLowerCase()) ||
                 country.dialCode!.contains(value.toLowerCase()),
           )
           .toList();
@@ -116,14 +119,20 @@ class _CountrySearchListWidgetState extends State<CountrySearchListWidget> {
                     _Flag(country: country, useEmoji: widget.useEmoji),
                 // : null,
                 title: Align(
-                    alignment: AlignmentDirectional.centerStart,
-                    child: Text('${getCountryName(country)}',
-                        textAlign: TextAlign.start)),
+                  alignment: AlignmentDirectional.centerStart,
+                  child: Text(
+                    '${getCountryName(country)}',
+                    textAlign: TextAlign.start,
+                  ),
+                ),
                 subtitle: Align(
-                    alignment: AlignmentDirectional.centerStart,
-                    child: Text(country.dialCode ?? '',
-                        textDirection: TextDirection.ltr,
-                        textAlign: TextAlign.start)),
+                  alignment: AlignmentDirectional.centerStart,
+                  child: Text(
+                    country.dialCode ?? '',
+                    textDirection: TextDirection.ltr,
+                    textAlign: TextAlign.start,
+                  ),
+                ),
                 onTap: () => Navigator.of(context).pop(country),
               );
             },
@@ -145,7 +154,7 @@ class _Flag extends StatelessWidget {
   final Country? country;
   final bool? useEmoji;
 
-  const _Flag({Key? key, this.country, this.useEmoji}) : super(key: key);
+  const _Flag({super.key, this.country, this.useEmoji});
 
   @override
   Widget build(BuildContext context) {
@@ -157,13 +166,13 @@ class _Flag extends StatelessWidget {
                     style: Theme.of(context).textTheme.headlineSmall,
                   )
                 : country?.flagUri != null
-                    ? CircleAvatar(
-                        backgroundImage: AssetImage(
-                          country!.flagUri,
-                          package: 'plugin_helper',
-                        ),
-                      )
-                    : const SizedBox.shrink(),
+                ? CircleAvatar(
+                    backgroundImage: AssetImage(
+                      country!.flagUri,
+                      package: 'plugin_helper',
+                    ),
+                  )
+                : const SizedBox.shrink(),
           )
         : const SizedBox.shrink();
   }

@@ -6,7 +6,6 @@ export 'package:dio/dio.dart';
 export 'package:equatable/equatable.dart';
 export 'package:file_picker/file_picker.dart';
 export 'package:flutter_cache_manager/flutter_cache_manager.dart';
-export 'package:flutter_secure_storage/flutter_secure_storage.dart';
 export 'package:flutter_svg/flutter_svg.dart';
 export 'package:image_picker/image_picker.dart';
 export 'package:intl/intl.dart';

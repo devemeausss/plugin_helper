@@ -528,28 +528,25 @@ class DateTimePickerModel extends CommonPickerModel {
 
   DateTimePickerModel({
     DateTime? currentTime,
-    DateTime? maxTime,
-    DateTime? minTime,
+    this.maxTime,
+    this.minTime,
     super.locale,
   }) {
-    this.minTime = minTime;
-    this.maxTime = maxTime;
-
     var now = currentTime ?? DateTime.now();
 
     // Clamp initial time inside range
-    if (this.minTime != null && now.isBefore(this.minTime!)) {
-      now = this.minTime!;
+    if (minTime != null && now.isBefore(minTime!)) {
+      now = minTime!;
     }
-    if (this.maxTime != null && now.isAfter(this.maxTime!)) {
-      now = this.maxTime!;
+    if (maxTime != null && now.isAfter(maxTime!)) {
+      now = maxTime!;
     }
 
     this.currentTime = now;
 
     // 🔥 BASE DAY MUST BE MIN DAY (not current day)
-    _baseDay = this.minTime != null
-        ? DateTime(this.minTime!.year, this.minTime!.month, this.minTime!.day)
+    _baseDay = minTime != null
+        ? DateTime(minTime!.year, minTime!.month, minTime!.day)
         : DateTime(now.year, now.month, now.day);
 
     // Calculate selected day index relative to base day
