@@ -138,7 +138,7 @@ packages:
     source: hosted
     version: "1.0.2"
   cupertino_ui:
-    dependency: transitive
+    dependency: "direct main"
     description:
       name: cupertino_ui
       sha256: c3eaf7f5bdfee36deb0b14a4cbf7602f1b6b8d8b8576b81f38fc08c25881c94c
@@ -857,8 +857,8 @@ packages:
     dependency: "direct main"
     description:
       path: "."
-      ref: "899023d4b808aec7492538d92f3c62f9d3cae2ea"
-      resolved-ref: "899023d4b808aec7492538d92f3c62f9d3cae2ea"
+      ref: "8c58331241dd52b9ac5f0ed22e9a88dd8a27b370"
+      resolved-ref: "8c58331241dd52b9ac5f0ed22e9a88dd8a27b370"
       url: "https://github.com/devemeausss/pin_code_fields"
     source: git
     version: "8.0.1"
