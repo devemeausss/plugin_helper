@@ -9,10 +9,10 @@ import 'package:flutter/services.dart';
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 import 'package:http/http.dart' as http;
 import 'package:material_ui/material_ui.dart';
-import 'package:new_version_plus/model/version_status.dart' show VersionStatus;
 import 'package:path/path.dart' as path;
 import 'package:plugin_helper/widgets/phone_number/src/models/country_list.dart';
 import 'package:plugin_helper/widgets/phone_number/src/utils/phone_number/phone_number_util.dart';
+import 'package:upgrader/upgrader.dart';
 
 import './index.dart';
 
@@ -320,25 +320,94 @@ class MyPluginHelper {
     }
   }
 
-  /// Check version to redirect app updates
-  static Future<void> checkUpdateApp({
+  /// Looks up the installed version against the App Store or Play Store.
+  ///
+  /// [iOSId] is the iOS bundle id and [androidId] is the Android application id.
+  /// An empty id falls back to the id from the running app. [minAppVersion]
+  /// forces [AppUpdateStatus.isMandatory] when the installed version is older.
+  ///
+  /// [onUpdate] runs when the store returns a version, including when the app
+  /// is already current. [onError] runs when the lookup fails.
+  static Future<AppUpdateStatus?> checkUpdateApp({
     required String iOSId,
     required String androidId,
     String? iOSAppStoreCountry,
-    required Function(VersionStatus) onUpdate,
+    String? languageCode,
+    String? minAppVersion,
+    required void Function(AppUpdateStatus status) onUpdate,
     required VoidCallback onError,
   }) async {
-    final newVersion = NewVersionPlus(
-      androidId: androidId,
-      iOSId: iOSId,
-      iOSAppStoreCountry: iOSAppStoreCountry,
+    final client = http.Client();
+    final upgrader = Upgrader(
+      checkOnResume: false,
+      client: client,
+      countryCode: iOSAppStoreCountry,
+      languageCode: languageCode,
+      minAppVersion: minAppVersion,
     );
+
     try {
-      final status = await newVersion.getVersionStatus();
-      onUpdate(status!);
+      final packageInfo = await PackageInfo.fromPlatform();
+      final storeId = _storeListingId(iOSId: iOSId, androidId: androidId);
+      upgrader.updateState(
+        upgrader.state.copyWith(
+          packageInfo: PackageInfo(
+            appName: packageInfo.appName,
+            packageName: storeId.isNotEmpty ? storeId : packageInfo.packageName,
+            version: packageInfo.version,
+            buildNumber: packageInfo.buildNumber,
+            buildSignature: packageInfo.buildSignature,
+            installerStore: packageInfo.installerStore,
+            installTime: packageInfo.installTime,
+            updateTime: packageInfo.updateTime,
+          ),
+        ),
+      );
+
+      await upgrader.initialize();
+
+      final info = upgrader.versionInfo;
+      final storeVersion = info?.appStoreVersion?.toString();
+      final localVersion = upgrader.currentInstalledVersion;
+      if (info == null ||
+          storeVersion == null ||
+          storeVersion.isEmpty ||
+          localVersion == null ||
+          localVersion.isEmpty) {
+        onError();
+        return null;
+      }
+
+      final status = AppUpdateStatus(
+        canUpdate: upgrader.isUpdateAvailable(),
+        localVersion: localVersion,
+        storeVersion: storeVersion,
+        appStoreLink: info.appStoreListingURL ?? '',
+        releaseNotes: info.releaseNotes,
+        minAppVersion: (upgrader.state.minAppVersion ?? info.minAppVersion)
+            ?.toString(),
+        isMandatory: upgrader.blocked(),
+      );
+      onUpdate(status);
+      return status;
     } catch (e) {
       onError();
+      return null;
+    } finally {
+      upgrader.dispose();
+      client.close();
     }
+  }
+
+  /// Store listing id for the current platform. Empty on desktop and web.
+  static String _storeListingId({
+    required String iOSId,
+    required String androidId,
+  }) {
+    if (kIsWeb) return '';
+    if (Platform.isIOS) return iOSId.trim();
+    if (Platform.isAndroid) return androidId.trim();
+    return '';
   }
 
   /// Set default languages.
@@ -615,4 +684,39 @@ class FullName {
   final String? firstName, lastName;
 
   FullName({this.firstName, this.lastName});
+}
+
+/// Result of comparing the installed app with the store listing.
+class AppUpdateStatus {
+  const AppUpdateStatus({
+    required this.canUpdate,
+    required this.localVersion,
+    required this.storeVersion,
+    required this.appStoreLink,
+    this.releaseNotes,
+    this.minAppVersion,
+    this.isMandatory = false,
+  });
+
+  /// True when the store version is newer than the installed version.
+  final bool canUpdate;
+
+  /// Installed version, for example `1.2.3`.
+  final String localVersion;
+
+  /// Version published on the App Store or Play Store.
+  final String storeVersion;
+
+  /// Store listing URL. Empty when the store did not return one.
+  final String appStoreLink;
+
+  /// Release notes from the store, when available.
+  final String? releaseNotes;
+
+  /// Minimum supported version, from [minAppVersion] or the store listing.
+  final String? minAppVersion;
+
+  /// True when the installed version is below [minAppVersion] or the store
+  /// marks the update as critical.
+  final bool isMandatory;
 }

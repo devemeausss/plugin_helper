@@ -11,7 +11,6 @@ export 'package:image_picker/image_picker.dart';
 export 'package:intl/intl.dart';
 export 'package:meta/meta.dart';
 export 'package:mime_type/mime_type.dart';
-export 'package:new_version_plus/new_version_plus.dart';
 export 'package:overlay_support/overlay_support.dart';
 export 'package:package_info_plus/package_info_plus.dart';
 export 'package:path_provider/path_provider.dart';
