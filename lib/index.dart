@@ -6,6 +6,8 @@ export 'package:dio/dio.dart';
 export 'package:equatable/equatable.dart';
 export 'package:file_picker/file_picker.dart';
 export 'package:flutter_cache_manager/flutter_cache_manager.dart';
+export 'package:flutter_secure_storage/flutter_secure_storage.dart'
+    hide AndroidOptions, LinuxOptions, WebOptions, WindowsOptions;
 export 'package:flutter_svg/flutter_svg.dart';
 export 'package:image_picker/image_picker.dart';
 export 'package:intl/intl.dart';
@@ -18,6 +20,7 @@ export 'package:permission_handler/permission_handler.dart';
 export 'package:pin_code_fields/pin_code_fields.dart';
 export 'package:share_plus/share_plus.dart';
 export 'package:shared_preferences/shared_preferences.dart';
+export 'package:upgrader/upgrader.dart';
 export 'package:url_launcher/url_launcher.dart';
 export 'package:video_player/video_player.dart';
 
