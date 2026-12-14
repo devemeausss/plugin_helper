@@ -1,4 +1,4 @@
-#import "PluginHelperPlugin.h"
+#import "./include/plugin_helper/PluginHelperPlugin.h"
 #include <objc/runtime.h>
 
 @implementation PluginHelperPlugin
