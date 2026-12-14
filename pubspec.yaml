@@ -26,7 +26,7 @@ dependencies:
             url: https://github.com/devemeausss/pin_code_fields
             ref: 8c58331241dd52b9ac5f0ed22e9a88dd8a27b370
     mime_type: ^1.0.1
-    libphonenumber_plugin: ^0.3.3
+    dlibphonenumber: ^1.1.78
     equatable: ^3.0.0
     collection: ^1.19.1
     image: ^4.13.1

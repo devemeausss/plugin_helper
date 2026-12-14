@@ -1,8 +1,10 @@
-import 'package:libphonenumber_plugin/libphonenumber_plugin.dart' as p;
+import 'package:dlibphonenumber/dlibphonenumber.dart' as p;
 import 'package:plugin_helper/widgets/phone_number/intl_phone_number_input.dart';
 
 /// A wrapper class [PhoneNumberUtil] that basically switch between plugin available for `Web` or `Android or IOS` and `Other platforms` when available.
 class PhoneNumberUtil {
+  static final p.PhoneNumberUtil phoneUtil = p.PhoneNumberUtil.instance;
+
   /// [isValidNumber] checks if a [phoneNumber] is valid.
   /// Accepts [phoneNumber] and [isoCode]
   /// Returns [Future<bool>].
@@ -13,7 +15,13 @@ class PhoneNumberUtil {
     if (phoneNumber.length < 2) {
       return false;
     }
-    return p.PhoneNumberUtil.isValidPhoneNumber(phoneNumber, isoCode);
+    try {
+      final number = phoneUtil.parse(phoneNumber, isoCode.toUpperCase());
+      return phoneUtil.isValidNumber(number);
+    } on p.NumberParseException {
+      // Input that cannot be parsed is an invalid number, not a failure.
+      return false;
+    }
   }
 
   /// [normalizePhoneNumber] normalizes a string of characters representing a phone number
@@ -23,7 +31,8 @@ class PhoneNumberUtil {
     required String phoneNumber,
     required String isoCode,
   }) async {
-    return p.PhoneNumberUtil.normalizePhoneNumber(phoneNumber, isoCode);
+    final number = phoneUtil.parse(phoneNumber, isoCode.toUpperCase());
+    return phoneUtil.format(number, p.PhoneNumberFormat.e164);
   }
 
   /// Accepts [phoneNumber] and [isoCode]
@@ -32,12 +41,18 @@ class PhoneNumberUtil {
     required String phoneNumber,
     required String isoCode,
   }) async {
-    var response = await p.PhoneNumberUtil.getRegionInfo(phoneNumber, isoCode);
+    final number = phoneUtil.parse(phoneNumber, isoCode.toUpperCase());
+    final regionCode = phoneUtil.getRegionCodeForNumber(number);
+    final countryCode = number.countryCode.toString();
+    final formattedNumber = phoneUtil.format(
+      number,
+      p.PhoneNumberFormat.national,
+    );
 
     return RegionInfo(
-      regionPrefix: response.regionPrefix,
-      isoCode: response.isoCode,
-      formattedPhoneNumber: response.formattedPhoneNumber,
+      regionPrefix: countryCode,
+      isoCode: regionCode,
+      formattedPhoneNumber: formattedNumber,
     );
   }
 
@@ -47,9 +62,8 @@ class PhoneNumberUtil {
     required String phoneNumber,
     required String isoCode,
   }) async {
-    final dynamic type = await p.PhoneNumberUtil.getNumberType(
-      phoneNumber,
-      isoCode,
+    final p.PhoneNumberType type = phoneUtil.getNumberType(
+      phoneUtil.parse(phoneNumber, isoCode.toUpperCase()),
     );
 
     return PhoneNumberTypeUtil.getType(type.index);
@@ -62,7 +76,14 @@ class PhoneNumberUtil {
     required String phoneNumber,
     required String isoCode,
   }) async {
-    return p.PhoneNumberUtil.formatAsYouType(phoneNumber, isoCode);
+    final asYouTypeFormatter = phoneUtil.getAsYouTypeFormatter(
+      isoCode.toUpperCase(),
+    );
+    String? result;
+    for (var i = 0; i < phoneNumber.length; i++) {
+      result = asYouTypeFormatter.inputDigit(phoneNumber[i]);
+    }
+    return result;
   }
 }
 
@@ -78,9 +99,9 @@ class RegionInfo {
   RegionInfo({this.regionPrefix, this.isoCode, this.formattedPhoneNumber});
 
   RegionInfo.fromJson(Map<String, dynamic> json) {
-    regionPrefix = json['regionCode'];
-    isoCode = json['isoCode'];
-    formattedPhoneNumber = json['formattedPhoneNumber'];
+    regionPrefix = json['regionCode']?.toString();
+    isoCode = json['isoCode']?.toString();
+    formattedPhoneNumber = json['formattedPhoneNumber']?.toString();
   }
 
   Map<String, dynamic> toJson() {
@@ -131,7 +152,7 @@ class PhoneNumberTypeUtil {
 }
 
 /// Extension on PhoneNumberType
-extension phonenumbertypeproperties on PhoneNumberType {
+extension PhoneNumberTypeProperties on PhoneNumberType {
   /// Returns the index [int] of the current `PhoneNumberType`
   int get value {
     switch (this) {
@@ -151,6 +172,8 @@ extension phonenumbertypeproperties on PhoneNumberType {
         return 6;
       case PhoneNumberType.PERSONAL_NUMBER:
         return 7;
+      case PhoneNumberType.PAGER:
+        return 8;
       case PhoneNumberType.UAN:
         return 9;
       case PhoneNumberType.VOICEMAIL:
