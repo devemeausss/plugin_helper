@@ -1,5 +1,5 @@
-import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:plugin_helper/index.dart';
 
 class WidgetVideoPlaying extends StatefulWidget {
@@ -40,7 +40,7 @@ class _WidgetVideoPlayingState extends State<WidgetVideoPlaying> {
     super.initState();
   }
 
-  _initial() async {
+  Future<void> _initial() async {
     try {
       if (widget.isInitial) {
         await widget.controller.initialize();
@@ -125,7 +125,7 @@ class _WidgetVideoPlayingState extends State<WidgetVideoPlaying> {
                               width: double.infinity,
                               height: 60,
                               decoration: BoxDecoration(
-                                color: Colors.grey.withOpacity(0.3),
+                                color: Colors.grey.withValues(alpha: 0.3),
                                 borderRadius: BorderRadius.circular(10),
                               ),
                               alignment: Alignment.centerLeft,
@@ -170,9 +170,9 @@ class _WidgetVideoPlayingState extends State<WidgetVideoPlaying> {
                                             progressBarColor:
                                                 widget.progressBarColor,
                                             baseBarColor: Colors.white
-                                                .withOpacity(0.24),
+                                                .withValues(alpha: 0.24),
                                             bufferedBarColor: Colors.white
-                                                .withOpacity(0.24),
+                                                .withValues(alpha: 0.24),
                                             thumbColor: Colors.white,
                                             barHeight: 3.0,
                                             thumbRadius: 5.0,
@@ -235,7 +235,7 @@ class IconControl extends StatelessWidget {
       child: IconButton(
         highlightColor: Colors.transparent,
         splashColor: Colors.transparent,
-        color: Colors.white.withOpacity(0.7),
+        color: Colors.white.withValues(alpha: 0.7),
         icon: icon,
         onPressed: onPress,
       ),

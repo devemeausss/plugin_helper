@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Manage navigator
 class MyPluginNavigation<T> {
@@ -14,11 +14,7 @@ class MyPluginNavigation<T> {
   PageRoute<T> buildAdaptivePageRoute<T>({
     required WidgetBuilder builder,
     bool fullScreenDialog = false,
-  }) =>
-      MaterialPageRoute(
-        builder: builder,
-        fullscreenDialog: fullScreenDialog,
-      );
+  }) => MaterialPageRoute(builder: builder, fullscreenDialog: fullScreenDialog);
 }
 
 class FadePageRoute<T> extends PageRoute<T> {
@@ -37,12 +33,12 @@ class FadePageRoute<T> extends PageRoute<T> {
   final Duration duration;
   final Color color;
   @override
-  Widget buildPage(BuildContext context, Animation<double> animation,
-      Animation<double> secondaryAnimation) {
-    return FadeTransition(
-      opacity: animation,
-      child: child,
-    );
+  Widget buildPage(
+    BuildContext context,
+    Animation<double> animation,
+    Animation<double> secondaryAnimation,
+  ) {
+    return FadeTransition(opacity: animation, child: child);
   }
 
   @override
@@ -56,17 +52,14 @@ class AnimatedRoute extends PageRouteBuilder {
   final Widget widget;
 
   AnimatedRoute(this.widget)
-      : super(
-          pageBuilder: (context, animation, secondaryAnimation) => widget,
-          transitionsBuilder: (context, animation, secondaryAnimation, child) {
-            var begin = const Offset(0.0, 1.0);
-            var end = Offset.zero;
-            var tween = Tween(begin: begin, end: end);
-            var offsetAnimation = animation.drive(tween);
-            return SlideTransition(
-              position: offsetAnimation,
-              child: child,
-            );
-          },
-        );
+    : super(
+        pageBuilder: (context, animation, secondaryAnimation) => widget,
+        transitionsBuilder: (context, animation, secondaryAnimation, child) {
+          var begin = const Offset(0.0, 1.0);
+          var end = Offset.zero;
+          var tween = Tween(begin: begin, end: end);
+          var offsetAnimation = animation.drive(tween);
+          return SlideTransition(position: offsetAnimation, child: child);
+        },
+      );
 }
