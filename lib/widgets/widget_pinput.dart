@@ -148,7 +148,6 @@ class MyWidgetPinPut extends StatelessWidget {
       ),
       inputFormatters: inputFormatters,
       textStyle: textStyle,
-      cursorColor: Colors.black,
       animationDuration: const Duration(milliseconds: 300),
       enableActiveFill: true,
       controller: controller,
