@@ -24,7 +24,7 @@ dependencies:
     pin_code_fields:
         git:
             url: https://github.com/devemeausss/pin_code_fields
-            ref: 8c58331241dd52b9ac5f0ed22e9a88dd8a27b370
+            ref: b40230e1e365e997df1d26817344596f66e29bd7
     mime_type: ^1.0.1
     dlibphonenumber: ^1.1.78
     equatable: ^3.0.0
